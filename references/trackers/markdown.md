@@ -10,7 +10,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 ## Mechanics
 
 - Tool: the agent's own file tools, in the project's repository. A ticket is one Markdown file in `docs/tickets/`; the folder is the tracker. Ticket files are the tracker, not documents, so they carry a status.
-  - File name: `docs/tickets/<id>-<short-name>.md`. The id is a whole number, one more than the highest id in the folder; the short name is lowercase with hyphens. A ticket file is never renamed, moved, or deleted.
+  - File name: `docs/tickets/<id>-<short-name>.md`, or the same inside a subfolder of `docs/tickets/` (see As a personal list). The id is a whole number, one more than the highest id anywhere under `docs/tickets/`, subfolders included; the short name is lowercase with hyphens. A ticket file is never renamed, moved, or deleted.
   - File shape: the title, then the header lines directly under it, one per line and in this order, leaving out any that is empty; then the body; then the log of dated notes.
 
     ```markdown
@@ -32,9 +32,9 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
     ```
 
   - Statuses: `open`, `started`, `paused`, `waiting`, `done`, `dropped`. A ticket is closed when it is `done` or `dropped`.
-  - Queries: there is no query language. Read the header lines of every file in `docs/tickets/` and filter on them. A ticket is blocked while any id in its `Blocked by` line names a ticket that is not closed.
-  - As a personal list: these files can be one person's own list, kept in a small private project of their own. Layout's Where then names that project, and the agent, working in any other project, reads and writes the list in that project's checkout under the projects root, never in the project it is working in. When the list's project has a remote, pull before reading the list, and commit and push after each change to it; with no remote, commit each change.
-- Find by name: list `docs/tickets/` and match file names and titles by meaning; search the files' text for one distinctive word when that is not enough.
+  - Queries: there is no query language. Read the header lines of every `.md` file in `docs/tickets/` and every folder under it, and filter on them. Open tickets, for example: `grep -rlE "^Status: (open|started|paused|waiting)" docs/tickets/`, or in PowerShell `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "^Status: (open|started|paused|waiting)" -List`. A ticket is blocked while any id in its `Blocked by` line names a ticket that is not closed. Decide what exists from these searches, which cover every folder under `docs/tickets/`, never from a listing of files, because a listing can be cut short.
+  - As a personal list: these files can be one person's own list, kept in a small private project of their own. Layout's Where then names that project, and the agent, working in any other project, reads and writes the list in that project's checkout under the projects root, never in the project it is working in. A project's place of its own in the list (its `ref` on the project's entry in the profile) is a subfolder of `docs/tickets/` named for the project, such as `docs/tickets/<project slug>/`; an item that belongs to no project's place sits directly in `docs/tickets/`. When the list's project has a remote, pull before reading the list, and commit and push after each change to it; with no remote, commit each change.
+- Find by name: read every title with `grep -rm1 "^# " docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "^# " -List`, and match titles and file names by meaning; search the files' text, in every folder under `docs/tickets/`, for one distinctive word when that is not enough.
 - Fetch: read the whole file, the files its `Parent` and `Blocked by` lines name, and its children (the files whose `Parent` line names its id).
 - Comment: add a dated bullet under `## Log`, adding the heading when it is missing. (A map's body has its own `## Notes` section; the log is separate.)
 - Change status: edit the `Status` line.
@@ -45,17 +45,17 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Link blocking: add the blocker's id to the blocked ticket's `Blocked by` line.
 - Link: read only in a personal tracker's doc. A personal item that serves a project ticket carries one line, `Link:` followed by the project ticket's full web address. Nothing is written to the project ticket. When these files are the project tracker, the address of one of its tickets is the ticket file's web address on the repository's host when the repository has a remote, else the repository name and the file path.
   - Stored: the first line of the body, after the header lines and the blank line under them. Never a note under `## Log`, which is this tracker's comment.
-  - Find by ticket: in the list's folder, `grep -rlxF "Link: <address>" docs/tickets/`, or in PowerShell `Select-String -Path docs/tickets/*.md -Pattern "Link: <address>" -SimpleMatch -List`, keeping the files with a line that is exactly `Link: <address>`. Plain `grep` matches case exactly: search for the address as the line holds it.
-  - Find all: `grep -rlF "Link: <tracker address>" docs/tickets/`, or `Select-String -Path docs/tickets/*.md -Pattern "Link: <tracker address>" -SimpleMatch -List`, where `<tracker address>` is the start that every ticket address in that project tracker shares.
+  - Find by ticket: in the list's project, `grep -rlF "Link: <address>" docs/tickets/`, or in PowerShell `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "Link: <address>" -SimpleMatch -List`, both covering every folder under `docs/tickets/`, keeping the files with a line that is exactly `Link: <address>`. Plain `grep` matches case exactly: search for the address as the line holds it.
+  - Find all: `grep -rlF "Link: <tracker address>" docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "Link: <tracker address>" -SimpleMatch -List`, both covering every folder under `docs/tickets/`, where `<tracker address>` is the start that every ticket address in that project tracker shares.
 - Quirks:
   - A ticket change is a file change: commit it by path, with the work it belongs to or on its own with a message naming the ticket. In a repo other people use, it goes through review like any change.
   - Two branches can take the same id. Before committing a new ticket on a branch, check the main branch for that id and take the next free one.
 
 ## Layout
 
-- Where: `docs/tickets/` in this repository; for a personal list kept in a private project of its own, `docs/tickets/` in that project, named by its slug
+- Where: `docs/tickets/` in this repository, and every folder under it; for a personal list kept in a private project of its own, `docs/tickets/` in that project, named by its slug, with a subfolder for each project's place
 - What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
-- Pickable work: tickets with `Status: open` or `started` that are not blocked<, narrowed further if you like, such as by Assignee>
+- Pickable work: tickets anywhere under `docs/tickets/`, subfolders included, with `Status: open` or `started` that are not blocked, found with the search in Queries (`grep -rlE "^Status: (open|started)" docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "^Status: (open|started)" -List`)<, narrowed further if you like, such as by Assignee>
 - Ranking: `started` before `open`, then the earliest `Due` (tickets without one after), then the lowest id first
 - Excluded: <what is never offered, such as tickets of Type map and the question tickets under a map, which the wayfinder skill works>
 - New ticket: a new file with the next id and `Status: open`<, plus the Type and Parent it needs>
