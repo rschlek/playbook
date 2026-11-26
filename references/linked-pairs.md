@@ -6,6 +6,8 @@ The project tracker holds the state of the project: what is left to finish it, a
 
 A person with no personal tracker, or a project whose entry in the profile says `personal: false`: lookup finds one tracker, every ticket goes there, nothing in this file applies, and a skill says nothing about lists, links, or the refresh.
 
+The person, on the project's tracker, is who that tracker's doc says the current user is; when a skill cannot tell which holder there is the person, it asks once, in a turn of its own, before any summary, and never reads another person's list to work it out.
+
 Words to the user: the personal tracker is "your own list"; the project tracker goes by its own name, or "the team's tracker", or "the project's tracker"; the refresh is "bringing your own list up to date" with the team's tracker. "Personal tracker", "linked pair", "pair check", "out of step", and "refresh" are not said to the user unexplained, and a tracker doc is called a tracker doc. One question per turn, with nothing riding beside it.
 
 ## Where a new ticket goes
@@ -14,13 +16,13 @@ Words to the user: the personal tracker is "your own list"; the project tracker 
 2. The person's own list also gets a short item for each new project ticket that is theirs or coming to them: assigned to them, or made by their own planning and assigned to no one else. The item is the ticket's title and its `Link:` line; nothing else is copied. A plan's work tickets each get an item and its parent ticket gets none; a decision map gets one item, for the map, and none for its questions. A ticket created assigned to another person gets no item.
 3. What is only the person's own goes on their own list, with no link: reminders, routines, learning, preparation, and anything they call private. So does their own breakdown of a ticket they hold, when they say it is theirs: its steps go under that ticket's item. When their list has no item for that ticket yet, the item is added first, in the same draft and under the same yes, when the ticket is theirs; when the ticket is not theirs, each step goes on their list with its own `Link:` line. When unsure whether something is project work or the person's own, it goes on their own list: say so, and that it can be shared later.
 4. On the person's list, a project's items go in the project's `ref` place (its entry in the profile's `tracker.projects`); with no `ref`, where the personal tracker doc's New ticket role puts them.
-5. One review, one yes. The skill's usual review shows what goes on the project's tracker and, in one line with a count, that the same tickets will show on the person's own list. Before the yes, the person may say which tickets are for someone else (those get no item) or that none should go on their list; show the review again with the change, and ask again.
+5. One review, one yes. The skill's usual review shows what goes on the project's tracker and, in one line with a count, that the same tickets will show on the person's own list. Before the yes, the person may say which tickets are for someone else (those get no item) or that none should go on their list; show the review again with the change, and ask again. A ticket the person says is for someone else, with no name given, is created unassigned and gets no item on their list.
 6. A decision map: before creating it, `wayfinder` says in one line which tracker it goes on. When the person answers to keep it on their own list, the map and its questions are created there instead, with no link, and can be shared later. With any other answer, or a plain yes, the map goes on the project's tracker.
 7. In a shared project, the record rule in "Documents" of `references/conventions.md` holds: text for the project's tracker is shown in full first and holds project facts only. The check for a duplicate searches only the tracker the new ticket goes to.
 
 ## The link
 
-- The form: one line, `Link:` followed by the project ticket's full web address. For a project tracker whose tickets are files in a repository, the address is the ticket file's web address on the repository's host when the repository has a remote, else the repository name and the file path.
+- The form: one line, `Link:` followed by the project ticket's full web address. For a project tracker whose tickets are files in a repository, the address is the ticket file's web address on the repository's host when the repository has a remote, else exactly the repository folder's name, a slash, and the ticket file's path from the repository's root with forward slashes, and nothing else.
 - Where it is kept: on the item only, where the personal tracker doc's `Link` label says under `Stored`. Nothing about the person's list is written on the project ticket. Several items may link one project ticket; a step under an item serves through that item's link; an item with no link is the person's own, or not yet shared.
 - Finding by it: `Find by ticket` returns every item whose link is a given address; `Find all` returns every item that links into a given project tracker. Whether a ticket has an item rests only on those searches, never on a listing of items: say a ticket has no item only when the search came back empty.
 - A project's items are those in its `ref` place on the person's list plus every item whose link points into the project's location; with no `ref`, only the linked items. One search of the `ref` place and `Find all` find them.
@@ -38,9 +40,11 @@ The refresh brings the person's own list and the project's tracker in line: most
   3. an item the person started away from the project's tracker, whose ticket is theirs or held by nobody and not started: start the ticket (one held by nobody is assigned to them, as the doc's Start says);
   4. every item for a ticket of theirs finished, the ticket still open: close the ticket, with a one-line note.
 
+  An item closed under 2, or by the check before starting, takes the list's closed state for work set aside where its doc has one, else its done state, with the line saying why; when the project ticket was finished, the item closes as done.
+
   An item whose ticket was closed with a `Moved to:` line is repointed to the new address in the same summary, not closed. The refresh reads that line in the closed ticket's own text, where the tracker's doc says, which the batch read returns; while a project's old tracker is known (`references/tracker-move.md` says where that is recorded), `Find all` also runs once for the old tracker's address, so an item still pointing there is found and repointed in the same summary.
 - How it is said: one summary in plain words with counts, such as "Since you were last here: three new tickets are yours, one was taken by a teammate, and you finished two items whose tickets are still open", with the notes for 4 shown in full, and one yes that applies all of it, closing the tickets in 4 included. The person may say "all but" some, or ask to see the list. It is the first thing in the turn and the only question in it; what the person asked for follows in the next turn.
-- When nothing differs, it says nothing at all. `guide-me` writes nothing: it gives the summary as counts with at most three titles, and offers `tackle`, which applies it.
+- When nothing differs, it says nothing at all; when something differs, the summary names only what differs, never what already matches. `guide-me` writes nothing: it gives the summary as counts with at most three titles, and offers `tackle`, which applies it.
 - Nothing runs between sessions. What drifted is caught at the person's next session.
 
 ## Writing to a project ticket
@@ -53,7 +57,7 @@ These hold for every write to a project ticket, the refresh's included.
 
 ## When a tracker cannot be reached
 
-- The project's tracker: say so in one plain line, such as "I can't reach the team's tracker from here, so I'm working from your own list as it stands", and go on from the person's own list. This is ordinary, not an error: the list is meant to stand alone. Starts and finishes are recorded on the person's list only; the next refresh that reaches both carries them across (3 and 4 above). A new ticket for the project cannot be created there now: offer to keep it on the person's list, with no link, to share later.
+- The project's tracker: say so in one plain line, such as "I can't reach the team's tracker from here, so I'm working from your own list as it stands", and go on from the person's own list. This is ordinary, not an error: the list is meant to stand alone. Starts and finishes are recorded on the person's list only; the next refresh that reaches both carries them across (3 and 4 above). A new ticket for the project cannot be created there now: offer to keep it on the person's list, with no link, to share later. A project tracker whose doc, or the project holding it, is not on this machine counts as one that cannot be reached: the same one line may add, in a few words and not as a question, that the skill can fetch it when the person says where it is.
 - The person's own list: say so in one line and work with the project's tracker alone. No item is added; the next refresh adds what is missing (1 above).
 
 ## Picking work

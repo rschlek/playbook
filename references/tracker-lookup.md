@@ -14,14 +14,14 @@ The procedure every skill that uses a tracker follows before its first tracker c
 3. Else `trackers/<kind>.md` in the folder holding the profile, for the profile's `tracker.kind`.
 4. Else stop: say no tracker doc was found, and ask the user to run the tracker setup in the `setup-playbook-profile` skill (it writes `docs/tracker.md` in a repository when there is no profile). Never guess a tracker, and never fall back to another tracker or a file in its place.
 
-The profile is the file named by the environment variable `PLAYBOOK_PROFILE`, else by the one-line file `.playbook` in the home folder, else by the older `PROJECT_GUIDE_PROFILE` or `.project-guide`.
+The profile is the file named by the environment variable `PLAYBOOK_PROFILE`, else by the one-line file `.playbook` in the home folder, else by the older `PROJECT_GUIDE_PROFILE` or `.project-guide`. When `PLAYBOOK_PROFILE` is set, that path is the only place looked.
 
 ## A doc in another project
 
 When an entry's `doc` names a project, its `docs/tracker.md` is read from that project's checkout under the projects root, each time. It is never copied into this project or beside the profile. A place the doc gives as "this repository" means the repository of the project being worked in, not the project that holds the doc, unless the entry's `ref` says otherwise.
 
 - The check below applies only when the checkout has a remote and its branch follows a remote branch. With neither, there is nothing to be behind: read it as it is, with no notice and no fetch. Otherwise, once per session, at the first lookup, check whether that checkout is behind its remote. The check may fetch from the remote, and it changes no working file. When the checkout is behind, say so in one line and update it on the user's yes. That yes covers the update alone: re-read the doc and carry on from where the skill was, with its own questions and its own confirmation. When the check cannot run (no network, no permission to fetch), read the checkout as it is, say in one line that it could not be checked, and do not look for the answer another way.
-- When the project is not on this machine, say which project is needed and offer to get it, asking for its repository's address when it is not known. When the user has no access to it, say so and stop. When its checkout has no `docs/tracker.md`, say so and stop. Never fall back to another tracker's doc.
+- When the project is not on this machine, say which project is needed and offer to get it, asking for its repository's address when it is not known. For a person with a list of their own, this is instead a tracker that cannot be reached: one plain line, and the work goes on from their own list as "When a tracker cannot be reached" in `references/linked-pairs.md` says. When the user has no access to it, say so and stop. When its checkout has no `docs/tracker.md`, say so and stop. Never fall back to another tracker's doc.
 - The doc changes in its home project, through that project's normal review. A skill that finds a line of it wrong shows the corrected text and makes the change in the home project on the user's yes.
 
 ## The personal tracker
