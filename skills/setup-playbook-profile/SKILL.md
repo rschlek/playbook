@@ -65,9 +65,11 @@ folder, two levels above this skill's folder.
    the plugin), then the one-line `.playbook` pointer holding its path,
    unless the environment variable already names it; make a private list's
    project; and write the tracker doc.
-4. Show. Print the profile's values grouped as in the example, say which
-   file they came from and how it was found, and list the tracker docs in
-   the `trackers` folder beside it.
+4. Show. Say in plain words, as "How setup talks" in
+   `references/tracker-setup.md` says, what is set up: which tool, where
+   projects live, and which trackers are described. Leave out what is not
+   set rather than naming it. Say where the settings are saved, as a
+   folder path, and how they were found, only when asked.
 5. Change one value. Show the current value and the new one, write only that
    key, and leave every other line, comment, and the file's line endings as
    they are. A changed `projects_root` or `worktrees_dir` moves nothing on
