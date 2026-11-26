@@ -7,7 +7,7 @@
   MIT licensed, copyright (c) 2026 Matt Pocock. Reworded for any kind
   of work.
 
-Charts a piece of work too big for one agent session as the standard's decision map: one map ticket naming the destination in the tracker the project's doc puts planning in, one child ticket per open question (research, prototype, grilling, or task), the tracker's own blocking between them, and a Not yet specified section for what cannot be ticketed yet. Sessions then work the map one question at a time until the way is clear, and hand the finished map to `to-tickets`. Started when the user asks for it in plain words or agrees when `guide-me` offers it, never on the agent's own initiative.
+Charts a piece of work too big for one agent session as the standard's decision map: one map ticket in the project's tracker naming the destination, one child ticket per open question (research, prototype, grilling, or task), the tracker's own blocking between them, and a Not yet specified section for what cannot be ticketed yet. Sessions then work the map one question at a time until the way is clear, and hand the finished map to `to-tickets`. Started when the user asks for it in plain words or agrees when `guide-me` offers it, never on the agent's own initiative.
 
 ## What changed from the original
 
