@@ -11,4 +11,5 @@ Helps the user do one existing ticket and close it out honestly, or picks a few 
 - Picking never offers excluded, house-ruled, blocked, map, or question tickets, and says what it left out. A user may still name any ticket; the skill says which rule it breaks and asks.
 - Closing out never deletes a ticket. Follow-ups go through the `capture` skill.
 - When the closed ticket was the last open child of its parent, the skill offers to close the parent and waits for a yes.
+- With a personal tracker, picking, starting, finishing, and the once-per-session check for pairs out of step follow `references/linked-pairs.md`. The skill only points there, in parts marked "with a personal tracker", so a person with none sees the skill exactly as before. Change those rules in the reference, not here.
 - The tracker doc lookup lives once in `references/tracker-lookup.md`, shared by every tracker-using skill; change it there, in step with "Trackers" in `references/conventions.md`.
