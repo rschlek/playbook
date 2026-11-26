@@ -20,9 +20,9 @@ _Avoid_: Personal board, private tracker, personal layer, extension
 The pointer a personal item carries to one ticket in the project tracker. It lives only on the personal side, and several personal items may carry a link to the same ticket.
 _Avoid_: Mirror, copy, sync pair
 
-**Outcome**:
-A result that someone outside the work would notice is finished. A step toward it, which only the person doing the work tracks, is not an outcome.
-_Avoid_: Deliverable, goal
+**Refresh**:
+The comparison a skill makes once a session between a person's personal tracker and a project tracker, taking the project tracker as right, and the changes it proposes to bring the two in line, all said in one summary under one yes. To the user it is "bringing your own list up to date".
+_Avoid_: Sync, pair check, check for pairs out of step
 
 **Problem definition**:
 A written account of a problem, made before any way of solving it is chosen: what the problem is, who has it, what it costs, what solved looks like, and what is still unknown. It holds no solution.

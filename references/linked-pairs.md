@@ -1,92 +1,83 @@
-# A personal tracker beside a project tracker
+# A list of your own beside a project's tracker
 
-The working rules every skill follows when a person keeps a personal tracker, their own list, beside a project's tracker, and the rule for what goes on a project tracker. "Trackers" in `references/conventions.md` states the rules; `references/tracker-lookup.md` finds both trackers' docs. Paths here are relative to the plugin's root folder.
+The working rules every skill follows when a person keeps a personal tracker, their own list, beside a project's tracker. "Trackers" in `references/conventions.md` states the rules; `references/tracker-lookup.md` finds both docs. Paths are relative to the plugin's root folder.
 
-The project tracker is the one everyone on the project sees; it answers what state the project is in and who is working on what. The personal tracker is one person's own list across every project; it answers what that person needs to do today. A link is the line on a personal item that points at one project ticket. To the user, the personal tracker is "your own list" and the project tracker goes by its own name or "the team's tracker"; the check is said in plain words, such as checking that your own list still matches the team's tickets; "linked pair", "pair check", "out of step", and "personal tracker" are not said to the user unexplained; and a tracker doc is called a tracker doc, never a recipe.
+The project tracker holds the state of the project: what is left to finish it, and who is doing what. It stands alone. The personal tracker is one person's view of their own part of that work, across every project, readable anywhere, even where the project tracker cannot be reached. When the two disagree, the project tracker is right.
 
-A person with no personal tracker: lookup finds one tracker, and nothing here applies except points 1, 2, and 9 of "Where a new ticket goes". On a project tracker whose doc has no `What goes here`, or says `everything` with no `Never` line, those points change nothing, and every skill reads and writes exactly as before. With no personal tracker and nothing in the doc keeping a ticket off the project tracker, a skill says nothing about a list of the person's own.
+A person with no personal tracker, or a project whose entry in the profile says `personal: false`: lookup finds one tracker, every ticket goes there, nothing in this file applies, and a skill says nothing about lists, links, or the refresh.
+
+Words to the user: the personal tracker is "your own list"; the project tracker goes by its own name, or "the team's tracker", or "the project's tracker"; the refresh is "bringing your own list up to date" with the team's tracker. "Personal tracker", "linked pair", "pair check", "out of step", and "refresh" are not said to the user unexplained, and a tracker doc is called a tracker doc. One question per turn, with nothing riding beside it.
 
 ## Where a new ticket goes
 
-1. Read `What goes here` in the project tracker's doc. Empty or missing means `everything`. The level comes from the doc; never ask ticket by ticket.
-2. Apply the level first, then `Always` and `Never`, which win over the level for the kinds of ticket they name.
-   - `everything`: the project's work goes in the project tracker, planning included: maps, plans, their steps, and single tickets. This holds for a person with a personal tracker too.
-   - `outcomes`: the project tracker gets one ticket for each outcome of a plan, or a link to an outcome ticket that already exists. An outcome is a result someone outside the work would notice is finished; a step toward it is tracked only by the person doing it. The map, the plan, and its steps go in the personal tracker, under a parent linked to the outcome they serve.
-3. Within what the level allows: work someone else on the project could pick up goes in the project tracker; a person's own breakdown of a ticket they already hold goes in the personal tracker, linked to that ticket.
-4. What is only the person's own goes in the personal tracker at every level: reminders, routines, learning, preparation for their own planning, and anything they mark as private. It carries no link.
-5. When still unsure, the personal tracker. Say where the ticket went; the person can share it later.
-6. In the personal tracker, a project's items go in the project's `ref` place (its entry in the profile's `tracker.projects`); with no `ref`, where the personal tracker doc's New ticket role puts them.
-7. Show the tracker in the review the skill already gives, and take one yes for every ticket in both trackers. Before the yes, the person may move any item to their own list. When the user moves an item to the other tracker before the yes, show the draft or review again with the change, and ask for the yes again. Nothing goes onto the project tracker against a `Never` line: say what the line is. The profile holds no standing personal override of the team's rule.
-8. The record rule in "Documents" of `references/conventions.md` still holds: in a shared project, text for the project tracker is shown in full first and holds project facts only. `What goes here` can keep more off the tracker; it cannot put on it what the record rule keeps off.
-9. `outcomes` and no personal tracker: say that the project tracker takes only outcomes and that the person has no list of their own to hold the plan, and offer to set one up through the `setup-playbook-profile` skill. Create nothing on the project tracker beyond the outcomes. A ticket that a `Never` line keeps off, with no personal tracker, is handled the same way: say what the line is, offer the list, and create nothing.
-10. The check for a duplicate searches only the tracker the new ticket goes to.
+1. Everything about the project goes on the project's tracker: single tickets, plans and their work tickets, decision maps and their questions.
+2. The person's own list also gets a short item for each new project ticket that is theirs or coming to them: assigned to them, or made by their own planning and assigned to no one else. The item is the ticket's title and its `Link:` line; nothing else is copied. A plan's work tickets each get an item and its parent ticket gets none; a decision map gets one item, for the map, and none for its questions. A ticket created assigned to another person gets no item.
+3. What is only the person's own goes on their own list, with no link: reminders, routines, learning, preparation, and anything they call private. So does their own breakdown of a ticket they hold, when they say it is theirs: its steps go under that ticket's item. When unsure whether something is project work or the person's own, it goes on their own list: say so, and that it can be shared later.
+4. On the person's list, a project's items go in the project's `ref` place (its entry in the profile's `tracker.projects`); with no `ref`, where the personal tracker doc's New ticket role puts them.
+5. One review, one yes. The skill's usual review shows what goes on the project's tracker and, in one line with a count, that the same tickets will show on the person's own list. Before the yes, the person may say which tickets are for someone else (those get no item) or that none should go on their list; show the review again with the change, and ask again.
+6. A decision map: before creating it, `wayfinder` says in one line which tracker it goes on. When the person answers to keep it on their own list, the map and its questions are created there instead, with no link, and can be shared later.
+7. In a shared project, the record rule in "Documents" of `references/conventions.md` holds: text for the project's tracker is shown in full first and holds project facts only. The check for a duplicate searches only the tracker the new ticket goes to.
 
-## How a link is written and found
+## The link
 
 - The form: one line, `Link:` followed by the project ticket's full web address. For a project tracker whose tickets are files in a repository, the address is the ticket file's web address on the repository's host when the repository has a remote, else the repository name and the file path.
-- Where it is kept: on the personal item only, where the personal tracker doc's `Link` label says under `Stored`. By default that is the first line of the item's description; a field of the tracker's own when its tool can search that field; the end of the title when the tool can search only titles; never a comment.
-- One side only. Nothing is written to the project ticket. Several personal items may link the same ticket.
-- Finding by it: `Find by ticket` returns every item whose link is a given address; `Find all` returns every item that links into a given project tracker.
-- Which personal items carry a `Link:` line: an item that serves a project ticket directly, and the parent of a plan or map kept in the personal tracker, linked to the project ticket it serves; a step or question under that parent carries one only when it answers a different project ticket, and otherwise serves through its parent's link. An item with no link is the person's own, an idea not yet shared, or a step under a linked parent.
-- A plan kept in the personal tracker counts as started when its first step starts, and as finished when it is closed. Filing a plan moves nothing in the project tracker.
-- With no `Link` label in the personal tracker's doc, do not link, and say so once.
+- Where it is kept: on the item only, where the personal tracker doc's `Link` label says under `Stored`. Nothing about the person's list is written on the project ticket. Several items may link one project ticket; a step under an item serves through that item's link; an item with no link is the person's own, or not yet shared.
+- Finding by it: `Find by ticket` returns every item whose link is a given address; `Find all` returns every item that links into a given project tracker. Whether a ticket has an item rests only on those searches, never on a listing of items: say a ticket has no item only when the search came back empty.
+- A project's items are those in its `ref` place on the person's list plus every item whose link points into the project's location; with no `ref`, only the linked items. One search of the `ref` place and `Find all` find them.
+- With no `Link` label in the personal tracker's doc, nothing is linked: no item is added for a project ticket, the refresh does not run, and the skill says so once.
 
-## A project's personal items
+## The refresh
 
-A project's personal items are the items in its `ref` place in the personal tracker, plus any item whose link points at one of the project's tickets. With no `ref`, they are only the linked items. Find them with one search of the `ref` place and the doc's `Find all`, keeping the linked items whose ticket is in the project's location in the project tracker.
+The refresh brings the person's own list and the project's tracker in line: mostly the list, and a project ticket only where the person's own work on their list has moved ahead of it. These rules call it the refresh; to the user it is "bringing your own list up to date".
 
-## Keeping a pair in step
+- When: once per session, at the first tracker use by `tackle`, `to-tickets`, `wayfinder`, or `guide-me` inside a project, when both trackers can be reached. `capture` does not run it. A person may ask for it at any time, for every project.
+- What it reads: inside a project, that project's items only; everything when the person asks. One `Find all` search of the person's list, and one batch read for each part of the project's tracker that also returns the tickets assigned to the person (one more query per part where the tool cannot). Never items one by one.
+- What it compares, the project's tracker being right:
+  1. a project ticket assigned to the person with no item on their list: add the item;
+  2. an item whose project ticket is now someone else's, or closed: close the item, with a line saying why;
+  3. an item the person started away from the project's tracker, whose ticket is theirs or held by nobody and not started: start the ticket (one held by nobody is assigned to them, as the doc's Start says);
+  4. every item for a ticket of theirs finished, the ticket still open: close the ticket, with a one-line note.
 
-Compare states, never react to moments. For each project ticket that the person's items link:
+  An item whose ticket was closed with a `Moved to:` line is repointed to the new address in the same summary, not closed.
+- How it is said: one summary in plain words with counts, such as "Since you were last here: three new tickets are yours, one was taken by a teammate, and you finished two items whose tickets are still open", with the notes for 4 shown in full, and one yes that applies all of it. The person may say "all but" some, or ask to see the list. It is the first thing in the turn and the only question in it; what the person asked for follows in the next turn.
+- When nothing differs, it says nothing at all. `guide-me` writes nothing: it gives the summary as counts with at most three titles, and offers `tackle`, which applies it.
+- Nothing runs between sessions. What drifted is caught at the person's next session.
 
-- no linked item started: leave it;
-- any linked item started or finished: the project ticket should be started;
-- every linked item finished: propose closing the project ticket, with a short note.
+## Writing to a project ticket
 
-Never move a ticket backwards.
+These hold for every write to a project ticket, the refresh's included.
 
-- Whose tickets. Write only to a project ticket assigned to the person, or to an agent working for them. In a tracker with no assignees, and in a project whose tickets are not the person's to move, write nothing: report the difference and leave it. On a tracker whose team does not use playbook, or in a repository someone else owns, write only to the person's own tickets, in words a person would write.
-- A ticket held by someone else. Write nothing to it, and say who holds it.
-- At start. One yes covers the personal item and the project ticket together. Starting a project ticket nobody holds assigns it to the person, as the doc's Start says, and adds the linked personal item in the same step: show both first, and take one yes. When a personal item that links that ticket already exists, no second one is added; that item starts with the ticket. Everything the one yes will write, in both trackers, is shown first, including any note or status on the project ticket; nothing beyond what was shown is written.
-- At done. Closing a personal item is the skill's ordinary close, with no extra question. Only closing the project ticket gets its own yes, with the note shown first. The person may edit the note. In a shared project the note follows the record rule.
-- A complete personal list. Every project ticket assigned to the person has a personal item that links it. A ticket with none is found by setting the person's project tickets against what `Find all` returns; offer to add the missing items, on one yes.
+- Only the person's own. Write only to a project ticket assigned to the person or to an agent working for them, or to one nobody holds when the person starts it. Write nothing to a ticket held by someone else, and say who holds it. Where tickets are not the person's to move (a tracker with no assignees, a project whose tickets others move), report the difference and write nothing. On a tracker whose team does not use playbook, or in a repository someone else owns, write in words a person would write. Never move a ticket backwards.
+- Before starting a ticket, when the project's tracker can be reached, read that one project ticket. Held by someone else, or closed: say so, do not start it, and offer to close the item on the person's list. Otherwise one yes starts both: a ticket nobody holds is assigned to the person, as the doc's Start says, and its item is added when `Find by ticket` finds none; an item that exists starts with the ticket. Everything the yes will write, on both trackers, is shown first.
+- At done: closing an item on the person's list is the skill's ordinary close, with no extra question. Closing a project ticket gets its own yes, with its note shown first; the person may edit the note, and in a shared project it follows the record rule. When a project ticket closes, the items that link it close too.
 
-## The check for pairs out of step
+## When a tracker cannot be reached
 
-- Who runs it: `tackle`, `to-tickets`, `wayfinder`, and `guide-me`, by themselves, once per session, at their first tracker use. `capture` does not, so that adding one ticket stays quick. A person may ask for it at any time through `guide-me`.
-- What it looks at: inside a project, that project's personal items only; everything only when the person asks.
-- Its budget: one search of the personal tracker by link (`Find all`), and one batch read of the project tickets behind it for each part of the project tracker, which also returns the project tickets assigned to the person where the tool allows (where it does not, one more query of them for each part). It never reads items one by one. When it cannot check within that, or a tracker cannot be reached, it says so in one line and goes on.
-- What it rests on: whether a project ticket has an item on the person's list rests only on the personal tracker doc's `Find all` or `Find by ticket` search, never on a listing of items, and a skill says a ticket has no item only when that search came back empty.
-- One question per turn: the check's offers are made one per turn, before the step the user asked for, and a skill never asks two things in one turn.
-- What it reports: each pair out of step by the states above; each linked item whose project ticket is now someone else's or closed, with who holds it and an offer to close the personal item; each project ticket of the person's with no personal item. When every pair is in step, it says nothing.
-- What it changes: each difference only on the user's yes, under the rules above. `guide-me` writes nothing: it reports a count and at most three by title, and offers `tackle`, which applies the differences on the user's yes.
-- Nothing runs between sessions. A pair that drifted is caught at the person's next session. A person may run the check on a schedule of their own; run with no person present it may read both trackers and prepare a list, and it writes to neither.
+- The project's tracker: say so in one plain line, such as "I can't reach the team's tracker from here, so I'm working from your own list as it stands", and go on from the person's own list. This is ordinary, not an error: the list is meant to stand alone. Starts and finishes are recorded on the person's list only; the next refresh that reaches both carries them across (3 and 4 above). A new ticket for the project cannot be created there now: offer to keep it on the person's list, with no link, to share later.
+- The person's own list: say so in one line and work with the project's tracker alone. No item is added; the next refresh adds what is missing (1 above).
 
 ## Picking work
 
-With no ticket named and a personal tracker in use, picking reads the project's personal items, then the project tickets behind the linked items in one batch for each part of the project tracker: the same read the check makes. A linked item whose project ticket is now someone else's, or closed, is not offered: say who holds it, and offer to close the item. Pickable work in the project tracker that nobody holds is shown when the personal tracker has nothing ready, or when the person asks for it. A ticket counts as taken when it is assigned to another person.
+With no ticket named, picking reads the project's items on the person's own list, which hold what is theirs and what is coming; when both trackers can be reached, the refresh has already run. Unclaimed work on the project's tracker that has no item on the person's list is shown when their list has nothing ready, or when they ask. A ticket counts as taken when it is assigned to another person. The chosen ticket is read before it starts, as above.
 
 ## Sharing later
 
-- On request only. No skill shares anything on its own initiative.
-- Through the skills that already create tickets: one item through `capture`, a plan through `to-tickets`, a map through `wayfinder`. Each shows its usual review, grouped by tracker, and takes one yes. In a shared project the text of every ticket is shown first.
-- Only open work moves. The plan or the map, and its open steps or questions, are created in the project tracker, with one line in its body on what was already done. Finished items stay in the personal tracker and are not created again.
-- Afterwards, the personal plan or map is closed with a line saying where it went. A step that stays the person's keeps its personal item, which now links the new project ticket. A step handed to someone else has its personal item closed.
-- The new tickets are created unassigned, unless the person names who takes them in the review.
-- Sharing follows `What goes here`. At `outcomes`, or against a `Never` line, no tickets are created: one note is added to the outcome ticket, saying what is left to do and what is done, in words a person would write, shown first and added on the user's yes. When the plan's parent links no outcome ticket, ask which project ticket the plan serves and add the note there; when there is none, say so and add nothing. The steps stay in the personal tracker, and the skill offers to close the ones handed over.
-- Nothing is moved back. A shared ticket stays in the project tracker; one that should not be there is closed the way that tracker's doc says, never deleted.
+- On request only: no skill shares anything on its own. One item through `capture`, a plan through `to-tickets`, a kept map through `wayfinder`, each with its usual review and one yes. In a shared project the text of every ticket is shown first.
+- Open work is created on the project's tracker, unassigned unless the person names who takes it in the review, with one line in its body on what was already done. Finished items stay behind and are not created again.
+- Then each open item that was shared: one that stays the person's becomes the pointer to its new ticket, gaining the `Link:` line; one handed to someone else, or one that "Where a new ticket goes" gives no item (a plan's parent, a map's question), is closed with a line saying where it went.
+- Nothing is moved back. A shared ticket stays on the project's tracker; one that should not be there is closed the way that tracker's doc says, never deleted.
 
 ## Which tracker each skill reads and writes
 
-For a person with a personal tracker. With none, each skill uses the one tracker as before.
+For a person with a list of their own; with none, each skill uses the one tracker as before. `tackle`, `to-tickets`, `wayfinder`, and `guide-me` make the refresh's reads first, once per session, and `tackle`, `to-tickets`, and `wayfinder` write its changes on its one yes.
 
 | Skill | Reads | Writes |
 |---|---|---|
-| `tackle`, picking | The project's personal items, then the project tickets behind its linked items | Nothing until a ticket is chosen |
-| `tackle`, a named ticket | The tracker the ticket is in | That ticket. For a project ticket that is the person's, the personal item and the project ticket start under one yes, and closing the project ticket has its own yes |
-| `capture` | The tracker the new ticket goes to, for a duplicate | One ticket in one tracker, by "Where a new ticket goes", and it says which |
-| `wayfinder` | The tracker the map is in | The map and its questions in the project tracker, or in the personal tracker when the project tracker's doc keeps planning out |
-| `to-tickets` | The tracker the map or plan is in, and each tracker a new ticket goes to, for a duplicate | The plan and its work tickets in the project tracker, or as the project tracker's doc says |
-| `guide-me` | Both: maps, plans, and the state of the project from the project tracker; the person's ready work from the personal tracker | Nothing |
+| `capture` | The tracker the new ticket goes to, for a duplicate | One ticket, by "Where a new ticket goes", and its item when it is the person's; it says which tracker |
+| `tackle`, picking | The project's items on the person's list | Nothing until a ticket is chosen |
+| `tackle`, a named ticket | That ticket, and its project ticket before starting | The ticket and its item, under one yes; closing a project ticket has its own yes |
+| `wayfinder` | The tracker the map is in | The map and its questions on the project's tracker and one item for the map, or all of it on the person's list when they keep it there |
+| `to-tickets` | The tracker the plan is in, and each tracker a new ticket goes to, for a duplicate | The plan and its work tickets on the project's tracker, and an item for each work ticket that is the person's |
+| `guide-me` | The project's state from its tracker, the person's ready work from their list | Nothing |
 
-A split project tracker: everything here about the project tracker holds for each part. A ticket goes to the part that holds its kind, a link may point into any part, and each read of project tickets is one batch for each part.
+A split project tracker: everything here about the project's tracker holds for each part. A ticket goes to the part that holds its kind, a link may point into any part, and each read of project tickets is one batch for each part.
