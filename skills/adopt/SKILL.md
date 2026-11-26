@@ -7,16 +7,21 @@ description: >-
   without moving or renaming anything. Use when the user says "adopt this
   repo", "bring this project up to the standard", "add a project.yaml",
   "make this repo conform", "set up the tracker for this project", or "check
-  this repo against the standard". Do NOT use for creating a new project
-  (that is new), for updating the base block across many repos (that is
-  sync), for setting up playbook itself or the user's default tracker (that
-  is setup-playbook-profile), or for moving or renaming a repository.
+  this repo against the standard"; also to move a project that already has a
+  tracker to another one, when the user says "move this project to another
+  tracker", "we are switching trackers", or "this project outgrew my list".
+  Do NOT use for creating a new project (that is new), for updating the base
+  block across many repos (that is sync), for setting up playbook itself or
+  the user's default tracker (that is setup-playbook-profile), or for moving
+  or renaming a repository.
 ---
 
 # Adopt a repository
 
 Paths such as `references/conventions.md` are relative to the plugin's root
-folder, two levels above this skill's folder.
+folder, two levels above this skill's folder. When the person asks to move a
+project that already has a tracker to another tracker, follow
+`references/tracker-move.md` instead of the procedure below.
 
 ## Procedure
 
