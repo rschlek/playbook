@@ -24,9 +24,9 @@ doc as that file says before the first tracker call: where the doc is, empty
 roles, House rules (they can narrow this skill, never remove a
 confirmation), a split project tracker, no doc found. The doc is all this skill needs:
 no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.
-With a personal tracker, follow `references/linked-pairs.md` where a step names it,
-and run its check for pairs out of step once per session, at the first tracker use.
-With none, skip every part that says "with a personal tracker".
+With a personal tracker, follow `references/linked-pairs.md` where a step names it, and run its check once
+per session, at the first tracker use: each offer it makes (any note on the item shown first) ends its turn,
+one per turn, before the named ticket or pick. With none, skip every part that says "with a personal tracker".
 
 ## A named ticket
 
@@ -54,8 +54,8 @@ With none, skip every part that says "with a personal tracker".
 
 Only when the Layout defines Pickable work. When no tracker in the doc does,
 say picking is not set up for this tracker and ask which ticket to tackle.
-With a personal tracker, step 1 follows "Picking work" in
-`references/linked-pairs.md`; steps 2 to 4 use each candidate's own Layout.
+With a personal tracker, step 1 follows "Picking work" in `references/linked-pairs.md`; steps 2 to 4
+use each candidate's own Layout, and the pick ends in one question, with nothing beside it.
 
 1. Gather the Pickable work sources in the Layout's order. A later source
    marked merged is always added; one marked fallback is run only when fewer
