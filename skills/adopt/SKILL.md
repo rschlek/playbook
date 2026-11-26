@@ -9,18 +9,19 @@ description: >-
   "make this repo conform", "set up the tracker for this project", or "check
   this repo against the standard"; also to move a project that already has a
   tracker to another one, when the user says "move this project to another
-  tracker", "we are switching trackers", or "this project outgrew my list".
-  Do NOT use for creating a new project (that is new), for updating the base
-  block across many repos (that is sync), for setting up playbook itself or
-  the user's default tracker (that is setup-playbook-profile), or for moving
-  or renaming a repository.
+  tracker", "we are switching trackers", or "this project outgrew my list",
+  and after a move, "delete the old tickets after a move" or "clean up the
+  old tracker" (it declines to delete). Do NOT use for creating a new
+  project (that is new), for updating the base block across many repos (that
+  is sync), for setting up playbook itself or the user's default tracker
+  (that is setup-playbook-profile), or for moving or renaming a repository.
 ---
 
 # Adopt a repository
 
 Paths such as `references/conventions.md` are relative to the plugin's root
-folder, two levels above this skill's folder. When the person asks to move a
-project that already has a tracker to another tracker, follow
+folder, two levels above this skill's folder. To move a project that has a
+tracker to another, or to delete its old tickets after a move, follow
 `references/tracker-move.md` instead of the procedure below.
 
 ## Procedure
