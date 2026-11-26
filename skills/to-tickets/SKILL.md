@@ -28,7 +28,10 @@ defines the map. Find and read the tracker doc as
 covers where the doc is, empty roles, House rules (they can narrow this
 skill, never remove a confirmation), a split project tracker, and what to
 do when no doc is found. The plan's parent ticket goes in the primary tracker; each
-work ticket goes in the tracker the doc assigns its kind to.
+work ticket goes in the tracker the doc assigns its kind to. When the doc
+has a `What goes here` line, or lookup also finds the person's own list,
+"Where a new ticket goes" in `references/linked-pairs.md` decides instead;
+with that list, run its check for pairs out of step once per session.
 
 ## 1. Find the input and guard it
 
@@ -37,15 +40,16 @@ work ticket goes in the tracker the doc assigns its kind to.
   children included. If any child question ticket is still open (claimed or
   blocked ones too), stop: list them by name with links, say the plan waits
   on them, and point the user to the `wayfinder` skill. What is left under
-  Not yet specified is settled as `skills/wayfinder/MAP.md` says: plain
-  work goes into the plan as work items; anything still a question goes
-  back to `wayfinder`.
-  If the body already links a plan ticket, show it and ask whether this
-  replaces it, or whether only closing the map is left (then close it as in
-  step 3 on a yes); never create a second plan silently.
+  Not yet specified is settled as `skills/wayfinder/MAP.md` says (plain
+  work into the plan, a question back to `wayfinder`). If the body already
+  links a plan ticket, show it and ask whether this replaces it, or whether
+  only closing the map is left (then close it as in step 3 on a yes); never
+  create a second plan silently.
 - **Otherwise the plan agreed in this conversation.** Name any open question
   (an option not chosen, an "it depends", a fact still to find) and ask
   whether to map it first with the `wayfinder` skill or go ahead.
+- **A plan on the person's own list** that they ask to share with the
+  project: follow "Sharing later" in `references/linked-pairs.md`.
 
 ## 2. Write the plan
 
@@ -59,27 +63,24 @@ work ticket goes in the tracker the doc assigns its kind to.
   under the plan instead of creating new ones.
 - What "done" means for the whole.
 - The decisions it rests on, each a link to its file in `docs/decisions/`,
-  never restated. A decision from the conversation with no file yet is first
-  written as one, per "Documents" in `references/conventions.md`: always in a
-  shared project, on the user's yes in their own (if no, the plan states it
-  in one line, as it does with no repository unless the user asks for a
-  project to keep the records, which is the `new` skill).
+  never restated. A decision with no file yet is first written as one, as
+  `PLAN.md` beside this skill says.
 - A link to the map, when there is one.
 
 The plan carries no progress and no statuses. Write it and any decision file
-by the record rule in "Documents" of `references/conventions.md`.
-
-When the tracker doc gives tickets a run mode, mark a ticket unattended (an
-agent works it alone, with nobody watching) only if its `Check:` line names
-a check a machine can run: a command, test, or script whose pass or fail a
-machine observes with no person judging the result. Mark any other ticket
-for a person, including one whose done line needs a person's eyes or
-judgment ("looks right on the phone"), and say so in the ticket list.
+by the record rule in "Documents" of `references/conventions.md`. When the
+tracker doc gives tickets a run mode, mark each one as `PLAN.md` says:
+unattended only when its `Check:` line names a check a machine can run.
 
 Show the user the exact plan text, any decision file text, and the ticket
 list (title, done and check lines, any run mode, tracker, what it waits on),
-and say that the map, if there is one, closes once the plan is linked. Wait
-for a yes; that one yes covers every step below. On changes, show it again.
+and say that the map, if there is one, closes once the plan is linked. With
+the person's own list too, group the list by tracker ("your own list", or
+the project tracker's name) with a count per group; show the project ticket
+each of their items links, and an existing outcome as linked, not created.
+They may move a ticket to the other group, never onto the project's tracker
+against a `Never` line. Wait for a yes; that one yes covers every step
+below, in every tracker. On changes, show it again.
 
 ## 3. Create, after the yes
 
@@ -88,16 +89,17 @@ for a yes; that one yes covers every step below. On changes, show it again.
    It is not a child of the map; fill the map body's `Plan:` line with it
    (Mechanics' Edit).
 2. **Work tickets, first pass**: create each in plan order (or move the
-   existing ticket the user agreed to reuse) as a child of the
-   plan's parent ticket (Link parent and child), with a title stating the
-   outcome, a description someone could pick up cold, a line
+   existing ticket the user agreed to reuse) as a child of the plan's parent
+   ticket (Link parent and child), with a title stating the outcome, a
+   description someone could pick up cold, a line
    `Done when: <the result anyone could check>`, then, when a machine can
    check it, a last line
    `Check: <the command or commands a machine runs; passing means done>`,
-   and fields as New ticket says. When Parent and children is empty, or
-   the ticket belongs in the secondary tracker, it carries a
-   `Plan: <title and link>` line in its description instead, and the
-   plan's body lists it with its link (Mechanics' Edit). Links, never copies.
+   and fields as New ticket says. When Parent and children is empty, or the
+   ticket belongs in the secondary tracker, it carries a
+   `Plan: <title and link>` line in its description instead, and the plan's
+   body lists it with its link (Mechanics' Edit). Links, never copies, and
+   nothing about a plan on the person's own list goes on a project ticket.
 3. **Second pass, blocking**: link each ticket to what it waits on, using
    the real ids, as the Layout's Blocking says: the tracker's native blocking
    where it has one, else what Mechanics' Link blocking describes.

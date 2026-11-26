@@ -26,7 +26,9 @@ doc as `references/tracker-lookup.md` says, before the first tracker call:
 it covers where the doc is, empty roles, House rules (they can narrow this
 skill, never remove a confirmation), a split project tracker, and what to
 do when no doc is found. The doc is all this skill needs: no `project.yaml`, and for a
-repository's own `docs/tracker.md`, no profile.
+repository's own `docs/tracker.md`, no profile. A profile, when there is
+one, may add the person's own list, as that file's "The personal tracker"
+says.
 
 ## Procedure
 
@@ -34,11 +36,18 @@ repository's own `docs/tracker.md`, no profile.
    holds several independent outcomes, say so and capture each as its own
    ticket, one at a time. A whole plan with ordered pieces is for the
    `to-tickets` skill; say so and offer it. When you could simply do the
-   thing now in this session, say so and offer that instead.
+   thing now in this session, say so and offer that instead. When the user
+   asks to share an item from their own list with the project, follow
+   "Sharing later" in `references/linked-pairs.md`.
 2. **Pick the tracker.** With a split project tracker, use the part the doc
    assigns this kind of ticket to; ask only when the doc does not settle it.
+   When the doc has a `What goes here` line, or lookup also found the
+   person's own list, follow "Where a new ticket goes" in
+   `references/linked-pairs.md`: it decides between the project's tracker
+   and the person's own list, and what to do against a `Never` line.
 3. **Check for an existing ticket** that already covers it, with Mechanics'
-   Find by name and its quirks. When a search matches whole phrases, search
+   Find by name and its quirks. With the person's own list too, search only
+   the tracker picked in step 2. When a search matches whole phrases, search
    one distinctive word; when it comes back empty, list the likely place
    (titles only, within the tool's limit) and compare titles by meaning. A recurring ticket or the same outcome in other
    words counts. On a match, show it and ask: add a Note to it, skip, or
@@ -61,14 +70,18 @@ repository's own `docs/tracker.md`, no profile.
      description instead and the parent's body gets a line listing it with
      its link (Mechanics' Edit), never a copy. When it cannot start until
      another ticket closes, it is blocked by that ticket (Layout's Blocking).
+     An item for the person's own list that serves a project ticket starts
+     with its `Link:` line, as `references/linked-pairs.md` says.
 5. **Keep shared text clean.** In a shared project (`project.yaml` has
    `shared: true`, or a `visibility` other than private), the ticket
    holds project facts only: no personal details, nothing about people
    beyond their role in the work, no record of who said what, and no
    personal reasoning.
 6. **Show the draft**: tracker, place, title, description, done line,
-   fields, links, and any near-duplicate, marking what you inferred. Wait
-   for a yes or changes. Skip this only when the user dictated the ticket
+   fields, links, and any near-duplicate, marking what you inferred. With
+   the person's own list too, name the tracker as "your own list" or by the
+   project tracker's name; they may ask for the other one before the yes.
+   Wait for a yes or changes. Skip this only when the user dictated the ticket
    word for word, and never in a shared project.
 7. **Create it** with Mechanics' Create, then add the links with Link parent
    and child (or the parent's listing line) and Link blocking, using the new
@@ -79,6 +92,7 @@ repository's own `docs/tracker.md`, no profile.
 ## Notes
 
 - One capture, one ticket. Never re-shape other tickets while capturing
-  (a parent's listing line aside); a near-duplicate is reported, not merged.
+  (a parent's listing line, and an item being shared, aside); a
+  near-duplicate is reported, not merged.
 - Capture files work; it does not start it. Doing a ticket is the `tackle`
   skill.
