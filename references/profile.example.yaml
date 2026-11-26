@@ -31,7 +31,12 @@ scopes:
 tracker:                           # the default tracker, for a project that declares none
   kind: example-tracker            # a kind with a tracker doc at trackers/<kind>.md beside this file
   url: https://tracker.example.com/browse/{key}
+  # personal: true                 # uncomment only if you want a list of your own beside each project's tracker; a personal list is never required
   projects:                        # optional, keyed by project slug
+    example-project:
+      ref: EXAMPLE                 # with personal: true, where this project's items sit in your own list
+    another-project:
+      personal: false              # with personal: true, your own list is not used with this project
     example-upstream:              # a repo someone else owns, whose own files cannot say where its tracker doc is
       tracking:                    # same shape as in project.yaml; read only when the project's project.yaml has no tracking
         primary:
