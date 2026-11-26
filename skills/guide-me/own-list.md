@@ -1,6 +1,6 @@
 # Guide me with a list of the user's own
 
-Step 6 of the Look reads this file only when `references/tracker-lookup.md` finds a personal tracker beside the project tracker ("The personal tracker" there). With no personal tracker, nothing here applies and `guide-me` reads exactly as its `SKILL.md` says. Paths here are relative to the plugin's root folder.
+Step 6 of the Look reads this file only when `references/tracker-lookup.md` finds a personal tracker beside the project tracker ("The personal tracker" there). With no personal tracker, nothing here applies and `guide-me` reads exactly as its `SKILL.md` says. When there is no profile, there is no list of the user's own: `guide-me` goes on as its `SKILL.md` says and says nothing about a profile or a list; only a profile that exists and cannot be read is named, in one line. Paths here are relative to the plugin's root folder.
 
 ## Look
 
@@ -12,7 +12,9 @@ Step 6 of the Look reads this file only when `references/tracker-lookup.md` find
 ## Point
 
 - The work that is ready includes the ready items on the user's own list. In the ladder they are row 6, work ready to do.
+- Ready items on the user's own list are those not yet started that "Picking work" would offer; an item already started is counted with what is started, never as ready.
 - Pairs out of step are one more count in what is open, and they lead to row 6 too: `tackle`, which applies the differences on the user's yes. `guide-me` writes nothing to either tracker.
+- When no pair is out of step, say nothing at all about pairs, or about the own list matching the project's tracker.
 - The answer still names at most three tickets in all, each by its title, and says which tracker each is in.
 - The one line naming a tracker that cannot be reached is the only thing said about what was not checked.
 
