@@ -24,9 +24,10 @@ doc as that file says before the first tracker call: where the doc is, empty
 roles, House rules (they can narrow this skill, never remove a
 confirmation), a split project tracker, no doc found. The doc is all this skill needs:
 no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.
-With a personal tracker, follow `references/linked-pairs.md` where a step names it, and run its check once
-per session, at the first tracker use: each offer it makes (any note on the item shown first) ends its turn,
-one per turn, before the named ticket or pick. With none, skip every part that says "with a personal tracker".
+With a personal tracker, follow `references/linked-pairs.md` where a step names it. At the first tracker use in a
+session, bring the person's own list up to date as its "The refresh" says: when anything differs, its one summary and
+one yes are the whole turn; when nothing differs, say nothing. With the project's tracker out of reach, follow "When a
+tracker cannot be reached". With none, skip every part that says "with a personal tracker".
 
 ## A named ticket
 
@@ -45,17 +46,16 @@ one per turn, before the named ticket or pick. With none, skip every part that s
 4. If another installed skill clearly fits this kind of ticket, offer it;
    invoke it only on the user's yes, then close out unless that skill
    closed the ticket itself.
-5. Otherwise Start it as the Layout says, assigning it to the user where
-   Start says so (with a personal tracker, as "At start" in
-   `references/linked-pairs.md` says), and do the work with the user. When
-   the ticket is vaguer than its title, agree the scope first. Then close out.
+5. Otherwise Start it as the Layout says, assigning it to the user where Start says so (with a personal tracker,
+   first read its one project ticket and start nothing held by someone else or closed: "Writing to a project
+   ticket"), and do the work with the user. When the ticket is vaguer than its title, agree the scope first. Then close out.
 
 ## Pick a ticket
 
 Only when the Layout defines Pickable work. When no tracker in the doc does,
 say picking is not set up for this tracker and ask which ticket to tackle.
-With a personal tracker, step 1 follows "Picking work" in `references/linked-pairs.md`; steps 2 to 4
-use each candidate's own Layout, and the pick ends in one question, with nothing beside it.
+With a personal tracker, step 1 gathers from the person's own list as "Picking work" in `references/linked-pairs.md`
+says; steps 2 to 4 use each candidate's own Layout, and the pick ends in one question, with nothing beside it.
 
 1. Gather the Pickable work sources in the Layout's order. A later source
    marked merged is always added; one marked fallback is run only when fewer
@@ -89,8 +89,8 @@ close it.
   When the user does the last step (posts the form, makes the call), close
   it only after they confirm it happened. The closing note is an ordinary
   note; a standalone ticket gets nothing else (no record, no offer of a
-  project or folder). With a personal tracker, then follow "Keeping a pair in
-  step" in `references/linked-pairs.md`: a project ticket closes on its own yes.
+  project or folder). With a personal tracker, closing the item on the person's own list is the ordinary close; a project
+  ticket closes on its own yes, its note shown first, and the items that link it close too ("Writing to a project ticket").
 - **Stopped partway**: always leave a Note saying where it stands and what
   comes next. Never mark it done.
 - **Cannot proceed**: leave a Note naming the blocker; when the blocker is
