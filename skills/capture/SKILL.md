@@ -81,8 +81,10 @@ says.
    fields, links, and any near-duplicate, marking what you inferred. With
    the person's own list too, name the tracker as "your own list" or by the
    project tracker's name; they may ask for the other one before the yes.
-   Wait for a yes or changes. Skip this only when the user dictated the ticket
-   word for word, and never in a shared project.
+   Wait for a yes or changes. On changes, show it again: after any change,
+   the tracker included, show the whole draft with everything it will
+   write, and wait for the yes. Skip this only when the user dictated the
+   ticket word for word, and never in a shared project.
 7. **Create it** with Mechanics' Create, then add the links with Link parent
    and child (or the parent's listing line) and Link blocking, using the new
    ticket's real id.

@@ -31,7 +31,8 @@ do when no doc is found. The plan's parent ticket goes in the primary tracker; e
 work ticket goes in the tracker the doc assigns its kind to. When the doc
 has a `What goes here` line, or lookup also finds the person's own list,
 "Where a new ticket goes" in `references/linked-pairs.md` decides instead;
-with that list, run its check for pairs out of step once per session.
+with that list, run its check once per session, naming it to the user only
+as checking that their own list still matches the project's tickets.
 
 ## 1. Find the input and guard it
 
@@ -63,24 +64,23 @@ with that list, run its check for pairs out of step once per session.
   under the plan instead of creating new ones.
 - What "done" means for the whole.
 - The decisions it rests on, each a link to its file in `docs/decisions/`,
-  never restated. A decision with no file yet is first written as one, as
-  `PLAN.md` beside this skill says.
+  never restated; one with no file yet is first written as `PLAN.md` says.
 - A link to the map, when there is one.
 
 The plan carries no progress and no statuses. Write it and any decision file
-by the record rule in "Documents" of `references/conventions.md`. When the
-tracker doc gives tickets a run mode, mark each one as `PLAN.md` says:
-unattended only when its `Check:` line names a check a machine can run.
+by the record rule in "Documents" of `references/conventions.md`. Mark any
+run mode as `PLAN.md` says.
 
 Show the user the exact plan text, any decision file text, and the ticket
 list (title, done and check lines, any run mode, tracker, what it waits on),
 and say that the map, if there is one, closes once the plan is linked. With
-the person's own list too, group the list by tracker ("your own list", or
-the project tracker's name) with a count per group; show the project ticket
-each of their items links, and an existing outcome as linked, not created.
-They may move a ticket to the other group, never onto the project's tracker
-against a `Never` line. Wait for a yes; that one yes covers every step
-below, in every tracker. On changes, show it again.
+the person's own list too, group the list under "your own list" and the
+project tracker's own name, with a count per group; show the project ticket
+each of their items links, and an existing outcome as linked, not created;
+they may move a ticket to the other group, never against a `Never` line.
+With no such list and nothing in the doc keeping a ticket off the project's
+tracker, say nothing about a list of their own. Wait for a yes; that one
+yes covers every step below. On changes, show it again.
 
 ## 3. Create, after the yes
 
