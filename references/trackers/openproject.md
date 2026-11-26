@@ -15,6 +15,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Comment: add a comment to the work package's activity.
 - Change status: update the work package's status. Only statuses the workflow allows for that type and role are accepted; when one is refused, read the allowed statuses and ask. A work package carried to another tracker is closed with <the rejected or dropped status>, else <the done status>, with `Moved to:` followed by the new ticket's address added at the end of its subject, after a space, since the tool searches subjects only (never only in a comment; the closing comment may say it in words). Statuses and types are set up in the web admin and cannot be created or changed through the tool.
 - Assign: set the assignee; "assign to me" uses the current user, read once per session.
+- Who the current user is: the user the connected tool is signed in as, read with its current user operation once per session, compared with a work package's assignee by id. A skill reads it before it says any ticket is or is not the person's, and never infers it from who holds the most tickets.
 - Create: create a work package in the project with its type, subject, and description, and its parent where it has one.
 - Edit: update the work package's subject or description. A description is replaced whole: to add a line, read it, add the line, and send it all back.
 - Link parent and child: set the child's parent. The parent's children are listed with a filter on parent.

@@ -40,6 +40,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Comment: add a dated bullet under `## Log`, adding the heading when it is missing. (A map's body has its own `## Notes` section; the log is separate.)
 - Change status: edit the `Status` line. A ticket carried to another tracker is closed as `Status: dropped`, with the header line `Moved to:` followed by the new ticket's address, last among the header lines.
 - Assign: set the `Assignee` line to the user's own handle: the one the user gives, else the git user name (`git config user.name`). Never the project's `owner` unless that is the user.
+- Who the current user is: the output of `git config user.name` in the tracker's repository, or the handle the user gave (see Assign), compared exactly with the `Assignee` line. A skill reads it before it says any ticket is or is not the person's, and never infers it from who holds the most tickets.
 - Create: write a new file with the next id, `Status: open`, and `Created` set to today.
 - Edit: change the title line or the body text in the file; leave the header lines to the operations that own them.
 - Link parent and child: a `Parent` line in the child.
@@ -50,6 +51,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
   - Find all: `grep -rlF "Link: <tracker address>" docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "Link: <tracker address>" -SimpleMatch -List`, both covering every folder under `docs/tickets/`, where `<tracker address>` is the start that every ticket address in that project tracker shares.
 - Quirks:
   - A ticket change is a file change: commit it by path, with the work it belongs to or on its own with a message naming the ticket. In a repo other people use, it goes through review like any change.
+  - To the person, a change is "saved": a commit id, a branch name, and whether there is a remote are not said unless the person asks.
   - Two branches can take the same id. Before committing a new ticket on a branch, check the main branch for that id and take the next free one.
 
 ## Layout
