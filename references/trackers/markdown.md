@@ -23,6 +23,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
     Blocked by: <ids of blocking tickets, comma separated>
     Due: <YYYY-MM-DD, only when something must happen by then>
     Created: YYYY-MM-DD
+    Moved to: <the new ticket's address, only on a ticket carried to another tracker>
 
     <what the ticket asks; for a parent, the plan; for a map, the map body>
 
@@ -37,7 +38,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Find by name: read every title with `grep -rm1 "^# " docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "^# " -List`, and match titles and file names by meaning; search the files' text, in every folder under `docs/tickets/`, for one distinctive word when that is not enough.
 - Fetch: read the whole file, the files its `Parent` and `Blocked by` lines name, and its children (the files whose `Parent` line names its id).
 - Comment: add a dated bullet under `## Log`, adding the heading when it is missing. (A map's body has its own `## Notes` section; the log is separate.)
-- Change status: edit the `Status` line.
+- Change status: edit the `Status` line. A ticket closed because it was carried to another tracker also gets the header line `Moved to:` followed by the new ticket's address, last among the header lines.
 - Assign: set the `Assignee` line to the user's own handle: the one the user gives, else the git user name (`git config user.name`). Never the project's `owner` unless that is the user.
 - Create: write a new file with the next id, `Status: open`, and `Created` set to today.
 - Edit: change the title line or the body text in the file; leave the header lines to the operations that own them.
@@ -54,7 +55,6 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 ## Layout
 
 - Where: `docs/tickets/` in this repository, and every folder under it; for a personal list kept in a private project of its own, `docs/tickets/` in that project, named by its slug, with a subfolder for each project's place
-- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: tickets anywhere under `docs/tickets/`, subfolders included, with `Status: open` or `started` that are not blocked, found with the search in Queries (`grep -rlE "^Status: (open|started)" docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "^Status: (open|started)" -List`)<, narrowed further if you like, such as by Assignee>
 - Ranking: `started` before `open`, then the earliest `Due` (tickets without one after), then the lowest id first
 - Excluded: <what is never offered, such as tickets of Type map and the question tickets under a map, which the wayfinder skill works>

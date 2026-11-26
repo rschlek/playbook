@@ -13,7 +13,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Find by name: search tasks with one distinctive keyword (`find-tasks` with `searchText`). Search is phrase matching, not word matching, so a longer query misses a reworded task; when a search comes back empty, list the likely project or section without a search term and compare titles by meaning.
 - Fetch: load the task (`fetch-object`, with its children), its comments (`find-comments`), and the description of the project and section it sits in. The title is rarely the whole story. Searches return a section's id, not its name: read the project's sections (`find-sections`), or the project overview, which names them.
 - Comment: add a comment on the task (`add-comments`).
-- Change status: a task is open or complete. Complete it (`complete-tasks`); reopen it (`uncomplete-tasks`). Completing a recurring task rolls it to its next date and keeps the recurrence.
+- Change status: a task is open or complete. Complete it (`complete-tasks`); reopen it (`uncomplete-tasks`). Completing a recurring task rolls it to its next date and keeps the recurrence. A task closed because it was carried to another tracker first gets a comment with the line `Moved to:` followed by the new ticket's address.
 - Assign: assignees exist only in a shared project (`manage-assignments`, after checking the person collaborates on that project). A personal project has no assignee.
 - Create: add a task (`add-tasks`) with its project or section, content, description, labels, priority, and date as Layout's New ticket says. A section id implies its project.
 - Edit: change a task's title or description with `update-tasks` (`content`, `description`), sending only the fields that change. A description is replaced whole: to add a line, read it, add the line, and send it all back.
@@ -36,7 +36,6 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 ## Layout
 
 - Where: <the projects (and sections) this doc covers, or "all projects">
-- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <a Todoist filter query, such as `(today | overdue)`; then any fallback source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates, such as overdue first, then priority p1 to p4, then date>
 - Excluded: <what is never offered, such as a section or label that holds ideas rather than work; the map and question labels, or with the fallback markers, titles starting with a wayfinding prefix>

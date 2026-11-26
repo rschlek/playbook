@@ -13,7 +13,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Find by name: `gh issue list --state all --limit 200 --search "<words> in:title"`; check each match's number and state before using it.
 - Fetch: `gh issue view <n> --comments` for the body, labels, assignees, and comments, plus any linked pull request. Children: `gh api --paginate repos/{owner}/{repo}/issues/<n>/sub_issues`.
 - Comment: `gh issue comment <n> --body-file <file>`.
-- Change status: an issue is open or closed. `gh issue close <n> --reason completed` or `--reason "not planned"`, with `--comment` for the closing note; `gh issue reopen <n>`. Any finer state is a label: `gh issue edit <n> --add-label <label> --remove-label <label>`.
+- Change status: an issue is open or closed. `gh issue close <n> --reason completed` or `--reason "not planned"`, with `--comment` for the closing note; `gh issue reopen <n>`. An issue closed because it was carried to another tracker has the line `Moved to:` followed by the new ticket's address in its closing comment. Any finer state is a label: `gh issue edit <n> --add-label <label> --remove-label <label>`.
 - Assign: `gh issue edit <n> --add-assignee @me`.
 - Create: `gh issue create --title "<title>" --body-file <file>`, with `--label` and `--assignee` as Layout's New ticket says. It prints the new issue's URL; its number is the last part.
 - Edit: `gh issue edit <n> --title "<title>"` or `--body-file <file>`. The body is replaced whole: to add a line, read it, add the line in the file, and write it all back.
@@ -34,7 +34,6 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 ## Layout
 
 - Where: this repository's issues
-- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <a search, such as open issues assigned to me with the label ready; then any fallback source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates, such as a priority label, then oldest first>
 - Excluded: <labels that are never offered, such as ideas or questions; the map and question labels, or with the fallback markers, titles starting with a wayfinding prefix>

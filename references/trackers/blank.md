@@ -28,7 +28,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Find by name: <how to search for a ticket by its title, and how the search matches (whole phrase or words)>
 - Fetch: <how to load a ticket in full: body, comments, children, relations, and anything left out unless asked for>
 - Comment: <how to add a comment or note>
-- Change status: <how to change a ticket's status, and what limits which statuses are allowed>
+- Change status: <how to change a ticket's status, and what limits which statuses are allowed; and where a ticket closed because it was carried to another tracker keeps its line `Moved to:` followed by the new ticket's address, by default the same place a closing note goes>
 - Assign: <how to assign a ticket to the user, if the tracker has assignees>
 - Create: <how to create a ticket, and the fields a create needs>
 - Edit: <how to change a ticket's title or body, and whether the body is replaced whole>
@@ -43,7 +43,6 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 ## Layout
 
 - Where: <the tracker locations this doc covers>
-- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <the query for tickets that may be offered as work now, in the tracker's own query language; then any later source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates>
 - Excluded: <what is never offered, and how to recognise it; with title-prefix wayfinding markers, the tickets whose title starts with one>
