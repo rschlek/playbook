@@ -59,18 +59,18 @@ A project keeps three things apart (a standalone ticket lives only in the tracke
 
 Set up a project:
 
-- `setup-playbook-profile`: set up playbook for the user, once per machine: create, show, or change the profile, and connect the tracker through a tracker doc checked against the live tracker.
+- `setup-playbook-profile`: set up playbook for the user, once per machine: ask how they keep track of their work, create, show, or change the profile, and connect the tracker through a tracker doc checked against the live tracker. A list of their own is never required.
 - `new`: create a new project to the standard, its tracker doc included.
 - `adopt`: bring an existing repository up to the standard in place, and set up its tracker.
 - `sync`: bring every adopted project's base block and conventions copy up to date in one run, migrating project-guide repositories.
 
 The work loop:
 
-- `wayfinder`: chart a large or foggy piece of work as a decision map in the tracker, one question ticket per open question, and resolve them one at a time. Started when the user asks for it or agrees to `guide-me`'s offer, never on the agent's own initiative. When the last question is answered it asks whether to create the tickets now.
-- `to-tickets`: turn a finished plan into a parent ticket holding the plan and the work tickets under it, in order, with blocking, then close the map. It shows everything first and creates nothing before the user's yes.
-- `capture`: add one well-formed ticket to the right tracker and place.
-- `tackle`: do a ticket the user names, or pick one worth doing now, and close it out honestly.
-- `guide-me`: say where the work stands in the flow, name the one skill that fits next, and start it on the user's yes; it changes nothing itself.
+- `wayfinder`: chart a large or foggy piece of work as a decision map in the tracker the project's doc puts planning in, one question ticket per open question, and resolve them one at a time. Started when the user asks for it or agrees to `guide-me`'s offer, never on the agent's own initiative. When the last question is answered it asks whether to create the tickets now.
+- `to-tickets`: turn a finished plan into a parent ticket holding the plan and the work tickets under it, in order, with blocking, then close the map. It shows everything first and creates nothing before the user's yes. When the user keeps a list of their own, the review groups the tickets by the tracker each goes to, and one yes covers both.
+- `capture`: add one well-formed ticket to the right tracker and place: the project's tracker, or the user's own list when they keep one, by the rule in the project tracker's doc, and it says which.
+- `tackle`: do a ticket the user names, or pick one worth doing now, and close it out honestly. With a list of the user's own, picking starts from that list after checking the project tickets behind it; an item and the project ticket it links start under one yes, and the project ticket closes only on its own yes.
+- `guide-me`: say where the work stands in the flow, name the one skill that fits next, and start it on the user's yes; it changes nothing itself. With a list of the user's own, it also counts the items there that no longer match their project tickets and offers `tackle` to set them right.
 
 Thinking:
 

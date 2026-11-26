@@ -29,7 +29,7 @@ Skip what you do not need:
 ## Where things live
 
 - **The repository** holds the work and the project's own context: one problem definition per problem in `docs/problems/`, one file per decision in `docs/decisions/`, dated research documents under `docs/`.
-- **The tracker** holds the work: maps, question tickets, the plan (in its parent ticket's body), and work tickets, each with its status.
+- **The tracker** holds the work: maps, question tickets, the plan (in its parent ticket's body), and work tickets, each with its status. Most people use one tracker. A person who also keeps a list of their own beside a tracker the team shares reads "A list of your own beside the team's tracker" below; nobody else needs it.
 - **Agent memory** is outside this plugin: nothing here reads or writes it.
 
 ## Worked example: approval for a new data pipeline
@@ -82,6 +82,62 @@ Later sessions finish the assessment and the deletion job. When "Submit the appr
 Someone wants their household paperwork in one filing system before tax season. They already know what that means, so there is nothing to map. They need no project or repository for this: they `capture` three tickets in their own tracker: "Scan last year's receipts", "Sort the scans into folders by year", "Shred the paper originals", the third blocked by the first.
 
 Over a few evenings they `tackle` one at a time. The receipts ticket stops partway one night, with the note *January to June scanned; the July to December box is in the hall cupboard*, and finishes the next. No decision files and no research: nothing was decided that a future reader would wonder about. If the work had grown into a real choice (which filing system to buy, say), `grill-me` would sharpen it and the choice would get a decision file.
+
+## A list of your own beside the team's tracker
+
+Most people keep one tracker, and nothing in this section applies to them: every skill works as the rest of this page says. Read on only if you keep a list of your own as well as a tracker your team shares.
+
+When playbook is set up, it asks how you keep track of your work. A list of your own is never required; a to-do tool you already use can be that list.
+
+- **The team's tracker** (playbook calls it the project tracker) is the one everyone on the project sees. It answers: what does the project need, and who is on what?
+- **Your own list** (the personal tracker) is seen only by you, across all your projects. It answers: what do I do today?
+
+An item on your own list that serves a team ticket carries one extra line, its **link**: `Link:` and that ticket's web address. Links run one way, from your list to the team's tracker, as the arrows below show. Nothing is copied, and nothing is added to the team's ticket to point back.
+
+```
+your own list (only you)             the team's tracker (everyone)
+what I do today                      what the project needs, who is on what
+
+Get the new supplier prices ---+
+                               +---> The spring price list is published
+Update the price sheet --------+       (assigned to you, started)
+
+Look into the slow checkout page --> The checkout page loads in two seconds
+
+Book the dentist                     (no link: yours alone)
+```
+
+The team's tracker doc (the file that tells the agent how that tracker works) says once what goes on it: everything, plans included, or only **outcomes**, results someone outside the work would notice are finished. At "everything", plans and work anyone could pick up go on the team's tracker, and your own list holds your steps for tickets you hold and what is yours alone. At "outcomes", the steps toward each result stay on the list of the person doing them. Either way, the agent shows where each new ticket goes before you say yes.
+
+### Example: a week with the spring price list
+
+A small shop team keeps its tracker at "outcomes". At Monday's planning, the team's ticket "The spring price list is published" is assigned to one person, who also keeps a list of their own.
+
+**Monday: the steps go on their own list.** They type *Put two steps on my list for the price list ticket: get the new prices from the three suppliers, and update the price sheet.* The agent (through `capture`, the skill that adds one ticket) takes them one at a time:
+
+> For your own list: "Get the new supplier prices", linked to the team's ticket "The spring price list is published". Done when: all three prices are in hand. Add it?
+
+They say yes, and the same for the second step. They also ask to put *Look into the slow checkout page* on their own list, linked to the team's ticket "The checkout page loads in two seconds", which nobody has taken yet.
+
+**Tuesday morning: picking work.** They type *What should I work on?* The agent (through `tackle`, the skill for doing work) reads their own list first, checks the team's tickets behind it, and offers a few:
+
+> From your own list: "Get the new supplier prices", for the spring price list (about an hour, three emails); "Look into the slow checkout page" (about two hours). Which one?
+
+They type *The first one.* The agent asks once, *Start it on your own list and mark the team's ticket as started?*, and one yes does both.
+
+**Wednesday: a step is finished.** *The supplier prices are all in.* The agent closes the step on their own list. The team's ticket stays as it is, because the other step is still open.
+
+**Thursday: the team's ticket closes on their yes.** When the price sheet is updated too, the agent asks a separate question, because the team reads what is posted:
+
+> That was the last open step for "The spring price list is published". Close it on the team's tracker with this note? "New prices from all three suppliers are in the price sheet."
+
+They change a word of the note and say yes.
+
+**Friday morning: a teammate took a ticket.** Overnight a teammate took "The checkout page loads in two seconds". Asked what to work on, the agent leaves the checkout item out and names who holds the ticket:
+
+> "Look into the slow checkout page" is on your own list, but its team ticket is now assigned to a teammate. Close it on your list?
+
+Where each ticket sits, and why: the two results are on the team's tracker, because the whole team cares whether they are done. The steps are on one person's own list, each linked to the result it serves, because only that person tracks them. With no list of their own, the agent would say the team's tracker takes only outcomes, offer to set up a list, and put no steps on the team's tracker.
 
 ## Which skill when
 
