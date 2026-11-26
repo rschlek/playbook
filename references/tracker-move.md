@@ -12,7 +12,7 @@ The old place is where the project's tickets are now: the person's own list, or 
 - A request that plainly asks for a move is the yes to start. When the words are less sure, ask once: "Would you like me to move <project> to another tracker? Nothing gets deleted, and its open tickets can come across now or later." Start on a yes.
 - Find the project's tracker as `references/tracker-lookup.md` says. A project with no tracker of its own yet is not a move: carry on with `adopt`'s ordinary steps, which set one up.
 - When the project already points at the new tracker and its old place is found as "Where the old tracker is recorded" says, the switch is done: go to the carry.
-- Moving a project onto the person's own list is not covered here: say so, and that its tickets stay where they are.
+- Moving a project onto the person's own list is not covered here: see "What it never does".
 
 ## How it talks
 
@@ -40,6 +40,8 @@ The carry finds the old place later from what already exists, with no new settin
 
 A doc beside the profile is never removed by a move.
 
+The old tracker stays known, for the refresh that repoints teammates' items, for as long as the switch commit stays in the project's history, which is for good, so nothing more is needed from the person who moved the project; where the tracker was named only in a profile, each person's own entry there is their record of it.
+
 ## The carry
 
 ### Finding the open tickets
@@ -51,11 +53,13 @@ A doc beside the profile is never removed by a move.
 
 ### The review
 
+When the old place is a project's tracker and other people hold some of its tickets, say first, in one plain line, that bringing them across changes tickets other people hold, and that each of them will find the new address on the old ticket, such as "Some of these tickets are other people's: I'll close each old one with a line giving its new address, so they can follow it." The review's yes covers it.
+
 One list of every open ticket found, by title, all ticked by default, grouped so it can be read: each plan with its open tickets under it, each map with its open questions under it, then single tickets. Beside a title, only what the person needs to decide: started, who holds it, what it waits on, why it is unticked. Then:
 
 - the count of tickets that will come across, and one line with the count of finished tickets that stay where they are;
 - a ticket the person marked private (by a label, a place, or words in it saying so, or one they call private now) is unticked by default, with the reason beside it;
-- a ticket held by someone else on a project's tracker is unticked and stays so, with who holds it: that person brings it across when they run the move themselves (see "Writing to a project ticket" in `references/linked-pairs.md`). Where the project's tickets are not the person's to move at all, say so and carry nothing;
+- on a project's tracker, a ticket held by someone else is in the review and ticked by default like the rest, shown with who holds it; who holds it and its state come across, and on the one yes its old ticket is closed with its `Moved to:` line whoever holds it, as "Writing to a project ticket" in `references/linked-pairs.md` allows for a move the person asked for;
 - from the person's own list, each ticket stays theirs unless they say it is for someone else and name who;
 - when the old place is a project's tracker and the person keeps a list of their own, one line with the count of their items that point at tickets coming across, which will point at the new ones.
 
@@ -91,7 +95,7 @@ Shall I bring the ticked ones across to <new tracker>?
 3. Right after each ticket is created, before the next, its old ticket gets its line, as "What happens to each old ticket" says. Nothing is closed yet.
 4. Second pass, relations: what waits on what, written with the new doc's Blocking, only between two tickets that have both come across, in this run or an earlier one. Read each relation before writing it, so none is written twice. A relation to a ticket left behind or finished is written in words in the ticket that came across: one line naming that ticket, its old address, and that it stayed behind or is done; a parent left behind is named the same way.
 5. Then the closes on the old side, as below, children before parents, since in some trackers closing a parent closes what is under it.
-6. Report: how many came across, each by title with its new address; what was left behind; what stayed finished; anything held by someone else, unassigned, or not done, and why.
+6. Report: how many came across, each by title with its new address; what was left behind; what stayed finished; anything left unassigned or not done, and why.
 
 ### What happens to each old ticket
 
@@ -99,7 +103,7 @@ The new ticket's address has the form "The link" in `references/linked-pairs.md`
 
 - From the person's own list, and still theirs: the item stays open on their list and gains the `Link:` line, where the list's doc's Link says. It is now their way into the ticket on the new tracker; say "it stays on your list and now points at the ticket on <new tracker>". A plan's parent item and a map's question items get no item by "Where a new ticket goes", so, as "Sharing later" says, they close with a line saying where they went; a plan's parent item that still holds items that stay is the exception, and stays open with its `Link:` line until the plan's ticket closes.
 - From the person's own list, handed to someone else: the item gains the `Link:` line when its ticket is created, and is closed at the end with a line saying where it went.
-- From one project's tracker to another: the old ticket gets one line, `Moved to:` and the new ticket's address, where the old doc says that line goes, and is closed at the end the way the old doc says; where it names no way for a moved ticket, as its Done says, with that line as the note. Teammates who keep a list of their own have their items pointed at the new address at their next refresh (see "The refresh" in `references/linked-pairs.md`). The person's own items that link it are pointed at the new address under this same yes, as the review's line said.
+- From one project's tracker to another, whoever holds the ticket: the old ticket gets one line, `Moved to:` and the new ticket's address, kept where the old tracker's doc says, and is closed at the end the way that doc says a carried ticket is closed. Teammates who keep a list of their own have their items pointed at the new address at their next refresh (see "The refresh" in `references/linked-pairs.md`). The person's own items that link it are pointed at the new address under this same yes, as the review's line said.
 - Left behind: unchanged. Finished: never carried, unchanged.
 
 ## Stopping part way, and running it again
@@ -116,7 +120,8 @@ A person with no list of their own moves a project the same way, and hears nothi
 
 - Delete anything: no ticket, no item, no doc beside the profile. An old `docs/tracker.md` that leaves the working files stays in the repository's history.
 - Carry a finished ticket, or carry any ticket twice.
-- Write a ticket's text onto a tracker other people see without the person's yes to the review, or write to a ticket held by someone else.
+- Write a ticket's text onto a tracker other people see without the person's yes to the review, or write to a ticket held by someone else beyond closing a carried one with its `Moved to:` line under that yes.
+- Move a project onto the person's own list: say plainly, "I can't move a project onto your own list; its tickets stay on <tracker>, and you can keep your own items for the ones that are yours."
 - Move anything back: a carried ticket stays on the new tracker, and one that should not be there is closed the way that tracker's doc says. An old ticket closed by a move is not reopened.
 - Change the profile's default tracker, or start any ticket that was not already started.
 
