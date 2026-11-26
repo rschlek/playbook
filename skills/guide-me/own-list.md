@@ -12,7 +12,7 @@ Step 6 of the Look reads this file only when `references/tracker-lookup.md` find
 ## Point
 
 - Ready items on the user's own list count as work that is ready (row 6 of the ladder). A project ticket and its item count once. An item already started is counted with what is started, never as ready.
-- What differs is one line in what is open: the summary "The refresh" there describes, as counts in plain words (such as new tickets that are the user's, tickets a teammate took, items finished whose tickets are still open), with no yes asked for it here. It leads to row 6, `tackle`, which brings the user's own list up to date on one yes.
+- What differs is one sentence of running prose inside the usual answer, never a list or bullets, and the whole answer stays at about five lines: the summary "The refresh" there describes, as counts in plain words (such as new tickets that are the user's, tickets a teammate took, items finished whose tickets are still open), with no yes asked for it here. It leads to row 6, `tackle`, which brings the user's own list up to date on one yes.
 - Say what differs at the first Look in a session that finds it; a later Look in the same session says it again only when the user asks.
 - When nothing differs, say nothing about it at all: not that the lists match, nor that anything was compared.
 - The answer still names at most three tickets in all, each by its title, and says which tracker each is in: "your own list", or the project tracker by its own name or "the team's tracker".

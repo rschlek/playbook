@@ -1,0 +1,24 @@
+# Plain words for the answer
+
+The person reading a `guide-me` answer may never have used the plugin and may not be technical. They must be able to tell what a yes will do before they give it.
+
+- A word of the plugin's own (tracker, ticket, map, plan, question ticket) is said in everyday words, or explained in a few words the first time an answer uses it: a ticket is a to-do; the tracker is where the project's to-dos are kept; a map is a list of the questions to settle before the way is clear; a question ticket is one of those questions.
+- No file path, folder, or kind of tracker is said unless the person asks.
+- What is absent is not listed. When nothing is started or open, say so in one plain sentence, such as "Nothing is on the list yet."
+- The next step is said first by what will happen, in everyday words, with the skill's name after it in backticks. The closing question asks about that action in everyday words, never "Start <skill> now?".
+
+What will happen, and the question, for each skill the answer may offer. Fit the words to the moment; these show the kind of sentence meant.
+
+| Skill | What will happen | The question |
+|---|---|---|
+| `setup-playbook-profile` | I'd ask you a few things and then set up where your to-dos are kept. | Shall we set that up? |
+| `new` | I'd set up a folder for the project with the usual starting files, showing you what I'll make first. | Shall I set up the project? |
+| `adopt` | I'd check this folder against the usual setup and add what is missing, showing you everything first. | Shall I check it? |
+| `grill-me` | I'd ask you a few questions about it, one at a time, to turn it into a plan. | Shall we start with those questions? |
+| `wayfinder`, a new map | I'd write down the questions to settle before the way is clear, so we can work through them over several sittings. | Shall we write those questions down? |
+| `wayfinder`, an open map | I'd take the next open question with you and settle it. | Shall we take the next question? |
+| `to-tickets` | I'd turn the plan into a list of to-dos, showing you each one before anything is written. | Shall I turn it into to-dos? |
+| `tackle` | I'd pick one of the to-dos with you and work on it. | Shall we pick one and get going? |
+| `tackle`, when your own list differs | I'd bring your own list up to date, showing you every change first, then pick a to-do with you. | Shall I bring your list up to date? |
+| `capture` | I'd write down the next thing you want done as a to-do. | Shall we write down the next thing? |
+| `untangle` | I'd go through it with you in plain words, one small decision at a time. | Shall we go through it step by step? |
