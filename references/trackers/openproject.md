@@ -1,5 +1,12 @@
 # Tracker: OpenProject
 
+What this tracker keeps beyond the basics, each built in, kept as a line of text in the ticket, or not kept:
+
+- One ticket waits on another: built in, as a blocks relation.
+- Tickets grouped under a plan or a map: built in, as the parent field.
+- Kinds of ticket told apart: built in, as types, and as categories where the project has them.
+- A link to a project ticket, and finding an item by it: a line of text at the end of the subject, as Link says.
+
 ## Mechanics
 
 - Tool: the connected OpenProject tool, a client of OpenProject's API. A ticket is a work package; a project is a place. Tools name their operations differently: tracker setup checks each read operation below against the connected tool and corrects these lines in the user's copy.
@@ -12,6 +19,10 @@
 - Edit: update the work package's subject or description. A description is replaced whole: to add a line, read it, add the line, and send it all back.
 - Link parent and child: set the child's parent. The parent's children are listed with a filter on parent.
 - Link blocking: create a relation of type blocks from the blocking work package to the blocked one. Relations are the truth for blocking; a sentence in a description is not. Read what blocks a work package from its relations list.
+- Link: read only in a personal tracker's doc. A personal item that serves a project ticket carries one line, `Link:` followed by the project ticket's full web address. Nothing is written to the project ticket.
+  - Stored: at the end of the work package's subject, after a space: `<subject> Link: <address>`. The connected tool's search matches the subject and the id only and has no text filter, so a link in the description or a comment is not found through it. Where the connected tool can search descriptions, the line goes first in the description instead, once tracker setup has found a test work package there with both searches below. Never a comment.
+  - Find by ticket: run the text search on subject for `<address>` in the projects Where names, reading every page, and keep the work packages whose subject ends with `Link: <address>`.
+  - Find all: run the text search on subject for `<tracker address>`, the start that every ticket address in that project tracker shares, reading every page, and keep the work packages whose subject holds `Link: <tracker address>`.
 - Quirks:
   - Where the tool previews a write before applying it, confirm only when the preview is what was asked for.
   - Never delete a work package to close it. Deletion is permanent: there is no trash or restore, and its history, comments, and attachments go with it. Close with a closed status.
@@ -21,6 +32,7 @@
 ## Layout
 
 - Where: <the project, and any subprojects, this doc covers>
+- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <a filter on type, status, and assignee, such as open work packages of the work type assigned to me; then any fallback source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates, such as priority, then due date, then position in the backlog>
 - Excluded: <types and statuses that are never offered, such as containers or anything not yet agreed; with the fallback markers, subjects starting with a wayfinding prefix>

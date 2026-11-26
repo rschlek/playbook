@@ -1,5 +1,12 @@
 # Tracker: Todoist
 
+What this tracker keeps beyond the basics, each built in, kept as a line of text in the ticket, or not kept:
+
+- One ticket waits on another: a line of text, `Blocked by:`, in the blocked task's description; Todoist has no native dependency.
+- Tickets grouped under a plan or a map: built in, as subtasks.
+- Kinds of ticket told apart: built in, as labels.
+- A link to a project ticket, and finding an item by it: a line of text in the description, as Link says.
+
 ## Mechanics
 
 - Tool: the connected Todoist tool (Doist's official Todoist MCP server, hosted or as an app connector). A ticket is a task; a project or section is a place. The tool names below are that server's; another Todoist tool names them differently, and tracker setup checks each read operation against the connected tool and corrects these lines in the user's copy.
@@ -12,6 +19,10 @@
 - Edit: change a task's title or description with `update-tasks` (`content`, `description`), sending only the fields that change. A description is replaced whole: to add a line, read it, add the line, and send it all back.
 - Link parent and child: a child is a subtask, created with the parent's id or moved under it (`update-tasks` with `parentId`).
 - Link blocking: Todoist has no native dependency. Write one line in the blocked task's description, `Blocked by: <task title> (<task link>)`, and remove it when the blocker completes.
+- Link: read only in a personal tracker's doc. A personal item that serves a project ticket carries one line, `Link:` followed by the project ticket's full web address. Nothing is written to the project ticket.
+  - Stored: the first line of the task's description. Never a comment: the tool cannot search comments.
+  - Find by ticket: search tasks for the address alone (`find-tasks` with `searchText` set to `<address>`), and keep the tasks whose description's first line is `Link: <address>`. A search with an unescaped parenthesis in it fails.
+  - Find all: `find-tasks` with `searchText` set to `<tracker address>`, the start that every ticket address in that project tracker shares, with a limit above the number of tasks, and keep the tasks whose description's first line starts with `Link: <tracker address>`.
 - Quirks:
   - Dates: move a date with `reschedule-tasks`, which keeps a recurrence; setting `dueString` through `update-tasks` wipes it. `reschedule-tasks` errors on a task with no date, so a dateless task gets its first date through `update-tasks` `dueString`. Clear a date with `update-tasks` `dueString: "remove"` (a deadline with `deadlineDate: "remove"`).
   - Moving a task: `update-tasks` takes exactly one of `projectId`, `sectionId`, or `parentId` per call. Never send a task's existing place back in an update; it counts as a move.
@@ -25,6 +36,7 @@
 ## Layout
 
 - Where: <the projects (and sections) this doc covers, or "all projects">
+- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <a Todoist filter query, such as `(today | overdue)`; then any fallback source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates, such as overdue first, then priority p1 to p4, then date>
 - Excluded: <what is never offered, such as a section or label that holds ideas rather than work; the map and question labels, or with the fallback markers, titles starting with a wayfinding prefix>

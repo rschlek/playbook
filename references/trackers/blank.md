@@ -6,7 +6,21 @@ what an agent needs to operate this tracker with only this file in hand.
 Name the tool (the connected <product> tool, or a command line), never a
 secret. Leave a Layout or Wayfinding line empty when the step does not exist
 in this tracker; an agent skips an empty step and never invents one.
+
+Fill Link only for a personal tracker. On the user's yes, store the line
+`Link:` and a project ticket's full web address on one throwaway item, by
+default as the first line of its description, and run both searches through
+the tool. When the tool cannot find it there, try the end of the title. Keep
+the place both searches find, and never use a comment. Close the throwaway
+item afterwards, never delete it.
 -->
+
+What this tracker keeps beyond the basics, each built in, kept as a line of text in the ticket, or not kept:
+
+- One ticket waits on another: <built in (how), a line of text (which line, where), or not kept>
+- Tickets grouped under a plan or a map: <built in (how), a line of text (which line, where), or not kept>
+- Kinds of ticket told apart: <built in (how), a line of text (which line, where), or not kept>
+- A link to a project ticket, and finding an item by it: <built in (how), a line of text (which line, where), or not kept>
 
 ## Mechanics
 
@@ -20,11 +34,16 @@ in this tracker; an agent skips an empty step and never invents one.
 - Edit: <how to change a ticket's title or body, and whether the body is replaced whole>
 - Link parent and child: <how a child is attached to its parent, and how children are listed>
 - Link blocking: <the tracker's native blocking link, or the line written in the body when it has none>
+- Link: read only in a personal tracker's doc. A personal item that serves a project ticket carries one line, `Link:` followed by the project ticket's full web address. Nothing is written to the project ticket.
+  - Stored: <where the line is kept: the first line of the item's description by default; a field of the tracker's own when its tool can search that field; the end of the title when the tool can search only titles; never a comment>
+  - Find by ticket: <the one search that returns every item whose link is a given address, and how to keep only the items whose line is exactly `Link: <address>`>
+  - Find all: <the one search that returns every item that links into a given project tracker, by the start that every ticket address in that tracker shares>
 - Quirks: <anything that surprises: writes that need confirming, deletion that cannot be undone, fields that wipe others, limits, transient errors>
 
 ## Layout
 
 - Where: <the tracker locations this doc covers>
+- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <the query for tickets that may be offered as work now, in the tracker's own query language; then any later source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates>
 - Excluded: <what is never offered, and how to recognise it; with title-prefix wayfinding markers, the tickets whose title starts with one>

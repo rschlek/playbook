@@ -1,5 +1,12 @@
 # Tracker: GitHub Issues
 
+What this tracker keeps beyond the basics, each built in, kept as a line of text in the ticket, or not kept:
+
+- One ticket waits on another: built in, the blocked-by link, where the repository has it; else a line of text, `Blocked by #<n>`, in the blocked issue's body.
+- Tickets grouped under a plan or a map: built in, as sub-issues; where the repository refuses them, a line of text, `Part of #<map>`, at the top of a map question's body.
+- Kinds of ticket told apart: built in, as labels.
+- A link to a project ticket, and finding an item by it: a line of text in the body, as Link says.
+
 ## Mechanics
 
 - Tool: the `gh` command line, run from inside the repository's checkout so it infers the repository from the git remote (add `--repo <owner>/<repo>` elsewhere). A ticket is an issue. Pass any body longer than one line through a file (`--body-file`), never inline.
@@ -12,6 +19,10 @@
 - Edit: `gh issue edit <n> --title "<title>"` or `--body-file <file>`. The body is replaced whole: to add a line, read it, add the line in the file, and write it all back.
 - Link parent and child: make the child a sub-issue: `gh api -X POST repos/{owner}/{repo}/issues/<parent>/sub_issues -F sub_issue_id=<child id>`, where the id is the child's numeric id (`gh api repos/{owner}/{repo}/issues/<child> --jq .id`), not its number.
 - Link blocking: the native dependency, where the repository has it: `gh api -X POST repos/{owner}/{repo}/issues/<blocked>/dependencies/blocked_by -F issue_id=<blocker id>`, the blocker's numeric id as above. Where the call is refused, write a `Blocked by #<n>` line in the blocked issue's body.
+- Link: read only in a personal tracker's doc. A personal item that serves a project ticket carries one line, `Link:` followed by the project ticket's full web address. Nothing is written to the project ticket.
+  - Stored: the first line of the issue's body. Never a comment.
+  - Find by ticket: `gh issue list --state all --limit 1000 --search "<address> in:body" --json number,title,state,body`, keeping the issues whose body has the line `Link: <address>` exactly. Search matches whole words only, so a part of an id does not match.
+  - Find all: `gh issue list --state all --limit 1000 --search "<tracker address> in:body" --json number,title,state,body`, where `<tracker address>` is the start that every ticket address in that project tracker shares, ending at a `/`; keep the issues whose body has a line that starts `Link: <tracker address>`.
 - Quirks:
   - A placeholder such as `#<n>` in a body links to whatever issue has that number. Create issues first and write cross-references with their real numbers afterwards.
   - A label must exist before it is used: `gh label create <name>` once.
@@ -23,6 +34,7 @@
 ## Layout
 
 - Where: this repository's issues
+- What goes here: <!-- Only in a project tracker's doc; a personal tracker's doc has no such role. A level, everything or outcomes, and two optional lists, Always and Never, naming kinds of ticket, as one line such as: outcomes. Always: bugs. Never: research questions. Empty means everything. -->
 - Pickable work: <a search, such as open issues assigned to me with the label ready; then any fallback source, saying whether it is a fallback or merged>
 - Ranking: <how to order candidates, such as a priority label, then oldest first>
 - Excluded: <labels that are never offered, such as ideas or questions; the map and question labels, or with the fallback markers, titles starting with a wayfinding prefix>
