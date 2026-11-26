@@ -1,6 +1,6 @@
 # Tracker setup
 
-The procedure the `setup-playbook-profile`, `new`, and `adopt` skills follow to write a tracker doc. Read "Trackers" in `references/conventions.md` first: it defines the doc's sections, the Layout roles, and the Wayfinding operations. Paths here are relative to the plugin's root folder.
+The procedure the `setup-playbook-profile`, `new`, and `adopt` skills follow to write a tracker doc. Read "Trackers" in `references/conventions.md` first: it defines the doc's sections, the Layout roles, and the Wayfinding operations. Paths here are relative to the plugin's root folder. Moving a project that already has a tracker to another one follows `references/tracker-move.md`, which runs this setup for the new tracker first.
 
 ## Starting from how the person works
 

@@ -28,7 +28,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Find by name: <how to search for a ticket by its title, and how the search matches (whole phrase or words)>
 - Fetch: <how to load a ticket in full: body, comments, children, relations, and anything left out unless asked for>
 - Comment: <how to add a comment or note>
-- Change status: <how to change a ticket's status, and what limits which statuses are allowed; and where a ticket closed because it was carried to another tracker keeps its line `Moved to:` followed by the new ticket's address, by default the same place a closing note goes>
+- Change status: <how to change a ticket's status, and what limits which statuses are allowed; and how a ticket carried to another tracker is closed: the tracker's own closed state for work not done here where it has one, else its done state, with the line `Moved to:` followed by the new ticket's address kept where one read of the ticket returns it and the tool can search it (the first line of the description by default, the end of the title when the tool searches only titles, never a comment)>
 - Assign: <how to assign a ticket to the user, if the tracker has assignees>
 - Create: <how to create a ticket, and the fields a create needs>
 - Edit: <how to change a ticket's title or body, and whether the body is replaced whole>

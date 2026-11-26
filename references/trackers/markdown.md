@@ -38,7 +38,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Find by name: read every title with `grep -rm1 "^# " docs/tickets/`, or `Get-ChildItem docs/tickets -Recurse -Filter *.md | Select-String -Pattern "^# " -List`, and match titles and file names by meaning; search the files' text, in every folder under `docs/tickets/`, for one distinctive word when that is not enough.
 - Fetch: read the whole file, the files its `Parent` and `Blocked by` lines name, and its children (the files whose `Parent` line names its id).
 - Comment: add a dated bullet under `## Log`, adding the heading when it is missing. (A map's body has its own `## Notes` section; the log is separate.)
-- Change status: edit the `Status` line. A ticket closed because it was carried to another tracker also gets the header line `Moved to:` followed by the new ticket's address, last among the header lines.
+- Change status: edit the `Status` line. A ticket carried to another tracker is closed as `Status: dropped`, with the header line `Moved to:` followed by the new ticket's address, last among the header lines.
 - Assign: set the `Assignee` line to the user's own handle: the one the user gives, else the git user name (`git config user.name`). Never the project's `owner` unless that is the user.
 - Create: write a new file with the next id, `Status: open`, and `Created` set to today.
 - Edit: change the title line or the body text in the file; leave the header lines to the operations that own them.
