@@ -85,59 +85,64 @@ Over a few evenings they `tackle` one at a time. The receipts ticket stops partw
 
 ## A list of your own beside the team's tracker
 
-Most people keep one tracker, and nothing in this section applies to them: every skill works as the rest of this page says. Read on only if you keep a list of your own as well as a tracker your team shares.
+Most people keep one tracker, and nothing in this section applies to them: every skill works as the rest of this page says, so skip ahead to "Which skill when". Read on only if you keep a list of your own as well as a tracker your team shares.
 
 When playbook is set up, it asks how you keep track of your work. A list of your own is never required; a to-do tool you already use can be that list.
 
-- **The team's tracker** (playbook calls it the project tracker) is the one everyone on the project sees. It answers: what does the project need, and who is on what?
-- **Your own list** (the personal tracker) is seen only by you, across all your projects. It answers: what do I do today?
+- **The team's tracker** holds the project: everything needed to finish it, and who is doing what. It stands on its own, and your list changes nothing about how the team uses it.
+- **Your own list** is your view of your part: what you have to do and what is coming to you, across all your projects. You can read it anywhere, even where the team's tracker cannot be reached.
 
-An item on your own list that serves a team ticket carries one extra line, its **link**: `Link:` and that ticket's web address. Links run one way, from your list to the team's tracker, as the arrows below show. Nothing is copied, and nothing is added to the team's ticket to point back.
+A ticket on the team's tracker that is yours, or coming to you, shows on your list as a short item: the ticket's title and one line, `Link:` and the ticket's web address. Nothing else is copied, and nothing about your list is written on the team's ticket. What is only yours (a reminder, a step you keep to yourself) goes on your list alone, with no link.
 
 ```
-your own list (only you)             the team's tracker (everyone)
-what I do today                      what the project needs, who is on what
+your own list (yours, readable anywhere)     the team's tracker (everyone)
 
-Get the new supplier prices ---+
-                               +---> The spring price list is published
-Update the price sheet --------+       (assigned to you, started)
-
-Look into the slow checkout page --> The checkout page loads in two seconds
-
-Book the dentist                     (no link: yours alone)
+Write the welcome page  ---- Link: ---->     Write the welcome page
+                                               (assigned to you)
+Reread the style notes                       (nothing: yours alone)
 ```
 
-The team's tracker doc (the file that tells the agent how that tracker works) says once what goes on it: everything, plans included, or only **outcomes**, results someone outside the work would notice are finished. At "everything", plans and work anyone could pick up go on the team's tracker, and your own list holds your steps for tickets you hold and what is yours alone. At "outcomes", the steps toward each result stay on the list of the person doing them. Either way, the agent shows where each new ticket goes before you say yes.
+When the two disagree, the team's tracker is right. Once a session, when you first plan or do work with the agent, it compares the two and tells you in one line what changed; one yes brings your own list up to date, and carries your finished work across to the team's tickets that are yours. When nothing changed, it says nothing.
 
-### Example: a week with the spring price list
+### Example: a week on the new members' guide
 
-A small shop team keeps its tracker at "outcomes". At Monday's planning, the team's ticket "The spring price list is published" is assigned to one person, who also keeps a list of their own.
+A small team is writing a guide for new members. One of them keeps a list of their own.
 
-**Monday: the steps go on their own list.** They type *Put two steps on my list for the price list ticket: get the new prices from the three suppliers, and update the price sheet.* The agent (through `capture`, the skill that adds one ticket) takes them one at a time:
+**Monday: a plan goes on the team's tracker, and shows on their list.** They type *Turn the guide plan into tickets.* The agent (through `to-tickets`, the skill that files a plan) shows the plan and its four work tickets for the team's tracker: "Write the welcome page", "Write the first-week checklist", "Record the tour video", and "Ask two new members for feedback". Under them, one line:
 
-> For your own list: "Get the new supplier prices", linked to the team's ticket "The spring price list is published". Done when: all three prices are in hand. Add it?
+> The four work tickets will also show on your own list, each as its title and a link. Create all of this?
 
-They say yes, and the same for the second step. They also ask to put *Look into the slow checkout page* on their own list, linked to the team's ticket "The checkout page loads in two seconds", which nobody has taken yet.
+One yes does both.
 
-**Tuesday morning: picking work.** They type *What should I work on?* The agent (through `tackle`, the skill for doing work) reads their own list first, checks the team's tickets behind it, and offers a few:
+**Tuesday: picking from their own list.** They type *What should I work on?* The agent (through `tackle`, the skill for doing work) reads their own list:
 
-> From your own list: "Get the new supplier prices", for the spring price list (about an hour, three emails); "Look into the slow checkout page" (about two hours). Which one?
+> From your own list, ready now: "Write the welcome page" and "Write the first-week checklist". The other two wait on them. Which one?
 
-They type *The first one.* The agent asks once, *Start it on your own list and mark the team's ticket as started?*, and one yes does both.
+They type *Both, together.* The agent shows that both team tickets will be assigned to them and marked started, and both items started on their list; one yes does it.
 
-**Wednesday: a step is finished.** *The supplier prices are all in.* The agent closes the step on their own list. The team's ticket stays as it is, because the other step is still open.
+**Tuesday: a step of their own.** They type *Remind me to reread the style notes before I write. That one is just for me.* The agent (through `capture`, the skill that adds one ticket):
 
-**Thursday: the team's ticket closes on their yes.** When the price sheet is updated too, the agent asks a separate question, because the team reads what is posted:
+> On your own list only, with no link: "Reread the style notes". Add it?
 
-> That was the last open step for "The spring price list is published". Close it on the team's tracker with this note? "New prices from all three suppliers are in the price sheet."
+It stays on their list. The team never sees it.
 
-They change a word of the note and say yes.
+**Wednesday: a day away from the team's tracker.** Working from somewhere the team's tracker cannot be reached, they type *The welcome page is done, and so is the checklist.*
 
-**Friday morning: a teammate took a ticket.** Overnight a teammate took "The checkout page loads in two seconds". Asked what to work on, the agent leaves the checkout item out and names who holds the ticket:
+> I can't reach the team's tracker from here, so I'm working from your own list as it stands. Both are closed on your own list.
 
-> "Look into the slow checkout page" is on your own list, but its team ticket is now assigned to a teammate. Close it on your list?
+**Thursday: back, and one yes.** They type *What's next?* Before anything else, the agent says:
 
-Where each ticket sits, and why: the two results are on the team's tracker, because the whole team cares whether they are done. The steps are on one person's own list, each linked to the result it serves, because only that person tracks them. With no list of their own, the agent would say the team's tracker takes only outcomes, offer to set up a list, and put no steps on the team's tracker.
+> Since you were last here: you finished two items whose tickets are still open, one new ticket is yours ("Update the contact list"), and a teammate took "Record the tour video". I'll close your two tickets on the team's tracker with these notes, "Welcome page written and posted for review" and "Checklist of ten first-week steps written", add the new ticket to your list, and close the video item there. Do all of it?
+
+One yes brings both in line, and the next turn answers *What's next?*
+
+**Thursday afternoon: a ticket a teammate took.** They type *Start the feedback ticket.* The agent reads that one team ticket first:
+
+> A teammate took "Ask two new members for feedback" an hour ago, so I won't start it. Close it on your own list?
+
+They say yes, and pick the contact list instead.
+
+With no list of their own, none of this comes up: every ticket goes on the team's tracker, as in the rest of this page.
 
 ## Which skill when
 
@@ -155,7 +160,6 @@ Where each ticket sits, and why: the two results are on the team's tracker, beca
 | `tackle` | Doing a ticket, or asking what to work on | Adding a ticket (`capture`) | The work done, and the ticket closed, noted, or marked blocked |
 | `guide-me` | Unsure which step the project is on, which skill comes next, or where to start | Choosing a specific ticket (`tackle`) | Nothing of its own: it looks, points, and starts the skill that fits on your yes |
 | **Thinking** | | | |
-| `define` | You ask to write down the problem before choosing a way to solve it, whether you have a loose want or an idea already in mind | Testing a plan you already have (`grill-me`) | A problem definition in `docs/problems/`, a draft with its open questions or settled |
 | `grill-me` | Testing a plan or sharpening an idea by being questioned | You are lost in the agent's findings (`untangle`) | A shared understanding; decisions are recorded by the skill that called it |
 | `research` | A decision waits on facts from outside the project | Deciding with the user (`grill-me`) | A dated, cited document under `docs/` |
 | `prototype` | Seeing a rough version would settle a design question | Building the real thing (`tackle`) | A decision file; the throwaway is deleted or kept by choice |
@@ -167,4 +171,4 @@ Where each ticket sits, and why: the two results are on the team's tracker, beca
 - **Once per machine:** run `setup-playbook-profile`. For everyday tickets it needs only your tracker; it asks for your projects folder and scopes when you first start a project.
 - **Once per tracker kind:** the tracker setup inside the `setup-playbook-profile` skill (or `new` or `adopt` for a project with its own) writes a tracker doc from a shipped template. With no tracker yet, pick `markdown`: tickets become files in the project's repository. It proposes the steps, runs the query for pickable work so you can see what would be offered, and creates nothing in the tracker without your yes.
 - **Once per team tracker:** a team keeps its tracker doc once, as `docs/tracker.md` in one project it shares. When `new` or `adopt` sets up another of the team's projects, it asks whether a description of that tracker already exists in another project; on a yes it writes `doc`, that project's slug, on the tracker entry in `project.yaml` instead of a copy. For a repository someone else owns, the pointer goes on the project's entry in the profile's `tracker.projects` mapping, or, when the team keeps no doc of its own, a doc named for that entry (its `name`) is written beside the profile.
-- **Once per project:** only for an initiative with records to keep, `new` for fresh work or `adopt` for a repository that already exists. After that, `guide-me` tells you where you are and offers the next step.
+- **Once per project:** only for an initiative with records to keep, `new` for fresh work or `adopt` for a repository that already exists. A project can be moved to another tracker later, in pieces. After that, `guide-me` tells you where you are and offers the next step.

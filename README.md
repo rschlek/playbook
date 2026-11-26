@@ -20,7 +20,7 @@ A local checkout works the same way: pass its folder to `marketplace add`. Start
 
 ## First run
 
-1. Invoke the `setup-playbook-profile` skill. It asks which tracker you use and sets up a tracker doc for it; that is all everyday work needs. No tracker yet? Choose `markdown`: tickets are files in a repository, and nothing else is needed.
+1. Invoke the `setup-playbook-profile` skill. It starts by asking how you keep track of your work, and sets up a list of your own only if you want one. That is all everyday work needs. No tracker yet? Choose `markdown`: tickets are files in a repository, and nothing else is needed.
 2. Everyday tickets (an errand, a chore, a one-off task) need no repository and no project: `capture` and `tackle` work with the tracker doc alone.
 3. When you start an initiative that produces something and has decisions worth recording, invoke `new` for it, or `adopt` in a repository you already have. Its records (problem definitions, decisions, glossary, research) live in that repository.
 4. Invoke `guide-me` whenever you are unsure what to do, or just say "guide me": it says where things stand, names the skill that comes next, and starts it when you say yes.
@@ -61,20 +61,20 @@ Set up a project:
 
 - `setup-playbook-profile`: set up playbook for the user, once per machine: ask how they keep track of their work, create, show, or change the profile, and connect the tracker through a tracker doc checked against the live tracker. A list of their own is never required.
 - `new`: create a new project to the standard, its tracker doc included.
-- `adopt`: bring an existing repository up to the standard in place, and set up its tracker.
+- `adopt`: bring an existing repository up to the standard in place, and set up its tracker. A project can be moved to another tracker later, in pieces.
 - `sync`: bring every adopted project's base block and conventions copy up to date in one run, migrating project-guide repositories.
 
 The work loop:
 
-- `wayfinder`: chart a large or foggy piece of work as a decision map in the tracker the project's doc puts planning in, one question ticket per open question, and resolve them one at a time. Started when the user asks for it or agrees to `guide-me`'s offer, never on the agent's own initiative. When the last question is answered it asks whether to create the tickets now.
-- `to-tickets`: turn a finished plan into a parent ticket holding the plan and the work tickets under it, in order, with blocking, then close the map. It shows everything first and creates nothing before the user's yes. When the user keeps a list of their own, the review groups the tickets by the tracker each goes to, and one yes covers both.
-- `capture`: add one well-formed ticket to the right tracker and place: the project's tracker, or the user's own list when they keep one, by the rule in the project tracker's doc, and it says which.
-- `tackle`: do a ticket the user names, or pick one worth doing now, and close it out honestly. With a list of the user's own, picking starts from that list after checking the project tickets behind it; an item and the project ticket it links start under one yes, and the project ticket closes only on its own yes.
-- `guide-me`: say where the work stands in the flow, name the one skill that fits next, and start it on the user's yes; it changes nothing itself. With a list of the user's own, it also counts the items there that no longer match their project tickets and offers `tackle` to set them right.
+- `wayfinder`: chart a large or foggy piece of work as a decision map in the tracker, one question ticket per open question, and resolve them one at a time. Started when the user asks for it or agrees to `guide-me`'s offer, never on the agent's own initiative. When the last question is answered it asks whether to create the tickets now.
+- `to-tickets`: turn a finished plan into a parent ticket holding the plan and the work tickets under it, in order, with blocking, then close the map. It shows everything first and creates nothing before the user's yes. When the user keeps a list of their own, the same review says in one line that the tickets that are theirs will also show there.
+- `capture`: add one well-formed ticket to the right tracker and place, and say which; with a list of the user's own, project work still goes on the project's tracker and shows on their list when it is theirs, and what is only theirs goes on their list alone.
+- `tackle`: do a ticket the user names, or pick one worth doing now, and close it out honestly. With a list of the user's own, picking starts from that list, once it is brought up to date with the project's tracker under one yes.
+- `guide-me`: say where the work stands in the flow, name the one skill that fits next, and start it on the user's yes; it changes nothing itself. With a list of the user's own, it says in one line what has changed on the project's tracker since they were last there and offers `tackle` to bring the list up to date.
 
 Thinking:
 
-- `define`: get to the root of a problem by being asked about it, one plain question at a time, and write it down as a problem definition in `docs/problems/`, with no solution in it. For a loose want and for an idea already in mind alike. Available when the user asks to write the problem down, never started on the agent's own initiative.
+- `define`: write a problem down as a problem definition in `docs/problems/`; it starts only when the user asks for it by name.
 - `grill-me`: stress-test a plan by being asked about it, one question at a time.
 - `glossary`: pin down the project's words in its glossary, and record a hard-to-reverse decision when one comes up.
 - `research`: investigate one question from primary sources and write the findings, cited, as a dated document under `docs/`.
