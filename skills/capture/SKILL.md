@@ -45,7 +45,10 @@ says.
    goes" in `references/linked-pairs.md`: it says whether the ticket goes on
    the project's tracker or only on their own list, and when a project
    ticket also gets an item on their own list. When the project's tracker
-   cannot be reached, follow "When a tracker cannot be reached" there.
+   cannot be reached, its description not on this machine included, say so
+   in one plain line in the words of "When a tracker cannot be reached"
+   there, naming no file, folder, or project it is described in and never
+   saying "tracker doc", then go on to the draft as that section says.
 3. **Check for an existing ticket** that already covers it, with Mechanics'
    Find by name and its quirks. With the person's own list too, search only
    the tracker the ticket goes to. When a search matches whole phrases, search
