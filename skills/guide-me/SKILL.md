@@ -5,11 +5,13 @@ description: >-
   that fits next and why, and on the user's yes start it. It looks without
   changing anything: the tracker doc, project.yaml when there is one, any
   decision map and its open question tickets, any plan's parent ticket and
-  its open work tickets, and what is started or blocked. Use when the user
-  says "guide me", "where are we", "what's next", "what should I do next",
-  "where does this project stand", "which skill do I use", "I'm not sure what
-  to do", "where do I start", "I have an idea and don't know where to
-  begin", or "I want to start something new". Do NOT use to pick a specific
+  its open work tickets, what is started or blocked, and the user's own list
+  when they keep one, with any items there out of step with their tickets.
+  Use when the user says "guide me", "where are we", "what's next", "what
+  should I do next", "where does this project stand", "which skill do I
+  use", "I'm not sure what to do", "where do I start", "I have an idea and
+  don't know where to begin", or "I want to start something new". Do NOT
+  use to pick a specific
   ticket to do (that is tackle), to walk the user through decisions in plain
   language (that is untangle), or to set anything up itself (that is
   setup-playbook-profile, new, or adopt).
@@ -44,6 +46,9 @@ describes the flow.
    each open plan's open, started, and blocked work tickets.
 5. **Loose work.** When the Layout defines Pickable work, count what it
    returns, using the tool's own count or limit; do not rank or choose.
+6. **Own list.** Only when `references/tracker-lookup.md` finds a personal
+   tracker beside the project tracker: follow `own-list.md` beside this
+   skill, whose calls come on top of the five below and which adds to Point.
 
 Keep the Look small: one narrow query per step, as
 `references/tracker-lookup.md` says, about five tracker calls in all, the
