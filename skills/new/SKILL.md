@@ -37,7 +37,11 @@ folder, two levels above this skill's folder.
    Ask which tracker holds its work (the profile's default unless the user
    names another) and the project's location in it. Build the name per the
    naming rule. Stop if a folder of that name already exists under the
-   projects root.
+   projects root. When `setup-playbook-profile` sends a person's private
+   list here, ask only what it did not pass, take scope `none` when the
+   profile has no scopes, leave its tracker doc to setup, and with no host
+   for its scope keep the project on this machine with no remote, which a
+   private list allows.
 4. Copy the plugin's `template` folder to `<projects_root>/<name>`.
 5. In `project.yaml`, set `project` to the name, and `title`, `summary`, and
    `scope`, `owner` when the user named one, plus `visibility: internal` or
