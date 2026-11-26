@@ -55,17 +55,16 @@ folder, two levels above this skill's folder.
      team project the person names for that list.
    - `shared_namespaces`, optional: remote namespaces of repos other people
      use, so sync sends their updates through review.
-   Ask where to keep the file when the environment variable does not name
-   one, in plain words: "I'll keep your settings in a small file on this
-   computer, `.config/playbook/profile.yaml` in your home folder. Is that
-   all right?" (the tracker docs go in a `trackers` folder beside it). Write
-   it in the
-   example's shape and order, with only the user's answers (and any
-   `metadata` mapping the user gives, never read by the plugin), then write the
-   one-line `.playbook` pointer holding its path, unless the environment
-   variable already names it. For a private list, make its project now, as
-   that reference says. Say the result back in plain sentences, then set up
-   the tracker (step 6).
+   Keep the file at `.config/playbook/profile.yaml` in the home folder,
+   unless the environment variable names one or the person asks for
+   another place (the tracker docs go in a `trackers` folder beside it).
+   Go on to the tracker (step 6) before writing anything: one closing yes,
+   "Shall I save it?", covers everything, as that reference says. At that
+   yes, write the file in the example's shape and order, with only the
+   user's answers (and any `metadata` mapping the user gives, never read by
+   the plugin), then the one-line `.playbook` pointer holding its path,
+   unless the environment variable already names it; make a private list's
+   project; and write the tracker doc.
 4. Show. Print the profile's values grouped as in the example, say which
    file they came from and how it was found, and list the tracker docs in
    the `trackers` folder beside it.
