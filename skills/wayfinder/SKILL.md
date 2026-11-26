@@ -32,7 +32,9 @@ The destination varies: a spec to hand off, a choice to lock before planning, a 
 
 ## Find the tracker
 
-Find and read the tracker doc as `references/tracker-lookup.md` says, before the first tracker call: it covers where the doc is, empty roles, House rules (they can narrow this skill, never remove a confirmation), two trackers, and what to do when no doc is found. A map lives in the primary tracker. Do every tracker step through the doc's `## Wayfinding operations` (Map, Child ticket, Type marker, Claim, Frontier query, Resolve), with its `## Mechanics` for the calls, and obey its `## House rules`. When an operation the step needs is empty, stop and ask the user to fill it through tracker setup.
+Find and read the tracker doc as `references/tracker-lookup.md` says, before the first tracker call: it covers where the doc is, empty roles, House rules (they can narrow this skill, never remove a confirmation), a split project tracker, and what to do when no doc is found. A map lives in the project tracker (its primary part when split), or in the personal tracker, linked to the outcome ticket it serves, when the project tracker's doc keeps planning out. Do every tracker step through the doc's `## Wayfinding operations` (Map, Child ticket, Type marker, Claim, Frontier query, Resolve), with its `## Mechanics` for the calls, and obey its `## House rules`. When an operation the step needs is empty, stop and ask the user to fill it through tracker setup.
+
+With a personal tracker in use, follow `references/linked-pairs.md`: run its once-per-session check for pairs out of step at the first tracker use, and when the user asks to share a map kept in their own list, share it as its "Sharing later" says.
 
 ## Chart the map
 
@@ -40,7 +42,7 @@ The user invokes this with a loose idea.
 
 1. **Name the destination.** Invoke the `grill-me` skill and the `glossary` skill to pin down what this map is finding its way to. The destination fixes the scope, so it is settled first.
 2. **Map the frontier.** Grill again, **breadth-first**: fan out across the whole space rather than deep on one thread, surfacing the open questions and the first steps takeable now. **If this surfaces no fog** (the way is already clear and small enough for one session), you do not need a map: stop and ask the user how they would like to proceed.
-3. **Create the map** with the Map operation, its body in the shape `MAP.md` gives: Destination and Notes filled in, Answers so far empty, the fog sketched into Not yet specified. No open question is listed in the body.
+3. **Create the map** with the Map operation, its body in the shape `MAP.md` gives: Destination and Notes filled in, Answers so far empty, the fog sketched into Not yet specified. No open question is listed in the body. With a personal tracker in use, say in one line which tracker the map goes in before creating it. At `outcomes` with no personal tracker, create no map: say why and offer a list of the user's own, as point 9 of "Where a new ticket goes" in `references/linked-pairs.md` says.
 4. **Create the question tickets you can state precisely now** with the Child ticket and Type marker operations, each body the question and any known options. Then wire blocking in a **second pass**: tickets need ids before they can point at each other, and a placeholder reference can link to an unrelated ticket. Everything you cannot yet state precisely stays in Not yet specified.
 5. **Start the research.** For each research ticket, claim it, then invoke the `research` skill in a subagent with a fresh context, in parallel. When the harness has no subagents, do them inline, one at a time, or leave them on the frontier for later sessions. Each returns a dated document for `docs/` (in a shared project, its draft text, which the user sees before it is written); resolve its ticket as step 4 of "Work through the map" describes.
 6. Stop. Charting is one session's work; it hand-resolves no other ticket.

@@ -4,7 +4,7 @@ Reference for the `wayfinder` skill: the map body, the question tickets, the tic
 
 ## The map is an index
 
-The map is one ticket in the primary tracker, made with the Map operation. Its question tickets are its children. The map is an **index**, not a store: it lists the answers reached and points at the decision files that hold them. A decision lives in exactly one place, its file in `docs/decisions/`, so the map never restates it; it gives the gist in a line and links the file.
+The map is one ticket in the tracker the project's doc puts planning in, made with the Map operation. Its question tickets are its children. The map is an **index**, not a store: it lists the answers reached and points at the decision files that hold them. A decision lives in exactly one place, its file in `docs/decisions/`, so the map never restates it; it gives the gist in a line and links the file.
 
 ## The map body
 
