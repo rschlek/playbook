@@ -28,11 +28,12 @@ defines the map. Find and read the tracker doc as
 covers where the doc is, empty roles, House rules (they can narrow this
 skill, never remove a confirmation), a split project tracker, and what to
 do when no doc is found. The plan's parent ticket goes in the primary tracker; each
-work ticket goes in the tracker the doc assigns its kind to. When the doc
-has a `What goes here` line, or lookup also finds the person's own list,
-"Where a new ticket goes" in `references/linked-pairs.md` decides instead;
-with that list, run its check once per session, naming it to the user only
-as checking that their own list still matches the project's tickets.
+work ticket goes in the tracker the doc assigns its kind to. When lookup
+also finds the person's own list, `references/linked-pairs.md` adds three
+things: at this skill's first tracker use, bring their own list up to date
+as "The refresh" says, the plan waiting for the next turn; give items as
+"Where a new ticket goes" says; and when a tracker cannot be reached,
+follow the section for it.
 
 ## 1. Find the input and guard it
 
@@ -74,13 +75,10 @@ run mode as `PLAN.md` says.
 Show the user the exact plan text, any decision file text, and the ticket
 list (title, done and check lines, any run mode, tracker, what it waits on),
 and say that the map, if there is one, closes once the plan is linked. With
-the person's own list too, group the list under "your own list" and the
-project tracker's own name, with a count per group; show the project ticket
-each of their items links, and an existing outcome as linked, not created;
-they may move a ticket to the other group, never against a `Never` line.
-With no such list and nothing in the doc keeping a ticket off the project's
-tracker, say nothing about a list of their own. Wait for a yes; that one
-yes covers every step below. On changes, show it again.
+the person's own list too, add one line saying how many of these tickets
+will also show on their own list, and take the changes "Where a new ticket
+goes" allows. Wait for a yes; that one yes covers every step below. On
+changes, show it again.
 
 ## 3. Create, after the yes
 
@@ -98,8 +96,8 @@ yes covers every step below. On changes, show it again.
    and fields as New ticket says. When Parent and children is empty, or the
    ticket belongs in the secondary tracker, it carries a
    `Plan: <title and link>` line in its description instead, and the plan's
-   body lists it with its link (Mechanics' Edit). Links, never copies, and
-   nothing about a plan on the person's own list goes on a project ticket.
+   body lists it with its link (Mechanics' Edit). Links, never copies. With
+   the person's own list, add each ticket's item there once it exists.
 3. **Second pass, blocking**: link each ticket to what it waits on, using
    the real ids, as the Layout's Blocking says: the tracker's native blocking
    where it has one, else what Mechanics' Link blocking describes.
@@ -112,4 +110,5 @@ over: a rerun would duplicate tickets.
 
 List the tickets created, in order, by name with id or link, each with what
 it waits on. Say which are ready to start now (nothing open blocks them) and
-that the `tackle` skill picks them up.
+that the `tackle` skill picks them up. With the person's own list, say how
+many items were added there.

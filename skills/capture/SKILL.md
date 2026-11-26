@@ -41,13 +41,14 @@ says.
    "Sharing later" in `references/linked-pairs.md`.
 2. **Pick the tracker.** With a split project tracker, use the part the doc
    assigns this kind of ticket to; ask only when the doc does not settle it.
-   When the doc has a `What goes here` line, or lookup also found the
-   person's own list, follow "Where a new ticket goes" in
-   `references/linked-pairs.md`: it decides between the project's tracker
-   and the person's own list, and what to do against a `Never` line.
+   When lookup also found the person's own list, follow "Where a new ticket
+   goes" in `references/linked-pairs.md`: it says whether the ticket goes on
+   the project's tracker or only on their own list, and when a project
+   ticket also gets an item on their own list. When the project's tracker
+   cannot be reached, follow "When a tracker cannot be reached" there.
 3. **Check for an existing ticket** that already covers it, with Mechanics'
    Find by name and its quirks. With the person's own list too, search only
-   the tracker picked in step 2. When a search matches whole phrases, search
+   the tracker the ticket goes to. When a search matches whole phrases, search
    one distinctive word; when it comes back empty, list the likely place
    (titles only, within the tool's limit) and compare titles by meaning. A recurring ticket or the same outcome in other
    words counts. On a match, show it and ask: add a Note to it, skip, or
@@ -70,26 +71,29 @@ says.
      description instead and the parent's body gets a line listing it with
      its link (Mechanics' Edit), never a copy. When it cannot start until
      another ticket closes, it is blocked by that ticket (Layout's Blocking).
-     An item for the person's own list that serves a project ticket starts
-     with its `Link:` line, as `references/linked-pairs.md` says.
+     The item on the person's own list for a project ticket holds only the
+     ticket's title and its `Link:` line, as "The link" there says.
 5. **Keep shared text clean.** In a shared project (`project.yaml` has
    `shared: true`, or a `visibility` other than private), the ticket
    holds project facts only: no personal details, nothing about people
    beyond their role in the work, no record of who said what, and no
    personal reasoning.
 6. **Show the draft**: tracker, place, title, description, done line,
-   fields, links, and any near-duplicate, marking what you inferred. With
-   the person's own list too, name the tracker as "your own list" or by the
-   project tracker's name; they may ask for the other one before the yes.
-   Wait for a yes or changes. On changes, show it again: after any change,
-   the tracker included, show the whole draft with everything it will
-   write, and wait for the yes. Skip this only when the user dictated the
-   ticket word for word, and never in a shared project.
+   fields, links, and any near-duplicate, marking what you inferred. Wait
+   for a yes or changes. With the person's own list too, name the tracker
+   as "your own list" or by the project tracker's name, and when a project
+   ticket also gets an item on their own list, say so in a few words ("and
+   a short item on your own list"): one yes covers both, they may change
+   the tracker or drop the item first, and after any change the whole
+   draft is shown again before the yes. Skip this only when the user
+   dictated the ticket word for word and nothing goes on their own list
+   beside it, and never in a shared project.
 7. **Create it** with Mechanics' Create, then add the links with Link parent
    and child (or the parent's listing line) and Link blocking, using the new
-   ticket's real id.
+   ticket's real id. When the draft named an item on their own list, add it
+   there, with the new ticket's address in its `Link:` line.
 8. **Confirm** what was created: its title, its id or link, and where it
-   sits.
+   sits, and the item on their own list when one was added.
 
 ## Notes
 
@@ -98,3 +102,5 @@ says.
   near-duplicate is reported, not merged.
 - Capture files work; it does not start it. Doing a ticket is the `tackle`
   skill.
+- Capture does not bring the person's own list up to date with the
+  project's tracker, so adding one ticket stays quick.
