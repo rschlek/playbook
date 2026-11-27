@@ -17,7 +17,7 @@ Words to the user: the personal tracker is "your own list"; the project tracker 
 3. What is only the person's own goes on their own list, with no link: reminders, routines, learning, preparation, and anything they call private. So does their own breakdown of a ticket they hold, when they say it is theirs: its steps go under that ticket's item. When their list has no item for that ticket yet, the item is added first, in the same draft and under the same yes, when the ticket is theirs; when the ticket is not theirs, each step goes on their list with its own `Link:` line. When unsure whether something is project work or the person's own, it goes on their own list: say so, and that it can be shared later.
 4. On the person's list, a project's items go in the project's `ref` place (its entry in the profile's `tracker.projects`); with no `ref`, where the personal tracker doc's New ticket role puts them.
 5. One review, one yes. The skill's usual review shows what goes on the project's tracker and, in one line with a count, that the same tickets will show on the person's own list. Before the yes, the person may say which tickets are for someone else (those get no item) or that none should go on their list; show the review again with the change, and ask again. A ticket the person says is for someone else, with no name given, is created unassigned and gets no item on their list.
-6. A decision map: before creating it, `wayfinder` says in one line which tracker it goes on. When the person answers to keep it on their own list, the map and its questions are created there instead, with no link, and can be shared later. With any other answer, or a plain yes, the map goes on the project's tracker.
+6. A decision map: before creating it, `wayfinder` says in one line which tracker it goes on. When the person answers to keep it on their own list, the map and its questions are created there instead, with no link, and can be shared later. With any other answer, or a plain yes, the map goes on the project's tracker. For a map kept on the person's own list, research findings and answers are recorded on the map's own tickets on their list, and nothing is written into the project's repository for that map (no research document, no decision file, no glossary entry) until the person shares it; records for every other map are unchanged.
 7. In a shared project, the record rule in "Documents" of `references/conventions.md` holds: text for the project's tracker is shown in full first and holds project facts only. The check for a duplicate searches only the tracker the new ticket goes to.
 
 ## The link
@@ -44,7 +44,7 @@ The refresh brings the person's own list and the project's tracker in line: most
 
   An item whose ticket was closed with a `Moved to:` line is repointed to the new address in the same summary, not closed. The refresh reads that line in the closed ticket's own text, where the tracker's doc says, which the batch read returns; while a project's old tracker is known (`references/tracker-move.md` says where that is recorded), `Find all` also runs once for the old tracker's address, so an item still pointing there is found and repointed in the same summary.
 - How it is said: one summary in plain words with counts, such as "Since you were last here: three new tickets are yours, one was taken by a teammate, and you finished two items whose tickets are still open", with the notes for 4 shown in full, and one yes that applies all of it, closing the tickets in 4 included. The person may say "all but" some, or ask to see the list. It is the first thing in the turn and the only question in it; what the person asked for follows in the next turn.
-- When nothing differs, it says nothing at all; when something differs, the summary names only what differs, never what already matches. `guide-me` writes nothing: it gives the summary as counts with at most three titles, and offers `tackle`, which applies it.
+- When nothing differs, it says nothing at all; when something differs, the summary names only what differs, never what already matches. `guide-me` writes nothing: when something differs it shows the full summary, the counts and every closing note in full, exactly what the one yes would write, and asks that one yes; on the yes it starts `tackle`, which applies exactly what was shown without asking again and then goes on to the pick. Anything `tackle`'s own reads find that was not in what was shown is not applied on that yes: it is shown and asked as a refresh of its own.
 - Nothing runs between sessions. What drifted is caught at the person's next session.
 
 ## Writing to a project ticket
@@ -67,13 +67,13 @@ With no ticket named, picking reads the project's items on the person's own list
 ## Sharing later
 
 - On request only: no skill shares anything on its own. One item through `capture`, a plan through `to-tickets`, a kept map through `wayfinder`, each with its usual review and one yes. In a shared project the text of every ticket is shown first.
-- Open work is created on the project's tracker, a shared plan's parent ticket first with its open work tickets under it, unassigned unless the person names who takes it in the review, with one line in its body on what was already done. Finished items stay behind and are not created again.
+- Open work is created on the project's tracker, a shared plan's parent ticket first with its open work tickets under it, unassigned unless the person names who takes it in the review, with one line in its body on what was already done; a shared map's body carries the answers and findings recorded so far. Finished items stay behind and are not created again.
 - Then each open item that was shared: one that stays the person's becomes the pointer to its new ticket, gaining the `Link:` line; one handed to someone else, or one that "Where a new ticket goes" gives no item (a plan's parent, a map's question), is closed with a line saying where it went.
 - Nothing is moved back. A shared ticket stays on the project's tracker; one that should not be there is closed the way that tracker's doc says, never deleted.
 
 ## Which tracker each skill reads and writes
 
-For a person with a list of their own; with none, each skill uses the one tracker as before. `tackle`, `to-tickets`, `wayfinder`, and `guide-me` make the refresh's reads first, once per session, and `tackle`, `to-tickets`, and `wayfinder` write its changes on its one yes.
+For a person with a list of their own; with none, each skill uses the one tracker as before. `tackle`, `to-tickets`, `wayfinder`, and `guide-me` make the refresh's reads first, once per session, and `tackle`, `to-tickets`, and `wayfinder` write its changes on its one yes (after `guide-me`, `tackle` writes them on the yes `guide-me` asked).
 
 | Skill | Reads | Writes |
 |---|---|---|
@@ -82,6 +82,6 @@ For a person with a list of their own; with none, each skill uses the one tracke
 | `tackle`, a named ticket | That ticket, and its project ticket before starting | The ticket and its item, under one yes; closing a project ticket has its own yes |
 | `wayfinder` | The tracker the map is in | The map and its questions on the project's tracker and one item for the map, or all of it on the person's list when they keep it there |
 | `to-tickets` | The tracker the plan is in, and each tracker a new ticket goes to, for a duplicate | The plan and its work tickets on the project's tracker, and an item for each work ticket that is the person's |
-| `guide-me` | The project's state from its tracker, the person's ready work from their list | Nothing |
+| `guide-me` | The project's state from its tracker, the person's ready work from their list | Nothing; on the refresh's one yes it starts `tackle`, which writes |
 
 A split project tracker: everything here about the project's tracker holds for each part. A ticket goes to the part that holds its kind, a link may point into any part, and each read of project tickets is one batch for each part.
