@@ -2,6 +2,8 @@
 
 Question: What catches a linked pair that drifted while no session was looking?
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. The once-per-session check is now one summary with one yes; `guide-me` shows it in full and asks that yes, and `tackle` applies it.
+
 Playbook ships nothing that runs outside a session. A pair that drifted is caught by the check the work skills run at the first tracker use in the person's next session. Until then the project ticket may be out of date, and that is accepted.
 
 ## What was decided

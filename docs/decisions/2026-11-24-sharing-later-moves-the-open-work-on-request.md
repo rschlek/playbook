@@ -2,6 +2,8 @@
 
 Question: How does a person later share planning kept in the personal tracker with the project?
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. With no `What goes here` role, points 6 and 7 no longer apply, and a step handed to someone else is closed with a line saying where it went.
+
 A person asks to share an item, a plan, or a map that sits in the personal tracker. The skills that already create tickets show what would go to the project tracker and create it on one yes. Only open work moves. Where the project tracker keeps planning out, one note on the outcome ticket takes its place.
 
 ## What was decided

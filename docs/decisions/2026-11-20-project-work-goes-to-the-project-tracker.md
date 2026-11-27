@@ -2,6 +2,8 @@
 
 Question: Is "outcomes" the default level for what goes to the project tracker?
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. There is no level to choose: everything that is the project's work goes on the project tracker, and `outcomes` is no longer an option.
+
 No. By default everything that is the project's work goes in the project tracker, planning included, also for a person who uses a personal tracker. "Outcomes" is a level a project chooses in its tracker doc. What is only one person's own goes in their personal tracker, and so does anything the agent cannot place.
 
 ## What was decided

@@ -4,6 +4,8 @@ Question: From inside a repository, how does tracker lookup find both trackers, 
 
 Replaced in part by: 2026-11-25-the-tracker-work-is-built-in-two-releases.md. A project's personal items include any linked to its tickets, and `capture` searches the tracker the new ticket goes to for a duplicate.
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. Picking relies on the refresh and reads only the chosen ticket before starting it, works from the list when the project tracker cannot be reached, and no tracker doc keeps planning off the project tracker.
+
 From inside a repository, lookup finds the project tracker and, for a person who has one, the personal tracker. Work someone else could pick up goes in the project tracker. A person's own breakdown of a ticket they hold goes in the personal tracker, linked to that ticket. Picking work starts from the personal tracker and checks the project tickets behind its linked items before it offers anything.
 
 ## What was decided

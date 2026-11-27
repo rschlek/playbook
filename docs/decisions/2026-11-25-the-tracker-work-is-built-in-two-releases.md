@@ -2,6 +2,10 @@
 
 Question: How is the work on project and personal trackers released, and what is left out of it?
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. Release 2 drops the setting for what goes on a project tracker and the meaning of "Outcome", has `guide-me` show the full summary and ask the one yes for `tackle` to apply, and is not released until the owner has used it on their own trackers.
+
+Replaced in part by: 2026-11-26-a-project-moves-to-another-tracker-in-pieces.md. Release 2 also lets a project move to another tracker, in pieces.
+
 It ships in two releases: first one tracker doc for a team, then the personal tracker. The standard version moves at each. The defaults taken while planning are listed here so the plan rests on a record.
 
 ## What was decided

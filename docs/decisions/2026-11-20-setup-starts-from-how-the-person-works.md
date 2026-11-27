@@ -6,6 +6,8 @@ Replaced in part by: 2026-11-22-a-tracker-doc-never-requires-the-tracker-to-chan
 
 Replaced in part by: 2026-11-25-a-personal-list-is-optional-and-can-live-in-a-private-project.md. Setup offers a list only when the person wants one, kept in a private project when they have no to-do tool.
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. A person with a list of their own who cannot reach the project tracker is told so in one line and works from that list, which is ordinary and not an error.
+
 In the existing setup skill. Setup opens by asking the person how they keep track of their work, in plain words, and what it learns sets up their personal tracker. A project tracker is not set up there: it is defined in each project.
 
 ## What was decided

@@ -4,6 +4,8 @@ Question: How does the rule that lets a linked pair move together read in the co
 
 Replaced in part by: 2026-11-25-the-tracker-work-is-built-in-two-releases.md. The standard version moves at each of the two releases, not once.
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. The skills also add and close items on the person's list to match the project tracker, which is right when the two disagree, and propose every difference at once in one summary with one yes.
+
 The sentence "Every ticket lives in exactly one tracker, and its status lives only there" stays as it is. A personal item and the project ticket it links are two tickets, each with its own status. One new rule in "Trackers" says how the pair is kept in step. The standard version moves with the release that carries it.
 
 ## What was decided

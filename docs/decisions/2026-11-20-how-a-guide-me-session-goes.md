@@ -8,6 +8,8 @@ Replaced in part by: 2026-11-25-define-is-parked-and-guide-me-does-not-offer-it.
 
 Replaced in part by: 2026-11-25-the-tracker-work-is-built-in-two-releases.md. The look adds one search of the personal tracker and one batch read per part of the project tracker.
 
+Replaced in part by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. When the person's list has fallen behind, the look shows the full summary of what differs, with every closing note, and asks the one yes; it writes nothing, and `tackle` applies exactly what was shown.
+
 `guide-me` looks without changing anything, says in about five lines where the work stands, names the one skill that fits, and asks a yes-or-no question. Version 1.0.3 ships this. Five changes follow from decisions made since.
 
 ## What was decided

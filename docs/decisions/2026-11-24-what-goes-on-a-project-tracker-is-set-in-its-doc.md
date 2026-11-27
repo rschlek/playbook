@@ -2,6 +2,8 @@
 
 Question: Where does the rule for what goes to the project tracker live, what form does it take, and how do to-tickets and capture apply it under one yes?
 
+Replaced by: 2026-11-26-the-project-tracker-holds-the-project-and-a-personal-list-is-a-view-of-it.md. No setting says what goes on a project tracker: the `What goes here` role, its levels and lists, and setup's question about it are removed.
+
 The rule is one role in the Layout of the project tracker's doc. Setup asks for it once, when the doc is built. The skills that create tickets show which tracker each ticket goes to in the review they already give, and one yes covers both trackers.
 
 ## What was decided
