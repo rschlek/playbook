@@ -19,6 +19,6 @@ What will happen, and the question, for each skill the answer may offer. Fit the
 | `wayfinder`, an open map | I'd take the next open question with you and settle it. | Shall we take the next question? |
 | `to-tickets` | I'd turn the plan into a list of to-dos, showing you each one before anything is written. | Shall I turn it into to-dos? |
 | `tackle` | I'd pick one of the to-dos with you and work on it. | Shall we pick one and get going? |
-| `tackle`, when your own list differs | I'd bring your own list up to date, showing you every change first, then pick a to-do with you. | Shall I bring your list up to date? |
+| `tackle`, when your own list differs | The full summary in `own-list.md`, all of what one yes would change. | Shall I bring your list up to date with all of that? |
 | `capture` | I'd write down the next thing you want done as a to-do. | Shall we write down the next thing? |
 | `untangle` | I'd go through it with you in plain words, one small decision at a time. | Shall we go through it step by step? |
