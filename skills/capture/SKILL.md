@@ -67,7 +67,9 @@ keeps none.
      ticket is empty, ask the user where in the doc's Where it goes. A field
      the input does not settle (a date, a priority) is a question for the
      user, never an invented value; give a date only when something must
-     happen by then.
+     happen by then. Ask each such question in a turn of its own, before
+     the draft is shown; the draft and its yes come only once nothing is
+     left to ask, so a question and the yes never share a turn.
    - Links: when it belongs to a larger piece of work, it is a child of that
      work's parent ticket (Layout's Parent and children); when the parent is
      in the other tracker, the ticket carries a link to the parent in its

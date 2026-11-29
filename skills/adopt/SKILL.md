@@ -64,7 +64,12 @@ the first time it comes up. A file name, a path, or a version-control word
    project-guide standard) whole, keeps line endings, and reports a newer
    one, malformed markers, or a copy without the standard header. Relay
    what it reports.
-7. Fill `project.yaml` from what the repo shows: `project` from the repo
+7. Fill `project.yaml` from what the repo shows. Whatever this step and the
+   next must ask is asked one question per turn, each with a suggested
+   answer and nothing riding beside it, never several in one turn; what the
+   repo already settles is not asked. Ask who can see it as "Who can see
+   this project: only you, everyone in your organization, or anyone?".
+   `project` from the repo
    name (of `origin`, else the folder name); `title` from the README's first
    heading, left out when there is none or it only repeats the slug; `scope`
    from a scope the profile marks as a prefix when the folder name starts

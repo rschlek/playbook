@@ -50,7 +50,9 @@ that the person keeps none, nor that nothing will be added anywhere else.
   create a second plan silently.
 - **Otherwise the plan agreed in this conversation.** Name any open question
   (an option not chosen, an "it depends", a fact still to find) and ask
-  whether to map it first with the `wayfinder` skill or go ahead.
+  whether to map it first with the `wayfinder` skill or go ahead. Take one
+  open question per turn, never announcing several ("two things to settle
+  first"); the plan is shown only once none is left.
 - **A plan on the person's own list** that they ask to share with the
   project: follow "Sharing later" in `references/linked-pairs.md`.
 

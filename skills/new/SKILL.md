@@ -28,7 +28,9 @@ folder, two levels above this skill's folder.
    the one-line file `.playbook` in the user's home folder; else the older
    `PROJECT_GUIDE_PROFILE` or `.project-guide`. If none exists, invoke the
    `setup-playbook-profile` skill to create one, then continue with it.
-3. Ask for the scope (from the profile's list), the subject, a human-readable
+3. Ask what follows one question per turn, each with a suggested answer and
+   nothing riding beside it, never several in one turn, and skip what the
+   user already said. Ask for the scope (from the profile's list), the subject, a human-readable
    title, a one-sentence summary saying what it is and who it is for, and
    whether it is private, internal, or public (private unless the user
    decides otherwise). Unless the user chose internal or public, which

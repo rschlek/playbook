@@ -27,7 +27,9 @@ until both sides understand the plan the same way.
 2. **Walk down each branch of the design tree**, resolving dependencies between
    decisions one by one.
 3. **Give a recommended answer with each question.**
-4. **Ask the questions one at a time.**
+4. **Ask the questions one at a time**: one question per turn, about one
+   thing, never two joined by "and" (not "How do you invite people, and
+   when?", but first how, then when).
 5. **If a question can be answered by looking at the project itself (its
    files, documents, records, or code), look instead of asking.**
 6. **When a word in the plan turns out to be used two ways, or conflicts with

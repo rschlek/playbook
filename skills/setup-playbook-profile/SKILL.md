@@ -41,8 +41,9 @@ folder, two levels above this skill's folder.
    one question per turn in plain words. It settles `tracker`, and whether
    it is the person's own list. A personal list is never required, and a
    person who uses one tracker hears nothing about a second. Ask the rest
-   only when a skill that needs it (new, adopt, sync) asks, in one batch,
-   offering the example's defaults.
+   only when a skill that needs it (new, adopt, sync) asks, or when setup
+   makes a private list, which needs `projects_root`; ask them one per
+   turn, each offering the example's default as the suggested answer.
    - `projects_root`: the one flat folder holding every project.
    - `worktrees_dir`: where worktrees nest inside a project (default
      `.claude/worktrees`).
