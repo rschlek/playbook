@@ -122,7 +122,7 @@ The new ticket's address has the form "The link" in `references/linked-pairs.md`
 
 ## With no list of your own
 
-A person with no list of their own moves a project the same way, and hears nothing about lists, links, or bringing a list up to date. For them every old place is a project's tracker, even one only they use: the switch points the project at the new tracker; the review lists the open tickets; on the yes each ticked one is created on the new tracker, its old ticket gets its `Moved to:` line and is closed the way the old doc says, and nothing else changes. Tickets kept as files in the repository stay there, closed, never deleted or moved.
+A person with no list of their own moves a project the same way, and hears nothing about lists, links, or bringing a list up to date: not that they keep no list, and not that nobody's list, theirs or a teammate's, will be touched. For them every old place is a project's tracker, even one only they use: the switch points the project at the new tracker; the review lists the open tickets; on the yes each ticked one is created on the new tracker, its old ticket gets its `Moved to:` line and is closed the way the old doc says, and nothing else changes. Tickets kept as files in the repository stay there, closed, never deleted or moved.
 
 ## What it never does
 

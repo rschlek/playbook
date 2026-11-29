@@ -27,9 +27,10 @@ confirmation), a split project tracker, no doc found. The doc is all this skill 
 no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.
 With a personal tracker, follow `references/linked-pairs.md` where a step names it. At the first tracker use in a
 session, bring the person's own list up to date as its "The refresh" says: when anything differs, its one summary and
-one yes are the whole turn; when nothing differs, say nothing; when `guide-me` started this skill on a yes to that
-summary, that yes is handled as the same section says. With the project's tracker out of reach, follow "When a
-tracker cannot be reached". With none, skip every part that says "with a personal tracker".
+one yes are the whole turn; when nothing differs, say nothing at all, not even that the list matches; when
+`guide-me` started this skill on a yes to that summary, that yes is handled as the same section says. With the
+project's tracker out of reach, follow "When a tracker cannot be reached". With none, skip every part that says
+"with a personal tracker", and say nothing about lists, not even that the person keeps none.
 
 ## A named ticket
 

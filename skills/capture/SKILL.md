@@ -28,7 +28,8 @@ skill, never remove a confirmation), a split project tracker, and what to
 do when no doc is found. The doc is all this skill needs: no `project.yaml`, and for a
 repository's own `docs/tracker.md`, no profile. A profile, when there is
 one, may add the person's own list, as that file's "The personal tracker"
-says.
+says. With one tracker, say nothing about lists, not even that the person
+keeps none.
 
 ## Procedure
 

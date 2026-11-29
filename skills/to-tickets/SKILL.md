@@ -33,7 +33,8 @@ also finds the person's own list, `references/linked-pairs.md` adds three
 things: at this skill's first tracker use, bring their own list up to date
 as "The refresh" says, the plan waiting for the next turn; give items as
 "Where a new ticket goes" says; and when a tracker cannot be reached,
-follow the section for it.
+follow the section for it. With one tracker, say nothing about lists: not
+that the person keeps none, nor that nothing will be added anywhere else.
 
 ## 1. Find the input and guard it
 
