@@ -51,7 +51,8 @@ The old tracker stays known, for the refresh that repoints teammates' items, for
 ### Finding the open tickets
 
 - In a project's tracker: the old doc's queries, for the open tickets in its Where narrowed by the project's old `ref`, reading every page, with each ticket's state, who holds it, its children, and what it waits on, as the old doc's Mechanics and Layout say. One batch read for each part, never ticket by ticket.
-- Only the person's own list and the old project's tracker are read: never another person's list.
+- Only the person's own list and the old project's tracker are read: never another person's list. The person's own list is the one the profile names; when the profile cannot be read, ask where their list is, and never take a list found under the projects root to be theirs.
+- Who the person is, and so which tickets are theirs, comes from each tracker's doc, as `references/linked-pairs.md` says. When unsure, ask once, in a turn of its own, before the review; never guess, and never take one person for another.
 - On the person's own list: the open items in the project's place there. An item that links a ticket is not one of the project's tickets on the list and is not listed. When the project has no place of its own on the list, ask once which items are the project's, offering the open items whose titles name it.
 - Already carried, so skipped and not listed: an old ticket with a `Moved to:` line, or an item with a `Link:` line, pointing into the new tracker. An old ticket that has its `Moved to:` line but is still open, left so by a stopped run, is closed in this run, and so is an item whose new ticket is held by someone else; one line of the review gives their count.
 - Finished, so never carried: a ticket closed in the old place with no `Moved to:` line. The review counts these in one line, and they stay.

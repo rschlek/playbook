@@ -6,7 +6,7 @@ The project tracker holds the state of the project: what is left to finish it, a
 
 A person with no personal tracker, or a project whose entry in the profile says `personal: false`: lookup finds one tracker, every ticket goes there, nothing in this file applies, and a skill says nothing about lists, links, or the refresh.
 
-The person, on the project's tracker, is who that tracker's doc says the current user is, under its `Who the current user is` label in Mechanics; when a skill cannot tell which holder there is the person, it asks once, in a turn of its own, before any summary, and never reads another person's list to work it out.
+The person, on the project's tracker, is who that tracker's doc says the current user is, under its `Who the current user is` label in Mechanics. When a skill is unsure who the person is (that read gives nothing or fails, the profile cannot be read, or more than one holder could be them), it asks once, in a turn of its own, before any summary, and goes by the answer. It never guesses: not from a name that looks like theirs, the folder a list sits in, or who holds the most tickets; it never takes one person for another, and never reads another person's list to work it out.
 
 Words to the user: the personal tracker is "your own list"; the project tracker goes by its own name, or "the team's tracker", or "the project's tracker"; the refresh is "bringing your own list up to date" with the team's tracker. "Personal tracker", "linked pair", "pair check", "out of step", and "refresh" are not said to the user unexplained, and a tracker doc is called a tracker doc. One question per turn, with nothing riding beside it.
 

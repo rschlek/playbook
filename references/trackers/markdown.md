@@ -40,7 +40,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
 - Comment: add a dated bullet under `## Log`, adding the heading when it is missing. (A map's body has its own `## Notes` section; the log is separate.)
 - Change status: edit the `Status` line. A ticket carried to another tracker is closed as `Status: dropped`, with the header line `Moved to:` followed by the new ticket's address, last among the header lines.
 - Assign: set the `Assignee` line to the user's own handle: the one the user gives, else the git user name (`git config user.name`). Never the project's `owner` unless that is the user.
-- Who the current user is: the output of `git config user.name` in the tracker's repository, or the handle the user gave (see Assign), compared exactly with the `Assignee` line. A skill reads it before it says any ticket is or is not the person's, and never infers it from who holds the most tickets.
+- Who the current user is: the output of `git config user.name` in the tracker's repository, or the handle the user gave (see Assign), compared exactly with the `Assignee` line. A skill reads it before it says any ticket is or is not the person's, and never infers it from who holds the most tickets. When it gives no answer, or the answer could be more than one person, the skill asks the person who they are, and never guesses or takes one person for another.
 - Create: write a new file with the next id, `Status: open`, and `Created` set to today.
 - Edit: change the title line or the body text in the file; leave the header lines to the operations that own them.
 - Link parent and child: a `Parent` line in the child.
