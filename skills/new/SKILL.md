@@ -20,6 +20,11 @@ description: >-
 Paths such as `references/conventions.md` are relative to the plugin's root
 folder, two levels above this skill's folder.
 
+Talk to the person in everyday words, as "How setup talks" in
+`references/tracker-setup.md` says: "saved" for committed, "only on this
+computer" for no remote, "the project's settings" for `project.yaml`. A file
+name, a path, or a version-control word is said only when the person asks.
+
 ## Procedure
 
 1. Read `references/conventions.md` for the rules.
