@@ -87,6 +87,7 @@ folder, two levels above this skill's folder.
 
 - Creating the remote and pushing are outward-facing; each needs the user's
   go, for a public project too, after the cleaning pass. If the user
-  declines the remote, leave the project local and say that it has no remote
-  yet, which the standard requires.
+  declines the remote, leave the project local and say, in everyday words,
+  that it is only on this computer for now, and that the standard asks for a
+  copy kept elsewhere.
 - Never write credentials or data extracts into the new project.

@@ -24,6 +24,14 @@ folder, two levels above this skill's folder. To move a project that has a
 tracker to another, or to delete its old tickets after a move, follow
 `references/tracker-move.md` instead of the procedure below.
 
+Talk to the person in everyday words in every turn, the report included, as
+"How setup talks" in `references/tracker-setup.md` says: "saved" for
+committed and "not saved yet" for uncommitted, "only on this computer" for a
+project with no remote, "the project's settings" for `project.yaml`, and a
+tracker doc is "a short file that tells me how to read and write <tracker>"
+the first time it comes up. A file name, a path, or a version-control word
+(commit, repo, git, branch, remote, merge) is said only when the person asks.
+
 ## Procedure
 
 1. Read `references/conventions.md` for the rules.
@@ -100,11 +108,13 @@ tracker to another, or to delete its old tickets after a move, follow
     commit identity. A shared project whose tracker entry names `doc`
     carries no `docs/tracker.md`, and that is not a gap. Report `docs/plan/`
     files or a single `docs/decisions.md` as history that stays; never
-    rename, move, or convert documents. Say which files were added or
-    updated and their fate: uncommitted in the user's own repo; uncommitted
-    for review, with only fields true for everyone, in a shared repo the
-    user leads; excluded and never committed in a repo someone else owns;
-    and a pointer or doc written beside the profile.
+    rename, move, or convert documents. Say what was added or updated and
+    what happens to it next, in the everyday words above: not saved yet, in
+    the user's own repo; not saved yet and waiting for the team's review,
+    with only what is true for everyone, in a shared repo the user leads;
+    kept on this computer only, never shared, in a repo someone else owns;
+    and what was written beside the settings file. Each gap is said the same
+    way, such as "the project is only on this computer" for no remote.
 
 ## Notes
 

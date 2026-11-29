@@ -47,9 +47,8 @@ keeps none.
    the project's tracker or only on their own list, and when a project
    ticket also gets an item on their own list. When the project's tracker
    cannot be reached, its description not on this machine included, say so
-   in one plain line in the words of "When a tracker cannot be reached"
-   there, naming no file, folder, or project it is described in and never
-   saying "tracker doc", then go on to the draft as that section says.
+   in the one plain line "When a tracker cannot be reached" there gives,
+   then go on to the draft as that section says.
 3. **Check for an existing ticket** that already covers it, with Mechanics'
    Find by name and its quirks. With the person's own list too, search only
    the tracker the ticket goes to. When a search matches whole phrases, search
@@ -83,8 +82,9 @@ keeps none.
    beyond their role in the work, no record of who said what, and no
    personal reasoning.
 6. **Show the draft**: tracker, place, title, description, done line,
-   fields, links, and any near-duplicate, marking what you inferred. Wait
-   for a yes or changes. With the person's own list too, name the tracker
+   fields, links, and any near-duplicate, marking what you inferred, in
+   plain words as `references/tracker-lookup.md` says: no file path and no
+   quoted header line. Wait for a yes or changes. With the person's own list too, name the tracker
    as "your own list" or by the project tracker's name, and when a project
    ticket also gets an item on their own list, say so in a few words ("and
    a short item on your own list"): one yes covers both, they may change

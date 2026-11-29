@@ -74,7 +74,9 @@ by the record rule in "Documents" of `references/conventions.md`. Mark any
 run mode as `PLAN.md` says.
 
 Show the user the exact plan text, any decision file text, and the ticket
-list (title, done and check lines, any run mode, tracker, what it waits on),
+list (title, what done means, how a machine checks it, any run mode,
+tracker, what it waits on), in plain words as `references/tracker-lookup.md`
+says, with no file path or quoted header line such as `Check:`,
 and say that the map, if there is one, closes once the plan is linked. With
 the person's own list too, add one line saying how many of these tickets
 will also show on their own list, and take the changes "Where a new ticket
