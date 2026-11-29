@@ -102,7 +102,7 @@ Write the welcome page  ---- Link: ---->     Write the welcome page
 Reread the style notes                       (nothing: yours alone)
 ```
 
-When the two disagree, the team's tracker is right. Once a session, when you first plan or do work with the agent, it compares the two and tells you in one line what changed; one yes brings your own list up to date, and carries your finished work across to the team's tickets that are yours. When nothing changed, it says nothing.
+When the two disagree, the team's tracker is right. Once a session, when you first plan or do work with the agent, it compares the two and shows you what changed, with every note and closing line it would write quoted in full; one yes brings your own list up to date, and carries your finished work across to the team's tickets that are yours. When nothing changed, it says nothing.
 
 ### Example: a week on the new members' guide
 
@@ -116,7 +116,12 @@ One yes does both.
 
 **Tuesday: picking from their own list.** They type *What should I work on?* The agent (through `tackle`, the skill for doing work) reads their own list:
 
-> From your own list, ready now: "Write the welcome page" and "Write the first-week checklist". The other two wait on them. Which one?
+> From your own list, ready now:
+>
+> - "Write the welcome page": the first thing a new member reads, and the tour video waits on it. About two hours.
+> - "Write the first-week checklist": short, and the feedback ticket waits on it. About an hour.
+>
+> "Record the tour video" and "Ask two new members for feedback" wait on these two. Which one?
 
 They type *Both, together.* The agent shows that both team tickets will be assigned to them and marked started, and both items started on their list; one yes does it.
 
@@ -132,13 +137,13 @@ It stays on their list. The team never sees it.
 
 **Thursday: back, and one yes.** They type *What's next?* Before anything else, the agent says:
 
-> Since you were last here: you finished two items whose tickets are still open, one new ticket is yours ("Update the contact list"), and a teammate took "Record the tour video". I'll close your two tickets on the team's tracker with these notes, "Welcome page written and posted for review" and "Checklist of ten first-week steps written", add the new ticket to your list, and close the video item there. Do all of it?
+> Since you were last here: you finished two items whose tickets are still open, one new ticket is yours ("Update the contact list"), and a teammate took "Record the tour video". I'll close your two tickets on the team's tracker with these notes, "Welcome page written and posted for review" and "Checklist of ten first-week steps written", add the new ticket to your list, and close the video item there with "Closed: a teammate took this ticket on the team's tracker." Shall I bring your list up to date with all of that?
 
 One yes brings both in line, and the next turn answers *What's next?*
 
 **Thursday afternoon: a ticket a teammate took.** They type *Start the feedback ticket.* The agent reads that one team ticket first:
 
-> A teammate took "Ask two new members for feedback" an hour ago, so I won't start it. Close it on your own list?
+> A teammate took "Ask two new members for feedback" an hour ago, so I won't start it. Close it on your own list with "Closed: a teammate took this ticket on the team's tracker."?
 
 They say yes, and pick the contact list instead.
 
@@ -168,7 +173,7 @@ With no list of their own, none of this comes up: every ticket goes on the team'
 
 ## Setting up
 
-- **Once per machine:** run `setup-playbook-profile`. For everyday tickets it needs only your tracker; it asks for your projects folder and scopes when you first start a project.
+- **Once per machine:** run `setup-playbook-profile`. For everyday tickets it needs only your tracker. It asks for your projects folder during setup when you choose a private list of your own, which lives in that folder; otherwise it asks for the folder, and for scopes, when you first start a project.
 - **Once per tracker kind:** the tracker setup inside the `setup-playbook-profile` skill (or `new` or `adopt` for a project with its own) writes a tracker doc from a shipped template. With no tracker yet, pick `markdown`: tickets become files in the project's repository. It proposes the steps, runs the query for pickable work so you can see what would be offered, and creates nothing in the tracker without your yes.
 - **Once per team tracker:** a team keeps its tracker doc once, as `docs/tracker.md` in one project it shares. When `new` or `adopt` sets up another of the team's projects, it asks whether a description of that tracker already exists in another project; on a yes it writes `doc`, that project's slug, on the tracker entry in `project.yaml` instead of a copy. For a repository someone else owns, the pointer goes on the project's entry in the profile's `tracker.projects` mapping, or, when the team keeps no doc of its own, a doc named for that entry (its `name`) is written beside the profile.
 - **Once per project:** only for an initiative with records to keep, `new` for fresh work or `adopt` for a repository that already exists. A project can be moved to another tracker later, in pieces. After that, `guide-me` tells you where you are and offers the next step.

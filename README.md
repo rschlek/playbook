@@ -70,7 +70,7 @@ The work loop:
 - `to-tickets`: turn a finished plan into a parent ticket holding the plan and the work tickets under it, in order, with blocking, then close the map. It shows everything first and creates nothing before the user's yes. When the user keeps a list of their own, the same review says in one line that the tickets that are theirs will also show there.
 - `capture`: add one well-formed ticket to the right tracker and place, and say which; with a list of the user's own, project work still goes on the project's tracker and shows on their list when it is theirs, and what is only theirs goes on their list alone.
 - `tackle`: do a ticket the user names, or pick one worth doing now, and close it out honestly. With a list of the user's own, picking starts from that list, once it is brought up to date with the project's tracker under one yes.
-- `guide-me`: say where the work stands in the flow, name the one skill that fits next, and start it on the user's yes; it changes nothing itself. With a list of the user's own, it says in one line what has changed on the project's tracker since they were last there and offers `tackle` to bring the list up to date.
+- `guide-me`: say where the work stands in the flow, name the one skill that fits next, and start it on the user's yes; it changes nothing itself. With a list of the user's own, it shows in full what has changed on the project's tracker since they were last there, every line one yes would write, and on that yes starts `tackle` to bring the list up to date.
 
 Thinking:
 
