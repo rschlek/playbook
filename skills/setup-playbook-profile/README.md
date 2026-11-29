@@ -9,7 +9,7 @@ It starts by asking how the person keeps track of their work, one plain question
 
 ## Maintainer notes
 
-- The profile is found through `PLAYBOOK_PROFILE` or the `.playbook` pointer, falling back to the older `PROJECT_GUIDE_PROFILE` or `.project-guide`; when only an old pointer exists, the skill offers to write the new one.
+- The profile is found through `PLAYBOOK_PROFILE`, the only place looked when it is set, or the `.playbook` pointer, falling back to the older `PROJECT_GUIDE_PROFILE` or `.project-guide`; when only an old pointer exists, the skill offers to write the new one.
 - The tracker setup steps live in `references/tracker-setup.md`, shared with new and adopt; change them there, not here.
 - Shared files are named by their path from the plugin root; the SKILL.md says so once.
 - The opening conversation, its exact questions, and the plain words used in place of playbook's terms live in "Starting from how the person works" in `references/tracker-setup.md`. A person who wants no list ends with the profile setup wrote before personal lists existed.

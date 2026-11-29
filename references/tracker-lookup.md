@@ -14,7 +14,7 @@ The procedure every skill that uses a tracker follows before its first tracker c
 3. Else `trackers/<kind>.md` in the folder holding the profile, for the profile's `tracker.kind`.
 4. Else stop: say no tracker doc was found, and ask the user to run the tracker setup in the `setup-playbook-profile` skill (it writes `docs/tracker.md` in a repository when there is no profile). Never guess a tracker, and never fall back to another tracker or a file in its place.
 
-The profile is the file named by the environment variable `PLAYBOOK_PROFILE`, else by the one-line file `.playbook` in the home folder, else by the older `PROJECT_GUIDE_PROFILE` or `.project-guide`. When `PLAYBOOK_PROFILE` is set, that path is the only place looked.
+The profile is found this way, once per session. First read the environment variable `PLAYBOOK_PROFILE`, with one plain command on its own and nothing combined with it (such as `printenv PLAYBOOK_PROFILE`, or `$env:PLAYBOOK_PROFILE` in PowerShell). When it is set, its path is the profile and the only place looked: never read or test `.playbook`, the older pointers, or the default place `.config/playbook/profile.yaml`, not even when no file is at that path (then there is no profile). When it is not set, the profile is the file named by the one-line file `.playbook` in the home folder, else by the older `PROJECT_GUIDE_PROFILE` or `.project-guide`. Skills that locate the profile all follow this paragraph.
 
 ## A doc in another project
 

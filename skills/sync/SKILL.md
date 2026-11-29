@@ -22,10 +22,11 @@ two levels above this skill's folder.
 
 ## Procedure
 
-1. Locate the profile: the path in the environment variable
-   `PLAYBOOK_PROFILE` when it is set and the file exists; else the path in
-   the one-line file `.playbook` in the user's home folder; else the older
-   `PROJECT_GUIDE_PROFILE` or `.project-guide`. If none exists, invoke the
+1. Locate the profile as "The profile is found" in
+   `references/tracker-lookup.md` says: when `PLAYBOOK_PROFILE` is set, its
+   path is the only place looked, even when no file is there; else the
+   `.playbook` pointer, else the older `PROJECT_GUIDE_PROFILE` or
+   `.project-guide`. If none exists, invoke the
    `setup-playbook-profile` skill to create one, then continue with it. Read its
    `projects_root`, `worktrees_dir` (default `.claude/worktrees`), and the
    optional `shared_namespaces` list.

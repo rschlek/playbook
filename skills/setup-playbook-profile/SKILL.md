@@ -28,11 +28,13 @@ folder, two levels above this skill's folder.
 
 1. Read "The profile" and "Trackers" in `references/conventions.md`, and
    `references/profile.example.yaml` for the shape.
-2. Locate the profile: the path in the environment variable
-   `PLAYBOOK_PROFILE` when it is set; else the path written in the one-line
-   file `.playbook` in the user's home folder; else, from the earlier
-   project-guide standard, the path in `PROJECT_GUIDE_PROFILE` or in
-   `.project-guide`. When it was found only through an older pointer, offer
+2. Locate the profile as "The profile is found" in
+   `references/tracker-lookup.md` says: when `PLAYBOOK_PROFILE` is set, its
+   path is the profile and the only place looked, even when no file is
+   there yet (then the profile is created at that path); else the path
+   written in the one-line file `.playbook` in the user's home folder; else,
+   from the earlier project-guide standard, the path in
+   `PROJECT_GUIDE_PROFILE` or in `.project-guide`. When it was found only through an older pointer, offer
    to write `.playbook` holding the same path; write it on a yes and leave
    the old pointer in place. Then do what the user asked: create the profile
    when it is missing, show it, change one value, or set up the tracker.
@@ -57,8 +59,9 @@ folder, two levels above this skill's folder.
    - `shared_namespaces`, optional: remote namespaces of repos other people
      use, so sync sends their updates through review.
    Keep the file at `.config/playbook/profile.yaml` in the home folder,
-   unless the environment variable names one or the person asks for
-   another place (the tracker docs go in a `trackers` folder beside it).
+   unless the environment variable names one, which is then the only
+   place used, or the person asks for another place (the tracker docs go
+   in a `trackers` folder beside it).
    Go on to the tracker (step 6) before writing anything: one closing yes,
    "Shall I save it?", covers everything, as that reference says. The link
    test to-do is the one exception, on its own yes: with a to-do tool the

@@ -35,10 +35,11 @@ the first time it comes up. A file name, a path, or a version-control word
 ## Procedure
 
 1. Read `references/conventions.md` for the rules.
-2. Locate the profile: the path in the environment variable
-   `PLAYBOOK_PROFILE` when it is set and the file exists; else the path in
-   the one-line file `.playbook` in the user's home folder; else the older
-   `PROJECT_GUIDE_PROFILE` or `.project-guide`. If none exists, invoke the
+2. Locate the profile as "The profile is found" in
+   `references/tracker-lookup.md` says: when `PLAYBOOK_PROFILE` is set, its
+   path is the only place looked, even when no file is there; else the
+   `.playbook` pointer, else the older `PROJECT_GUIDE_PROFILE` or
+   `.project-guide`. If none exists, invoke the
    `setup-playbook-profile` skill to create one, then continue with it.
 3. Look at the repo: folder name, the `origin` remote, README, existing agent
    files, `.gitignore`, any existing `project.yaml`, and any existing tracker

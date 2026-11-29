@@ -1,7 +1,8 @@
 # Example profile, one per user on each machine. The `setup-playbook-profile` skill writes one from
 # your answers; or copy this, fill in real values, and point the skills at the copy
-# (environment variable PLAYBOOK_PROFILE, or a one-line ~/.playbook file holding
-# the path; the older PROJECT_GUIDE_PROFILE and ~/.project-guide still work).
+# (environment variable PLAYBOOK_PROFILE, which is then the only place looked, or a
+# one-line ~/.playbook file holding the path; the older PROJECT_GUIDE_PROFILE and
+# ~/.project-guide still work).
 # The user's tracker docs sit beside this file, in trackers/<kind>.md, and in
 # trackers/<name>.md for a tracker entry that carries a name.
 
