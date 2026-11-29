@@ -47,9 +47,12 @@ tracker cannot be reached". With none, skip every part that says "with a persona
 4. If another installed skill clearly fits this kind of ticket, offer it;
    invoke it only on the user's yes, then close out unless that skill
    closed the ticket itself.
-5. Otherwise Start it as the Layout says, assigning it to the user where Start says so (with a personal tracker,
-   first read its one project ticket and start nothing held by someone else or closed: "Writing to a project
-   ticket"), and do the work with the user. When the ticket is vaguer than its title, agree the scope first. Then close out.
+5. Otherwise Start it as the Layout says, assigning it to the user where Start says so, and do the work with the
+   user. When the ticket is vaguer than its title, agree the scope first. Then close out.
+   With a personal tracker, before saying anything about the project ticket or offering to start it, fetch that
+   one ticket from the project's tracker in this same turn, and start nothing held by someone else or closed
+   ("Writing to a project ticket"). Never say it was checked, read, or is the person's without that fetch: the item
+   on their own list, its `Link:` line, and a read from an earlier turn are not the ticket.
 
 ## Pick a ticket
 
