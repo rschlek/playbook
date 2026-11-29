@@ -24,6 +24,10 @@ levels above this skill's folder; `docs/flow.md` there describes the flow.
 
 ## Look
 
+Look in silence: write nothing to the user between calls, no running note
+such as "No docs/tracker.md or project.yaml. Check the profile." The first
+words they see are the Point.
+
 1. **Tracker doc.** Resolve it as `references/tracker-lookup.md` says: a
    repository's own `docs/tracker.md` needs no profile and no
    `project.yaml`. None found: that is the first row in Point, and Look
@@ -59,13 +63,20 @@ bullet list, in the everyday words `plain-words.md` beside this skill gives:
 
 1. **Where it stands**, in one sentence. The reply starts here: say
    nothing while looking, and no line about what is being or was checked.
+   With nothing written down yet, where it stands is what the user wants
+   to do, such as "You want to start a book club."
 2. **What is open**, as counts: questions open, how many can be taken now
    (when the Frontier query answered), how many are claimed, and the work
    that is ready. Name at most three tickets, each by its title (a number
    may follow the title, never stand in for it). Say what is known, never
-   what was not checked or what is absent.
+   what was not checked or what is absent: not "there's no plan or list of
+   open questions so far", "no project yet", or "nothing is mapped". With
+   nothing open, leave this line out.
 3. **What would happen next, and why**, in one sentence of everyday words,
-   with the name of the one skill that fits after it in backticks.
+   with the name of the one skill that fits after it in backticks. A skill
+   is never named alone: every skill the answer names comes after words
+   saying what it does. For `grill-me`, say roughly how many questions are
+   coming, judged from how much is still open, such as "about six".
 4. **The question** (see Offer and start).
 
 Name the skill, not a ticket inside it: which question or ticket comes

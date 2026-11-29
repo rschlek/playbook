@@ -4,7 +4,8 @@ The person reading a `guide-me` answer may never have used the plugin and may no
 
 - A word of the plugin's own (tracker, ticket, map, plan, question ticket) is said in everyday words, or explained in a few words the first time an answer uses it: a ticket is a to-do; the tracker is where the project's to-dos are kept; a map is a list of the questions to settle before the way is clear; a question ticket is one of those questions.
 - No file path, folder, or kind of tracker is said unless the person asks.
-- What is absent is not listed. When nothing is started or open, say so in one plain sentence, such as "Nothing is on the list yet."
+- What is absent is not listed: not "there's no plan or list of open questions so far", nor "no project yet". When nothing is started or open on a list the person already keeps, say so in one plain sentence, such as "Nothing is on the list yet."; for a newcomer with nothing written down, say only what they want to do.
+- A skill's name never stands alone: it follows the words saying what it does, every time one is named, the skill after the next one included.
 - The next step is said first by what will happen, in everyday words, with the skill's name after it in backticks. The closing question asks about that action in everyday words, never "Start <skill> now?".
 
 What will happen, and the question, for each skill the answer may offer. Fit the words to the moment; these show the kind of sentence meant.
@@ -14,7 +15,7 @@ What will happen, and the question, for each skill the answer may offer. Fit the
 | `setup-playbook-profile` | I'd ask you a few things and then set up where your to-dos are kept. | Shall we set that up? |
 | `new` | I'd set up a folder for the project with the usual starting files, showing you what I'll make first. | Shall I set up the project? |
 | `adopt` | I'd check this folder against the usual setup and add what is missing, showing you everything first. | Shall I check it? |
-| `grill-me` | I'd ask you a few questions about it, one at a time, to turn it into a plan. | Shall we start with those questions? |
+| `grill-me` | I'd ask you <roughly how many, such as about six> questions on it, one at a time, to turn it into a plan, and you can stop whenever you like. | Shall we start with those questions? |
 | `wayfinder`, a new map | I'd write down the questions to settle before the way is clear, so we can work through them over several sittings. | Shall we write those questions down? |
 | `wayfinder`, an open map | I'd take the next open question with you and settle it. | Shall we take the next question? |
 | `to-tickets` | I'd turn the plan into a list of to-dos, showing you each one before anything is written. | Shall I turn it into to-dos? |

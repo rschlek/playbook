@@ -17,7 +17,10 @@ looking instead of asking.
   for grilling tickets and to name a map's destination. Keep the name.
 - The changes from the earlier version are step 5, which looked only at
   code, step 6, which hands a word used two ways to the `glossary` skill,
-  and a description that names its siblings.
+  and a description that names its siblings. Step 1 also says roughly how
+  many questions are coming, and step 4 asks about one thing per turn:
+  a newcomer in a test was never told how long it would take, and was asked
+  two things joined by "and".
 
 ## Prerequisites
 

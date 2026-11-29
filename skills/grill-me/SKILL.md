@@ -22,7 +22,10 @@ until both sides understand the plan the same way.
 
 ## Procedure
 
-1. **Interview the user relentlessly** about every aspect of the plan, until
+1. **Say roughly how many questions are coming** before the first, judged
+   from how much of the plan is still open ("about six questions, one at a
+   time"), and say so again when that changes by much. Then **interview
+   the user relentlessly** about every aspect of the plan, until
    reaching a shared understanding of it.
 2. **Walk down each branch of the design tree**, resolving dependencies between
    decisions one by one.
