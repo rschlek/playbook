@@ -23,7 +23,7 @@ What this tracker keeps beyond the basics, each built in, kept as a line of text
     Blocked by: <ids of blocking tickets, comma separated>
     Due: <YYYY-MM-DD, only when something must happen by then>
     Created: YYYY-MM-DD
-    Moved to: <the new ticket's address, only on a ticket carried to another tracker>
+    Moved to: <the new ticket's address, only on a project's ticket carried to another tracker, never on an item of a person's own list>
 
     <what the ticket asks; for a parent, the plan; for a map, the map body>
 
