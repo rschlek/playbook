@@ -91,7 +91,8 @@ Comment when Note is empty; in a shared project, show its text before posting it
 - **Done**: when you did and checked the work yourself, close it and say so.
   When the user does the last step (posts the form, makes the call), close
   it only after they confirm it happened. The closing note is an ordinary
-  note; a standalone ticket gets nothing else (no record, no offer of a
+  note that says what was done, in the work's own words, never a generic
+  "Work finished; closing."; a standalone ticket gets nothing else (no record, no offer of a
   project or folder). With a personal tracker, closing the item on the person's own list is the ordinary close; a project
   ticket closes on its own yes, its note shown first, and the items that link it close too ("Writing to a project ticket").
 - **Stopped partway**: always leave a Note saying where it stands and what
