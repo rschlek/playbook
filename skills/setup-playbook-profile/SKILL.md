@@ -60,7 +60,11 @@ folder, two levels above this skill's folder.
    unless the environment variable names one or the person asks for
    another place (the tracker docs go in a `trackers` folder beside it).
    Go on to the tracker (step 6) before writing anything: one closing yes,
-   "Shall I save it?", covers everything, as that reference says. At that
+   "Shall I save it?", covers everything, as that reference says. The link
+   test to-do is the one exception, on its own yes: with a to-do tool the
+   person already has, it runs before the say-back, so what is saved is
+   what worked; only for a private list does it run right after the save.
+   The say-back leaves out what is not set, never "none yet". At that
    yes, write the file in the example's shape and order, with only the
    user's answers (and any `metadata` mapping the user gives, never read by
    the plugin), then the one-line `.playbook` pointer holding its path,
