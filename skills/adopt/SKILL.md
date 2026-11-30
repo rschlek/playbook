@@ -112,9 +112,9 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    layout differs from the user's default; otherwise make sure the user's
    doc for its kind exists. An existing tracker doc is a starting point:
    propose carrying its content over, and leave the old file as it is.
-   Before writing a doc, ask in plain words whether another project already
-   holds the description of this tracker (its `docs/tracker.md`, the file
-   that tells agents how to read and write its tickets). On a yes, point at
+   Before writing a doc, ask whether another project already holds the
+   recipe for this tracker (its `docs/tracker.md`), in the words "A doc
+   that already exists" in `references/tracker-setup.md` gives. On a yes, point at
    it with `doc` on the tracker entry and write no doc. In a repo someone
    else owns, write nothing in the repository: the pointer, or else a doc
    named for the tracker entry (`trackers/<name>.md`), goes beside the

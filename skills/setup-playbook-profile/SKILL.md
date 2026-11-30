@@ -111,7 +111,7 @@ offer to.
 4. Show. Say in plain words, as "How setup talks" in
    `references/tracker-setup.md` says, what is set up: which tool, where
    projects live (in plain words, such as "in a `projects` folder in your
-   home folder", never as a path), and which trackers are described.
+   home folder", never as a path), and which trackers it has a recipe for.
    Leave out what is not set rather than naming it. Say where the settings
    are saved, as a folder path, and how they were found, only when asked.
 5. Change one value. Show the current value and the new one, write only that

@@ -86,11 +86,10 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
 7. Set up the tracker by following `references/tracker-setup.md`: write
    `docs/tracker.md` when the project is shared or its tracker or layout
    differs from the user's default; otherwise make sure the user's doc for
-   its kind exists. Before writing `docs/tracker.md`, ask in plain words
-   whether another project already holds the description of this tracker
-   (its `docs/tracker.md`, the file that tells agents how to read and write
-   its tickets); a team with several projects usually keeps it in one of
-   them. On a yes, set
+   its kind exists. Before writing `docs/tracker.md`, ask whether another
+   project already holds the recipe for this tracker (its
+   `docs/tracker.md`), in the words "A doc that already exists" in
+   `references/tracker-setup.md` gives. On a yes, set
    `doc` to that project's slug on the tracker entry in `tracking`, check
    that its doc can be read, and write no `docs/tracker.md`.
 8. Check that no `<...>` placeholder remains in `README.md`, `project.yaml`,

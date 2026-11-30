@@ -23,4 +23,4 @@ Every skill that talks to the person reads this file first and keeps to it in ev
 - A change is "saved"; one not saved yet is "not saved yet"; a project kept nowhere else is "only on this computer"; a change that goes through review is saved "once your team accepts it".
 - "The project's folder" for the repository, "the project's settings" for `project.yaml`, and "your settings on this computer" for the profile.
 - The person's own list is "your own list"; a project's tracker goes by its own name, "the team's tracker", or "the project's tracker".
-- The short file that tells the agent how to read and write a tracker is "a short file that tells me how to read and write <tracker>", in those words or close to them, with no name of its own. This is the one place that wording is set.
+- The tracker doc, the short file that tells the agent how to read and write a tracker, is "the recipe", such as "the recipe for your team's board". The first time it comes up in a conversation, say once, in plain words, what it is: the short file that tells me how to read and write that tracker. This is the one place that wording is set.
