@@ -25,16 +25,26 @@ procedure below.
 
 ## Talk first
 
-Before any step, read `references/talk.md` and keep to it in every turn,
-reports included. Paths such as this one are relative to the plugin's root
-folder, two levels above this skill's folder. In short: work in silence;
-plain words, never a file path, header line, "profile", "repo", "template",
-or version-control word; a ticket by its title; one question per turn, the
-last thing in it, with nothing after it; nothing about a team ticket not
-read this turn; never guess who the person is; name only what differs;
-never amend, rebase, filter, or reset saved changes, and never offer to.
-If your tool asks you to name the skill when you ask for a yes, give only
-its plain name, in a few words before the question: no link or rule text.
+Your first command, unless this session already ran it, reads the profile
+setting and nothing else: `printenv PLAYBOOK_PROFILE`, or
+`$env:PLAYBOOK_PROFILE` in PowerShell, alone in its call, not even beside
+the read of the talk file. A path it prints is read next, by that literal
+path, in a read of its own (the file-read tool where there is one), never
+inside `ls` or another `cat`; when it prints none, go on as "Find the
+profile" in `references/tracker-lookup.md` says. Then, before any other
+step, read `references/talk.md` and keep to it in every turn, reports
+included. Paths such as these are relative to the plugin's root folder, two
+levels above this skill's folder. In short: while working, nothing beyond
+what its first rule allows, never a note to yourself; plain words, never a
+file path, header line, "profile", "repo", "template", or version-control
+word; a ticket by its title; one question per turn, the last thing in it and
+the only ask, with no other request, offer, or suggestion anywhere in the
+turn; nothing about a team ticket not read this turn; never guess who the
+person is; name only what differs, never what stays as it is; one write per
+command; never amend, rebase, filter, or reset saved changes, and never
+offer to. If your tool asks you to name the skill when you ask for a yes,
+give only its plain name, in a few words before the question: no link or
+rule text.
 Say this skill's things as "Words to use" there gives, the report included,
 and ask as "How setup talks" in `references/tracker-setup.md` says.
 
