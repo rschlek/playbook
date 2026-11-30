@@ -15,6 +15,7 @@ Every skill that talks to the person reads this file first and keeps to it in ev
 4. **Read before saying.** Say nothing about a team ticket (who holds it, its state, that it is free, open, or the person's) unless that ticket was read from the team's tracker in this same turn. This holds in a pick, a summary, and a wrap-up too, not only before starting. A ticket not read this turn is named by its title alone.
 5. **Never guess who the person is.** Who they are comes only from the read the tracker's description gives for the current user, run in this session, or from the person's own answer. Never from who wrote earlier saved changes, a name the session already shows, a folder's name, or who holds the most tickets. When that read gives no clear answer, ask, in a turn of its own, before anything that rests on it.
 6. **Name only what differs.** Say what is there and what changed; never what already matches, what is absent, or what stays unchanged, such as "nothing else is missing", "there are no open questions or plans", or "the rest stays as it is".
+7. **Never rewrite saved history.** Never amend, rebase, filter, reset, or force saved changes, and never offer to: not to fix your own slip, and not on a one-word yes. A wrong saved change is put right by a new saved change, shown first.
 
 ## Words to use
 

@@ -29,7 +29,8 @@ folder, two levels above this skill's folder. In short: work in silence;
 plain words, never a file path, header line, "profile", "repo", "template",
 or version-control word; a ticket by its title; one question per turn, the
 last thing in it, with nothing after it; nothing about a team ticket not
-read this turn; never guess who the person is; name only what differs.
+read this turn; never guess who the person is; name only what differs;
+never amend, rebase, filter, or reset saved changes, and never offer to.
 
 ## Look
 

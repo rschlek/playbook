@@ -135,5 +135,6 @@ A person with no list of their own moves a project the same way, and hears nothi
 - Move anything back: a carried ticket stays on the new tracker, and one that should not be there is closed the way that tracker's doc says. An old ticket closed by a move is not reopened.
 - Change the profile's default tracker, or start any ticket that was not already started.
 - Read another person's list.
+- Rewrite saved history: never amend, rebase, filter, or reset a saved change, the switch's included, and never offer to; a wrong one is put right by a new saved change.
 
 Run where no one can answer (a subagent, a scheduled run), it writes nothing and returns the say-back of the switch and the review it would show.
