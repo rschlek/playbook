@@ -115,7 +115,9 @@ changes, show it again.
 
 Write exactly the text the review showed. Nothing is added after the yes:
 no file name, path, or note, beyond each new ticket's link where the review
-showed its place.
+showed its place. The steps below run in silence: nothing is said between
+writes, not a line for a ticket, a link, or what comes next, and never a
+step's name. The report is the only thing said after the yes.
 
 1. **The plan's parent ticket**: titled `Plan: <the destination>`, placed
    and given fields as the Layout's New ticket says, the plan as its body.
