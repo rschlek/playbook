@@ -51,7 +51,9 @@ and never offer to.
    borrows first?", but first how wide, then who). Before sending, count
    the questions in the turn: there is one.
 5. **If a question can be answered by looking at the project itself (its
-   files, documents, records, or code), look instead of asking.**
+   files, documents, records, or code), look instead of asking.** Say only
+   what the look found; when it finds nothing, ask, with nothing said about
+   the look or what the project lacks.
 6. **When a word in the plan turns out to be used two ways, or conflicts with
    the project's glossary, pause and pin it down with the `glossary` skill**
    (it records the word, with its own confirmation in a shared project), then

@@ -79,7 +79,8 @@ keeps none.
    one distinctive word; when it comes back empty, list the likely place
    (titles only, within the tool's limit) and compare titles by meaning. A recurring ticket or the same outcome in other
    words counts. On a match, show it and ask: add a Note to it, skip, or
-   create anyway.
+   create anyway. With no match, say nothing about the search, in this turn
+   or a later one.
 4. **Draft the ticket.**
    - Title: the outcome as a short action ("Renew the car registration",
      not "registration").
@@ -125,8 +126,10 @@ keeps none.
    and child (or the parent's listing line) and Link blocking, using the new
    ticket's real id. When the draft named an item on their own list, add it
    there, with the new ticket's address in its `Link:` line.
-8. **Confirm** what was created: its title, its id or link, and where it
-   sits, and the item on their own list when one was added.
+8. **Confirm** what was created, by what it has: its title, its id or link,
+   its place and the plan it sits under when it has one, and the item on
+   their own list when one was added. Nothing about a field, plan, or link
+   it does not have, such as "not under any plan" or "no due date".
 
 ## Notes
 

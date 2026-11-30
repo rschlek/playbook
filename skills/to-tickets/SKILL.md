@@ -90,6 +90,7 @@ that the person keeps none, nor that nothing will be added anywhere else.
   duplicate check does. When any match, ask in a turn of its own, before
   the review, whether to move them under the plan instead of creating new
   ones; the review shows the answer, and no offer rides beside its yes.
+  When none match, say nothing about the search, in any turn.
 - What "done" means for the whole.
 - The decisions it rests on, each a link to its file in `docs/decisions/`,
   never restated; one with no file yet is first written as `PLAN.md` says.
@@ -107,8 +108,10 @@ line such as `Check:`; where the plan will list a ticket with its link, show
 the place, as "(its link, once it exists)",
 and say that the map, if there is one, closes once the plan is linked. With
 the person's own list too, add one line saying how many of these tickets
-will also show on their own list, and take the changes "Where a new ticket
-goes" allows. Wait for a yes; that one yes covers every step below. On
+will also show on their own list, never which will not, and take the
+changes "Where a new ticket goes" allows. The review shows what will be
+written, and nothing about what it leaves out, such as a detail kept off
+a tracker other people see. Wait for a yes; that one yes covers every step below. On
 changes, show it again.
 
 ## 3. Create, after the yes

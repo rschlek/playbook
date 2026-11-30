@@ -139,7 +139,9 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
     with only what is true for everyone, in a shared repo the user leads;
     kept on this computer only, never shared, in a repo someone else owns;
     and what was written beside the settings file. Each gap is said the same
-    way, such as "the project is only on this computer" for no remote.
+    way, such as "the project is only on this computer" for no remote,
+    and said once: after the save, the reply says what was saved and does
+    not repeat a gap as still so.
 
 ## Notes
 
