@@ -88,10 +88,12 @@ The plan carries no progress and no statuses. Write it and any decision file
 by the record rule in "Documents" of `references/conventions.md`. Mark any
 run mode as `PLAN.md` says.
 
-Show the user the exact plan text, any decision file text, and the ticket
-list (title, what done means, how a machine checks it, any run mode,
-tracker, what it waits on), in plain words as `references/tracker-lookup.md`
-says, with no file path or quoted header line such as `Check:`,
+Show the user the exact plan text, word for word as it will be written,
+any decision file text, and the ticket list (title, what done means, how a
+machine checks it, any run mode, tracker, what it waits on), in plain words
+as `references/tracker-lookup.md` says, with no file path or quoted header
+line such as `Check:`; where the plan will list a ticket with its link, show
+the place, as "(its link, once it exists)",
 and say that the map, if there is one, closes once the plan is linked. With
 the person's own list too, add one line saying how many of these tickets
 will also show on their own list, and take the changes "Where a new ticket
@@ -99,6 +101,10 @@ goes" allows. Wait for a yes; that one yes covers every step below. On
 changes, show it again.
 
 ## 3. Create, after the yes
+
+Write exactly the text the review showed. Nothing is added after the yes:
+no file name, path, or note, beyond each new ticket's link where the review
+showed its place.
 
 1. **The plan's parent ticket**: titled `Plan: <the destination>`, placed
    and given fields as the Layout's New ticket says, the plan as its body.
