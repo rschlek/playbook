@@ -4,7 +4,7 @@ Step 6 of the Look reads this file only when `references/tracker-lookup.md` find
 
 ## Look
 
-- Make the refresh's reads, as "The refresh" in `references/linked-pairs.md` says under What it reads, and, when the project has a `ref` place on the user's list, the one search of it that "The link" there names. These calls come on top of the about five in `SKILL.md`, and they are all this step adds: never read items or tickets one by one, and leave out of the Point what these reads do not show.
+- Make the refresh's reads, as "The refresh" in `references/linked-pairs.md` says under What it reads, and, when the project has a `ref` place on the user's list, the one search of it that "The link" there names. They are made in silence, with no line such as "I'm comparing the team's to-dos against your own list". These calls come on top of the about five in `SKILL.md`, and they are all this step adds: never read items or tickets one by one, and leave out of the Point what these reads do not show.
 - From what they return, find what differs, as "The refresh" compares it, and the ready items: the project's items on the user's list that are not started and that "Picking work" there would offer.
 - Maps, plans, and loose work still come from the project tracker, as steps 3 to 5 say.
 - When the project tracker cannot be reached, in this step or an earlier one: one plain line, as "When a tracker cannot be reached" there says, then answer the rest from the user's own list. When the user's own list cannot be reached: one line, and the Look goes on with the project tracker alone.

@@ -4,7 +4,7 @@ The person reading a `guide-me` answer may never have used the plugin and may no
 
 - A word of the plugin's own (tracker, ticket, map, plan, question ticket) is said in everyday words, or explained in a few words the first time an answer uses it: a ticket is a to-do; the tracker is where the project's to-dos are kept; a map is a list of the questions to settle before the way is clear; a question ticket is one of those questions.
 - No file path, folder, or kind of tracker is said unless the person asks.
-- What is absent is not listed: not "there's no plan or list of open questions so far", nor "no project yet". When nothing is started or open on a list the person already keeps, say so in one plain sentence, such as "Nothing is on the list yet."; for a newcomer with nothing written down, say only what they want to do.
+- What is absent is not listed: not "there's no plan or list of open questions so far", "none of them belong to a larger plan", nor "no project yet". The conditions that pick the next step, such as no map and no plan, are never said. When nothing is started or open on a list the person already keeps, say so in one plain sentence, such as "Nothing is on the list yet."; for a newcomer with nothing written down, say only what they want to do.
 - A skill's name never stands alone: it follows the words saying what it does, every time one is named, the skill after the next one included.
 - The next step is said first by what will happen, in everyday words, with the skill's name after it in backticks. The closing question asks about that action in everyday words, never "Start <skill> now?".
 
