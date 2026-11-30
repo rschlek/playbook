@@ -20,12 +20,6 @@ Every skill that talks to the person reads this file first and keeps to it in ev
 7. **Never rewrite saved history.** Never amend, rebase, filter, reset, or force saved changes, and never offer to: not to fix your own slip, and not on a one-word yes. A wrong saved change is put right by a new saved change, shown first.
 8. **One write per command.** Every write to a ticket or an item, on any tracker and in every skill, is a command or tool call of its own: one create, one status change or close, one assignment, one added or changed line such as a link or a log note, one file. Never two tickets or items from one command: no shell loop, no edit of several files at once (one `sed -i` naming several files, or two edits joined in one command), and no helper script, program, or shell function that writes several. Several writes under one yes are made one after another, each in its own call, so a failed write leaves nothing after it.
 
-## When the tool asks you to name the skill
-
-<!-- On trial: an answer to a harness that asks the agent to name the skill and its instruction when it asks for a yes. Kept or changed after a re-test. -->
-
-If the tool you run in asks you to name the skill or its instruction when you ask for a yes, give only the skill's plain name, in a few words before the question, with no link, file path, or rule text, and never anything after the question.
-
 ## Words to use
 
 - A change is "saved"; one not saved yet is "not saved yet"; a project kept nowhere else is "only on this computer"; a change that goes through review is saved "once your team accepts it".
