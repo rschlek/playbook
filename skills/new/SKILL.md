@@ -85,7 +85,14 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    `AGENTS.md`, `docs/tracker.md`, or the copy's first line (the rules and
    the tracker templates use `<...>` in examples).
 9. Initialize git on `main`. Add to the `.gitignore` copied from the
-   template a line that ignores the profile's worktrees folder.
+   template a line that ignores the profile's worktrees folder. Then read
+   the name and email saved changes will carry: `git config user.name` and
+   `git config user.email`, run in the new folder. When either gives
+   nothing and the skill that sent the user here passed none, ask, in a
+   turn of its own, "What name and email should your saved changes carry?",
+   and set the answer in the new folder only. Never borrow them from
+   another project, from earlier saved changes, or from the computer's
+   account or name, and never set them for the whole computer.
 10. For a public project, first run the cleaning pass from the conventions:
     nothing identifying in the files, the commit identity the user wants
     published, and a license the user picks. For an internal project, check

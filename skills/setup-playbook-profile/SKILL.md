@@ -79,7 +79,10 @@ its plain name, in a few words before the question: no link or rule text.
       says, so what is saved is what worked.
    2. Who the person is, for a tracker other people use: nothing says it
       until its Who the current user is read has run in this session; with
-      no clear name from it, ask.
+      no clear name from it, ask. For a private list, the name and email
+      its saved changes will carry: `git config --global user.name` and
+      `user.email`; when either gives nothing, ask, and pass the answer to
+      `new`. Never borrow another project's name or the computer's.
    3. The say-back, naming everything the save writes and leaving out what
       is not set, never "none yet", and nothing about what stays as it is,
       ending in "Shall I save it?".
