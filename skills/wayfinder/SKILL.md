@@ -18,7 +18,11 @@ description: >-
 
 A loose idea has arrived, too big for one agent session and wrapped in fog: the way from here to the **destination** is not visible yet. This skill charts the way as a **decision map** in the project's tracker, then works its **question tickets** (each resolved by a decision, not by a slice of the work) one at a time until the route is clear.
 
-The destination varies: a spec to hand off, a choice to lock before planning, a process to settle before it is written down. Naming it is the first act of charting, because it fixes the scope. Shared paths such as `references/conventions.md` are relative to the plugin's root folder, two levels above this skill's folder; `MAP.md` sits beside this file and holds the map body format, the ticket types, and the fog and scope rules.
+The destination varies: a spec to hand off, a choice to lock before planning, a process to settle before it is written down. Naming it is the first act of charting, because it fixes the scope. `MAP.md` sits beside this file and holds the map body format, the ticket types, and the fog and scope rules.
+
+## Talk first
+
+Before any step, read `references/talk.md` and keep to it in every turn, reports included. Paths such as this one are relative to the plugin's root folder, two levels above this skill's folder. In short: work in silence; plain words, never a file path, header line, "profile", "repo", "template", or version-control word; a ticket by its title; one question per turn, the last thing in it, with nothing after it; nothing about a team ticket not read this turn; never guess who the person is; name only what differs.
 
 ## Rules
 

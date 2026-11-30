@@ -17,11 +17,20 @@ Do the work of a ticket that already exists, then leave it in an honest state.
 The tracker calls bracket the work; they are not the work, and while doing it you ask one thing per turn,
 the one that blocks the next step, and settle the rest with a stated assumption the user can correct.
 
+## Talk first
+
+Before any step, read `references/talk.md` and keep to it in every turn,
+reports included. Paths such as this one are relative to the plugin's root
+folder, two levels above this skill's folder. In short: work in silence;
+plain words, never a file path, header line, "profile", "repo", "template",
+or version-control word; a ticket by its title; one question per turn, the
+last thing in it, with nothing after it; nothing about a team ticket not
+read this turn; never guess who the person is; name only what differs.
+
 ## The tracker doc
 
-Paths such as `references/tracker-lookup.md` are relative to the plugin's
-root folder, two levels above this skill's folder. Find and read the tracker
-doc as that file says before the first tracker call: where the doc is, empty
+Find and read the tracker doc as `references/tracker-lookup.md` says before
+the first tracker call: where the doc is, empty
 roles, House rules (they can narrow this skill, never remove a
 confirmation), a split project tracker, no doc found. The doc is all this skill needs:
 no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.

@@ -19,18 +19,21 @@ description: >-
 
 # Adopt a repository
 
-Paths such as `references/conventions.md` are relative to the plugin's root
-folder, two levels above this skill's folder. To move a project that has a
-tracker to another, or to delete its old tickets after a move, follow
-`references/tracker-move.md` instead of the procedure below.
+To move a project that has a tracker to another, or to delete its old
+tickets after a move, follow `references/tracker-move.md` instead of the
+procedure below.
 
-Talk to the person in everyday words in every turn, the report included, as
-"How setup talks" in `references/tracker-setup.md` says: "saved" for
-committed and "not saved yet" for uncommitted, "only on this computer" for a
-project with no remote, "the project's settings" for `project.yaml`, and a
-tracker doc is "a short file that tells me how to read and write <tracker>"
-the first time it comes up. A file name, a path, or a version-control word
-(commit, repo, git, branch, remote, merge) is said only when the person asks.
+## Talk first
+
+Before any step, read `references/talk.md` and keep to it in every turn,
+reports included. Paths such as this one are relative to the plugin's root
+folder, two levels above this skill's folder. In short: work in silence;
+plain words, never a file path, header line, "profile", "repo", "template",
+or version-control word; a ticket by its title; one question per turn, the
+last thing in it, with nothing after it; nothing about a team ticket not
+read this turn; never guess who the person is; name only what differs.
+Say this skill's things as "Words to use" there gives, the report included,
+and ask as "How setup talks" in `references/tracker-setup.md` says.
 
 ## Procedure
 

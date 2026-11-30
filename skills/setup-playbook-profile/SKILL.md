@@ -21,8 +21,15 @@ description: >-
 This skill creates, shows, and changes the profile; the profile file itself
 keeps its name and lookup.
 
-Paths such as `references/conventions.md` are relative to the plugin's root
-folder, two levels above this skill's folder.
+## Talk first
+
+Before any step, read `references/talk.md` and keep to it in every turn,
+reports included. Paths such as this one are relative to the plugin's root
+folder, two levels above this skill's folder. In short: work in silence;
+plain words, never a file path, header line, "profile", "repo", "template",
+or version-control word; a ticket by its title; one question per turn, the
+last thing in it, with nothing after it; nothing about a team ticket not
+read this turn; never guess who the person is; name only what differs.
 
 ## Procedure
 

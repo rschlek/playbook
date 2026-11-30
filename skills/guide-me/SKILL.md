@@ -18,9 +18,18 @@ description: >-
 # Guide me
 
 Look, point, then offer. This skill never creates, edits, or closes anything;
-after the user's yes, the skill it started does the changing. Paths such as
-`references/tracker-lookup.md` are relative to the plugin's root folder, two
-levels above this skill's folder; `docs/flow.md` there describes the flow.
+after the user's yes, the skill it started does the changing. `docs/flow.md`
+in the plugin's root folder describes the flow.
+
+## Talk first
+
+Before any step, read `references/talk.md` and keep to it in every turn,
+reports included. Paths such as this one are relative to the plugin's root
+folder, two levels above this skill's folder. In short: work in silence;
+plain words, never a file path, header line, "profile", "repo", "template",
+or version-control word; a ticket by its title; one question per turn, the
+last thing in it, with nothing after it; nothing about a team ticket not
+read this turn; never guess who the person is; name only what differs.
 
 ## Look
 

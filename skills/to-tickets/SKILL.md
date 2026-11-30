@@ -19,12 +19,20 @@ Write the plan once, in the tracker, then create the tickets that carry it
 out. The plan lives in the body of its own parent ticket; the work tickets sit
 under that parent, never under a map.
 
+## Talk first
+
+Before any step, read `references/talk.md` and keep to it in every turn,
+reports included. Paths such as this one are relative to the plugin's root
+folder, two levels above this skill's folder. In short: work in silence;
+plain words, never a file path, header line, "profile", "repo", "template",
+or version-control word; a ticket by its title; one question per turn, the
+last thing in it, with nothing after it; nothing about a team ticket not
+read this turn; never guess who the person is; name only what differs.
+
 ## The tracker doc
 
-Paths such as `references/conventions.md` are relative to the plugin's root
-folder, two levels above this skill's folder; "The decision map" there
-defines the map. Find and read the tracker doc as
-`references/tracker-lookup.md` says, before the first tracker call: it
+"The decision map" in `references/conventions.md` defines the map. Find and
+read the tracker doc as `references/tracker-lookup.md` says, before the first tracker call: it
 covers where the doc is, empty roles, House rules (they can narrow this
 skill, never remove a confirmation), a split project tracker, and what to
 do when no doc is found. The plan's parent ticket goes in the primary tracker; each

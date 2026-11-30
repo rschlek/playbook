@@ -17,7 +17,7 @@ The old place is where the project's tickets are now: the person's own list, or 
 
 ## How it talks
 
-- As "How setup talks" in `references/tracker-setup.md` says: plain words, one question per turn with nothing riding beside it, and the person's own names for their things. The person's list is "your own list"; a project's tracker goes by its own name, or "the team's tracker".
+- As `references/talk.md` and "How setup talks" in `references/tracker-setup.md` say: plain words, one question per turn with nothing riding beside it, and the person's own names for their things. The person's list is "your own list"; a project's tracker goes by its own name, or "the team's tracker".
 - The words switch, carry, and old place are this file's, not the person's. Say "point <project> at <new tracker>, so new tickets go there" and "bring the open tickets across".
 - Everything said to the person, reports included, is in everyday words. Never said: "commit" in any form, a commit id, a branch name, `main` or "the main version", "pushed", "merge" or "approve and merge", "pull request", "repo", "git", "no remote", "checkout", "history", `project.yaml`, "switch commit", "tracker doc says", a file path, a quoted header line such as `Parent: 1`, or a line's name such as "`Moved to:` set", and never this procedure's own name. Say "saved" for committed, "the project's folder" for the repository, "the project's settings" for `project.yaml`, "the change that pointed this project at its new tracker" for the switch, and, where the change goes through review, "once your team accepts the change"; describe what a file's header lines say instead of quoting them.
 - One question per turn, ending the turn, with nothing riding beside it: no "tell me if" or second offer after it.
@@ -103,7 +103,7 @@ One ticket per step, because a failed write must leave nothing after it: one cre
 3. Right after each ticket is created, before the next, confirm it exists: the create returned it and a Fetch finds it. Only then does its old ticket get its `Link:` or `Moved to:` line, as "What happens to each old ticket" says. Nothing is closed yet.
 4. Second pass, relations: what waits on what, written with the new doc's Blocking, only between two tickets that have both come across, in this run or an earlier one. Read each relation before writing it, so none is written twice. References in a ticket's text to other tickets are settled here too: a reference to a ticket that also came across becomes the new ticket's address. A relation or reference to a ticket left behind or finished is written in words in the ticket that came across, saying it stayed behind or is done: by its title only when the old place is the person's own list, never that list's address; by its title and full old address when the old place is a project's tracker. A parent left behind is named the same way.
 5. Then the closes on the old side, as below, children before parents, since in some trackers closing a parent closes what is under it.
-6. Report: how many came across, each by title with its new address; what was left behind; what stayed finished; anything left unassigned or not done, and why.
+6. Report: how many came across, each by its title, with its new web address only where the new tracker gives its tickets one (a ticket kept as a file is named by its title alone, never its path); what was left behind; what stayed finished; anything left unassigned or not done, and why.
 
 ### What happens to each old ticket
 
