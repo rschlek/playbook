@@ -42,10 +42,13 @@ its plain name, in a few words before the question: no link or rule text.
    reaching a shared understanding of it.
 2. **Walk down each branch of the design tree**, resolving dependencies between
    decisions one by one.
-3. **Give a recommended answer with each question.**
-4. **Ask the questions one at a time**: one question per turn, about one
-   thing, never two joined by "and" (not "How do you invite people, and
-   when?", but first how, then when).
+3. **Give a recommended answer with each question**, inside it or in the
+   sentence just before it, never after it.
+4. **Exactly one question per turn, every turn.** One question, about one
+   thing, and it ends the turn: never a second, whether joined by "and" or
+   "or" or in a sentence of its own (not "How wide a neighbourhood? ... Who
+   borrows first?", but first how wide, then who). Before sending, count
+   the questions in the turn: there is one.
 5. **If a question can be answered by looking at the project itself (its
    files, documents, records, or code), look instead of asking.**
 6. **When a word in the plan turns out to be used two ways, or conflicts with

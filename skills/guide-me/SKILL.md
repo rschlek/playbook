@@ -123,8 +123,9 @@ to bottom and take the first row that fits:
 7. Nothing open at all: `capture` the next thing, or start a new idea.
 
 Name one skill, not a menu. When two rows are true at once, such as a map
-with open questions and work ready to do, lead with the higher row and
-mention the other in one line (the ready work, with `tackle`).
+with open questions and work ready to do, lead with the higher row; the
+other shows only in What is open (the ready work, as a count), with no
+second skill offered or suggested.
 
 ## Offer and start
 

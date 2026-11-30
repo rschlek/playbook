@@ -9,7 +9,7 @@ The old place is where the project's tickets are now: the person's own list, or 
 ## When it starts
 
 - Only on the person's request, in words such as "move this project to another tracker", "we are switching trackers", or "this project outgrew my list". No skill offers a move on its own.
-- A request that plainly asks for a move is the yes to start. When the words are less sure, ask once: "Would you like me to move <project> to another tracker? Nothing gets deleted, and its open tickets can come across now or later." Start on a yes.
+- A request that plainly asks for a move is the yes to start. When the words are less sure, ask once: "Its open tickets can come across now or later. Would you like me to move <project> to another tracker?" Start on a yes.
 - Find the project's tracker as `references/tracker-lookup.md` says. A project with no tracker of its own yet is not a move: carry on with `adopt`'s ordinary steps, which set one up.
 - When the project already points at the new tracker and its old place is found as "Where the old tracker is recorded" says, the switch is done: go to the carry.
 - Moving a project onto the person's own list is not covered here: see "What it never does".
@@ -20,13 +20,13 @@ The old place is where the project's tickets are now: the person's own list, or 
 - As `references/talk.md` and "How setup talks" in `references/tracker-setup.md` say: plain words, one question per turn with nothing riding beside it, and the person's own names for their things. The person's list is "your own list"; a project's tracker goes by its own name, or "the team's tracker".
 - The words switch, carry, and old place are this file's, not the person's. Say "point <project> at <new tracker>, so new tickets go there" and "bring the open tickets across".
 - Everything said to the person, reports included, is in everyday words. Never said: "commit" in any form, a commit id, a branch name, `main` or "the main version", "pushed", "merge" or "approve and merge", "pull request", "repo", "git", "no remote", "checkout", "history", `project.yaml`, "switch commit", "tracker doc says", a file path, a quoted header line such as `Parent: 1`, or a line's name such as "`Moved to:` set", and never this procedure's own name. Say "saved" for committed, "the project's folder" for the repository, "the project's settings" for `project.yaml`, "the change that pointed this project at its new tracker" for the switch, and, where the change goes through review, "once your team accepts the change"; describe what a file's header lines say instead of quoting them.
-- One question per turn, ending the turn, with nothing riding beside it: no "tell me if" or second offer after it.
+- One question per turn, ending the turn, and the only ask in it, as rule 3 in `references/talk.md` says.
 - Nothing is written before the yes this file asks for, and everything that yes will write is shown first.
 
 ## The switch
 
 1. Set up the new tracker's doc, or find the doc to point at, by `references/tracker-setup.md`: "Which doc", "A doc that already exists", and its steps 1 to 6, writing nothing. Its step 7 write waits for the yes below.
-2. The project's place in the new tracker, when that tracker holds more than one project: ask once, in a turn of its own before the say-back, suggesting a place named after the project, such as "Which project or board on <new tracker> should its tickets go in? I'd suggest one named <project>." Record it only the way the new tracker's doc and tracker setup record a project's place (its `ref`), and no other way.
+2. The project's place in the new tracker, when that tracker holds more than one project: ask once, in a turn of its own before the say-back, suggesting a place named after the project inside the question, such as "Which project or board on <new tracker> should its tickets go in: one named <project>, or another?" Record it only the way the new tracker's doc and tracker setup record a project's place (its `ref`), and no other way.
 3. Work out what changes, and nothing else:
    - The project's `tracking` names the new tracker: its `kind`, the project's location in it as `ref`, and `doc` or `name` when setup points at a doc. It goes in `project.yaml`; in a repository someone else owns, or one with no `project.yaml`, on the project's entry in the profile's `tracker.projects`. With a split project tracker, only the part that moves changes.
    - When the old place is the person's own list and the project's place on it was given only by the old `tracking`, that place becomes `ref` on the project's entry in the profile, so the project's items stay where they are and can still be found.
@@ -69,13 +69,13 @@ One list of every open ticket found, by title, all ticked by default, grouped so
 - from the person's own list, each ticket stays theirs unless they say it is for someone else and name who;
 - when the old place is a project's tracker and the person keeps a list of their own, one line with the count of their items that point at tickets coming across, which will point at the new ones.
 
-Ask "Shall I bring the ticked ones across to <new tracker>?" The person may untick or tick any ticket, say who takes one, or ask to see any ticket's full text, which is shown as it would be written. After any change, show the whole review again and ask again. In a shared project, this review is how the record rule in "Documents" of `references/conventions.md` holds: every ticket listed by title, any one shown in full on request, and nothing written before the yes. The one yes covers every write below.
+Ask "Shall I bring the ticked ones across to <new tracker>, or change which are ticked first?" with no other invitation in the turn. When the person unticks or ticks any ticket, says who takes one, or asks to see any ticket's full text, which is shown as it would be written, take it. After any change, show the whole review again and ask again. In a shared project, this review is how the record rule in "Documents" of `references/conventions.md` holds: every ticket listed by title, any one shown in full on request, and nothing written before the yes. The one yes covers every write below.
 
 A project with one plan of four tickets (one finished), one map with two open questions, and two single tickets (one marked private) reads:
 
 ```text
 Here are the open tickets in <old place>. All are ticked except the
-private one; untick any you want to leave where it is.
+private one.
 
 [x] Plan: Launch the newsletter
     [x] Pick a mailing service               (started)
@@ -91,7 +91,8 @@ Single tickets
 8 of 9 open tickets will come across. 1 finished ticket stays where it is.
 Nothing is deleted.
 
-Shall I bring the ticked ones across to <new tracker>?
+Shall I bring the ticked ones across to <new tracker>, or change which
+are ticked first?
 ```
 
 ### Writing, after the yes
