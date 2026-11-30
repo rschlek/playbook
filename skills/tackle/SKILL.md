@@ -62,10 +62,14 @@ project's tracker out of reach, follow "When a tracker cannot be reached". With 
    closed the ticket itself.
 5. Otherwise Start it as the Layout says, assigning it to the user where Start says so, and do the work with the
    user. When the ticket is vaguer than its title, agree the scope first. Then close out.
-   With a personal tracker, before saying anything about the project ticket or offering to start it, fetch that
-   one ticket from the project's tracker in this same turn, and start nothing held by someone else or closed
-   ("Writing to a project ticket"). Never say it was checked, read, or is the person's without that fetch: the item
-   on their own list, its `Link:` line, and a read from an earlier turn are not the ticket.
+   With a personal tracker, the start is a turn of its own, in this order:
+   1. Fetch that one project ticket from the project's tracker in this same turn. Held by someone else or
+      closed: say so and start nothing ("Writing to a project ticket"). The item on their own list, its `Link:`
+      line, and a read from an earlier turn are not the ticket.
+   2. Show everything the yes will write, on both trackers: the ticket's new state and holder, and the item
+      started or added on their own list.
+   3. Ask "Shall I start it?" as the turn's last line. Nothing is written on either tracker before that yes:
+      the person naming or picking the ticket is not that yes.
 
 ## Pick a ticket
 
