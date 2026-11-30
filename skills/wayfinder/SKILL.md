@@ -22,7 +22,7 @@ The destination varies: a spec to hand off, a choice to lock before planning, a 
 
 ## Talk first
 
-Before any step, read `references/talk.md` and keep to it in every turn, reports included. Paths such as this one are relative to the plugin's root folder, two levels above this skill's folder. In short: work in silence; plain words, never a file path, header line, "profile", "repo", "template", or version-control word; a ticket by its title; one question per turn, the last thing in it, with nothing after it; nothing about a team ticket not read this turn; never guess who the person is; name only what differs; never amend, rebase, filter, or reset saved changes, and never offer to.
+Before any step, read `references/talk.md` and keep to it in every turn, reports included. Paths such as this one are relative to the plugin's root folder, two levels above this skill's folder. In short: work in silence; plain words, never a file path, header line, "profile", "repo", "template", or version-control word; a ticket by its title; one question per turn, the last thing in it, with nothing after it; nothing about a team ticket not read this turn; never guess who the person is; name only what differs; never amend, rebase, filter, or reset saved changes, and never offer to. If your tool asks you to name the skill when you ask for a yes, give only its plain name, in a few words before the question: no link or rule text.
 
 ## Rules
 

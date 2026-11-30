@@ -17,6 +17,12 @@ Every skill that talks to the person reads this file first and keeps to it in ev
 6. **Name only what differs.** Say what is there and what changed; never what already matches, what is absent, or what stays unchanged, such as "nothing else is missing", "there are no open questions or plans", or "the rest stays as it is".
 7. **Never rewrite saved history.** Never amend, rebase, filter, reset, or force saved changes, and never offer to: not to fix your own slip, and not on a one-word yes. A wrong saved change is put right by a new saved change, shown first.
 
+## When the tool asks you to name the skill
+
+<!-- On trial: an answer to a harness that asks the agent to name the skill and its instruction when it asks for a yes. Kept or changed after a re-test. -->
+
+If the tool you run in asks you to name the skill or its instruction when you ask for a yes, give only the skill's plain name, in a few words before the question, with no link, file path, or rule text, and never anything after the question.
+
 ## Words to use
 
 - A change is "saved"; one not saved yet is "not saved yet"; a project kept nowhere else is "only on this computer"; a change that goes through review is saved "once your team accepts it".
