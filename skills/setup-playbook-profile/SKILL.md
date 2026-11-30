@@ -63,10 +63,13 @@ rule text.
    one question per turn in plain words. It settles `tracker`, and whether
    it is the person's own list. A personal list is never required, and a
    person who uses one tracker hears nothing about a second. Ask the rest
-   only when a skill that needs it (new, adopt, sync) asks, or when setup
-   makes a private list, which needs `projects_root`; ask them one per
-   turn, each offering the example's default as the suggested answer,
-   inside the question or in the sentence just before it, never after it.
+   only when a skill that needs it (new, adopt, sync) asks, or when the
+   person's list is a project of its own, one setup makes or plain files
+   they already keep in one, which needs `projects_root`, asked as "How
+   setup talks" in `references/tracker-setup.md` says, never worked out
+   from where a folder was found; ask them one per turn, each offering
+   the example's default as the suggested answer, inside the question or
+   in the sentence just before it, never after it.
    - `projects_root`: the one flat folder holding every project.
    - `worktrees_dir`: where worktrees nest inside a project (default
      `.claude/worktrees`).
@@ -98,16 +101,18 @@ rule text.
       is not set, never "none yet", and nothing about what stays as it is,
       ending in "Shall I save it?".
    4. On that yes, and not before, save it all: the file in the example's
-      shape and order, with only the user's answers (and any `metadata`
-      mapping the user gives, never read by the plugin); the one-line
-      `.playbook` pointer holding its path, unless the environment variable
-      already names it; a private list's project; and the tracker doc.
+      shape and order, with only the user's answers, a projects folder
+      included (and any `metadata` mapping the user gives, never read by
+      the plugin); the one-line `.playbook` pointer holding its path,
+      unless the environment variable already names it; a private list's
+      project; and the tracker doc.
    5. For a private list only, the link test, right after the save.
 4. Show. Say in plain words, as "How setup talks" in
    `references/tracker-setup.md` says, what is set up: which tool, where
-   projects live, and which trackers are described. Leave out what is not
-   set rather than naming it. Say where the settings are saved, as a
-   folder path, and how they were found, only when asked.
+   projects live (in plain words, such as "in a `projects` folder in your
+   home folder", never as a path), and which trackers are described.
+   Leave out what is not set rather than naming it. Say where the settings
+   are saved, as a folder path, and how they were found, only when asked.
 5. Change one value. Show the current value and the new one, write only that
    key, and leave every other line, comment, and the file's line endings as
    they are. A changed `projects_root` or `worktrees_dir` moves nothing on
