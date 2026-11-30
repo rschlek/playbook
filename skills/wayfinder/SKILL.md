@@ -32,7 +32,7 @@ Your first command, unless this session already ran it, reads the profile settin
 - **One ticket resolved per session**, research tickets excepted.
 - **Claim before work.** Claim a ticket before touching it, so concurrent sessions skip it. Expect other sessions to edit the tracker at the same time; fetch the map fresh before writing to it. A session that stops without resolving the ticket it claimed releases the claim, as the Claim operation says, and leaves a Note saying where it stands.
 - **Human in the loop or agent alone, per type** (see `MAP.md`). A ticket worked with the user resolves only through that live exchange; never answer the user's side yourself.
-- **Records go in the repo.** Read "The decision map" and "Documents" in `references/conventions.md`. Decisions and research need a repository; with none, say so and offer the `new` skill. Every record holds project facts only, for a reader who opens the project cold. Before writing one into a shared project, show the user the exact text and wait for a yes; text posted to a shared project's tracker is shown first too.
+- **Records go in the repo.** Read "The decision map" and "Documents" in `references/conventions.md`. Decisions and research need a repository; with none, say so and offer the `new` skill. Every record holds project facts only, for a reader who opens the project cold. Before writing one into a shared project, show the user the exact text and wait for a yes; text posted to a shared project's tracker is shown first too. After the yes, write exactly the text shown: nothing added or reworded, and no ticket body, note, or line the review did not show.
 
 ## Find the tracker
 
