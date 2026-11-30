@@ -39,7 +39,8 @@ standard updates; put project-specific guidance in the section below it.
   already clear. Any time: `capture` a stray item, `untangle` when lost,
   `guide-me` when unsure what comes next.
 - In a repo other people use, changes go in through its review process,
-  not straight to the main branch.
+  not straight to the main branch. Everyday changes to tickets kept as
+  files are the exception: save them as the tracker doc says.
 - Keep work in progress in a worktree under `<worktrees_dir>/`, one
   session per worktree, and push its branch before leaving it.
 - Do not move or rename the repo, and keep `project.yaml` true when the
