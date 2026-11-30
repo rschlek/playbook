@@ -51,8 +51,9 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    else is looked at, in any command. Only when it is unset, go on to that
    section's step 3. With no profile, invoke the `setup-playbook-profile`
    skill to create one, then continue with it.
-3. Ask what follows one question per turn, each with a suggested answer and
-   nothing riding beside it, never several in one turn, and skip what the
+3. Ask what follows one question per turn, each with its suggested answer
+   inside the question or in the sentence just before it, never after it,
+   and nothing riding beside it, never several in one turn, and skip what the
    user already said. Ask for the scope (from the profile's list), the subject, a human-readable
    title, a one-sentence summary saying what it is and who it is for, and
    whether it is private, internal, or public (private unless the user

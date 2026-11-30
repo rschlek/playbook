@@ -82,10 +82,12 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    one, malformed markers, or a copy without the standard header. Relay
    what it reports.
 7. Fill `project.yaml` from what the repo shows. Whatever this step and the
-   next must ask is asked one question per turn, each with a suggested
-   answer and nothing riding beside it, never several in one turn; what the
-   repo already settles is not asked. Ask who can see it as "Who can see
-   this project: only you, everyone in your organization, or anyone?".
+   next must ask is asked one question per turn, each with its suggested
+   answer inside the question or in the sentence just before it, never
+   after it, and nothing riding beside it, never several in one turn; what
+   the repo already settles is not asked. Ask who can see it as "I'd
+   suggest only you. Who can see this project: only you, everyone in your
+   organization, or anyone?", the suggestion fitted to the repo.
    `project` from the repo
    name (of `origin`, else the folder name); `title` from the README's first
    heading, left out when there is none or it only repeats the slug; `scope`
@@ -102,8 +104,8 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    fields and propose changes: `parent` and `links` for `repo_role` and
    `repos`, and `paused` for `parked`. Leave `metadata`, and any older
    field such as `memory`, untouched.
-8. Set up the tracker. Ask which tracker holds this project's work, offering
-   what `tracking`, an existing tracker doc, or the remote suggests, and the
+8. Set up the tracker. Ask which tracker holds this project's work, offering,
+   inside the question, what `tracking`, an existing tracker doc, or the remote suggests, and the
    project's location in it. Then follow `references/tracker-setup.md`:
    write `docs/tracker.md` when the project is shared or its tracker or
    layout differs from the user's default; otherwise make sure the user's

@@ -65,7 +65,8 @@ rule text.
    person who uses one tracker hears nothing about a second. Ask the rest
    only when a skill that needs it (new, adopt, sync) asks, or when setup
    makes a private list, which needs `projects_root`; ask them one per
-   turn, each offering the example's default as the suggested answer.
+   turn, each offering the example's default as the suggested answer,
+   inside the question or in the sentence just before it, never after it.
    - `projects_root`: the one flat folder holding every project.
    - `worktrees_dir`: where worktrees nest inside a project (default
      `.claude/worktrees`).
