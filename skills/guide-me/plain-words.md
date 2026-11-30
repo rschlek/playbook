@@ -15,7 +15,7 @@ What will happen, and the question, for each skill the answer may offer. Fit the
 | `setup-playbook-profile` | I'd ask you a few things and then set up where your to-dos are kept. | Shall we set that up? |
 | `new` | I'd set up a folder for the project with the usual starting files, showing you what I'll make first. | Shall I set up the project? |
 | `adopt` | I'd check this folder against the usual setup and add what is missing, showing you everything first. | Shall I check it? |
-| `grill-me` | I'd ask you <roughly how many, such as about six> questions on it, one at a time, to turn it into a plan, and you can stop whenever you like. | Shall we start with those questions? |
+| `grill-me` | I'd ask you <roughly how many, such as about six> questions on it, one at a time, to turn it into a plan. | Shall we start with those questions? |
 | `wayfinder`, a new map | I'd write down the questions to settle before the way is clear, so we can work through them over several sittings. | Shall we write those questions down? |
 | `wayfinder`, an open map | I'd take the next open question with you and settle it. | Shall we take the next question? |
 | `to-tickets` | I'd turn the plan into a list of to-dos, showing you each one before anything is written. | Shall I turn it into to-dos? |
