@@ -12,7 +12,7 @@ The procedure every skill that uses a tracker follows before its first tracker c
 
    A `ref` in `tracking` narrows the doc's Where. A primary and a secondary doc found this way work together as the doc of one split project tracker; a doc that two entries share is read once.
 3. Else `trackers/<kind>.md` in the folder holding the profile, for the profile's `tracker.kind`.
-4. Else stop: say in plain words that you don't yet know how this project's to-dos are kept, and offer to set that up with the `setup-playbook-profile` skill (it writes `docs/tracker.md` in a repository when there is no profile). Never guess a tracker, and never fall back to another tracker or a file in its place.
+4. Else stop, and offer, as the turn's one question, to set up where this project's to-dos are kept with the `setup-playbook-profile` skill (it writes `docs/tracker.md` in a repository when there is no profile). Say what comes next, never what is missing or unknown: "First I'd set up where this project's to-dos are kept, by asking you a few things. Shall we set that up?", never "I don't yet know how this project's to-dos are kept". Never guess a tracker, and never fall back to another tracker or a file in its place.
 
 ## Find the profile
 
