@@ -37,7 +37,8 @@ no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.
 With a personal tracker, follow `references/linked-pairs.md` where a step names it. At the first tracker use in a
 session, bring the person's own list up to date as its "The refresh" says: when anything differs, its one summary and
 one yes are the whole turn; when nothing differs, say nothing at all, not even that the list matches; when
-`guide-me` started this skill on a yes to that summary, that yes is handled as the same section says. With the
+`guide-me` started this skill on a yes to that summary, make the refresh's reads again in that turn, then handle
+that yes as the same section says. With the
 project's tracker out of reach, follow "When a tracker cannot be reached". With none, skip every part that says
 "with a personal tracker", and say nothing about lists, not even that the person keeps none.
 
@@ -70,6 +71,9 @@ Only when the Layout defines Pickable work. When no tracker in the doc does,
 say picking is not set up for this tracker and ask which ticket to tackle.
 With a personal tracker, step 1 gathers from the person's own list as "Picking work" in `references/linked-pairs.md`
 says; steps 2 to 4 use each candidate's own Layout, and the pick ends in one question, with nothing beside it.
+The pick reads in its own turn: every team ticket it names, as a pick or as left out, comes from one batch read
+of the team's tracker in that same turn, never from an earlier turn's read, `guide-me`'s or the refresh's
+included. A ticket not in that read is named by its title alone, with no holder or state.
 
 1. Gather the Pickable work sources in the Layout's order. A later source
    marked merged is always added; one marked fallback is run only when fewer
@@ -85,8 +89,9 @@ says; steps 2 to 4 use each candidate's own Layout, and the pick ends in one que
    unblocks others, then longest open.
 4. Check children only for the few about to be proposed (swap one with
    open children for those children). Propose about three, each with a one-line reason and a rough effort
-   ("about an hour", "one phone call"), and say what step 2 left out, naming
-   the blocked tickets. When timing matters and a calendar tool is connected,
+   ("about an hour", "one phone call"). When step 2 left something out, say so in
+   one line, naming the blocked tickets; when it left nothing out, say nothing about
+   it. When timing matters and a calendar tool is connected,
    check the user's free time first.
 5. Start nothing until the user picks; then run the named flow from step 2.
    When nothing survives, say so plainly with what was left out and why;
@@ -96,6 +101,8 @@ says; steps 2 to 4 use each candidate's own Layout, and the pick ends in one que
 
 Each outcome uses the Layout role of the same name. A Note is left as the Layout's Note says, or with Mechanics'
 Comment when Note is empty; in a shared project, show its text before posting it. Never delete a ticket to close it.
+The wrap-up names no other team ticket's holder or state (such as "your other two are still open") unless it read
+that ticket in the same turn.
 
 - **Done**: when you did and checked the work yourself, close it and say so.
   When the user does the last step (posts the form, makes the call), close
