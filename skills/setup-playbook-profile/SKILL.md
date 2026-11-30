@@ -74,6 +74,9 @@ read this turn; never guess who the person is; name only what differs.
    test to-do is the one exception, on its own yes: with a to-do tool the
    person already has, it runs before the say-back, so what is saved is
    what worked; only for a private list does it run right after the save.
+   For a tracker other people use, nothing says who the person is until
+   its Who the current user is read has run in this session, as tracker
+   setup's step 3 says; with no clear name from it, ask.
    The say-back leaves out what is not set, never "none yet". At that
    yes, write the file in the example's shape and order, with only the
    user's answers (and any `metadata` mapping the user gives, never read by
