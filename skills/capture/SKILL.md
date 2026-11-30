@@ -107,8 +107,11 @@ keeps none.
    beyond their role in the work, no record of who said what, and no
    personal reasoning.
 6. **Show the draft**: tracker, place, title, description, done line,
-   fields, links, and any near-duplicate, marking what you inferred, in
-   plain words as `references/tracker-lookup.md` says: no file path and no
+   the fields and links it has, and a near-duplicate only when step 3
+   found one. When it found none, say nothing about the search or about
+   similar tickets, and say nothing about a field or link the ticket does
+   not have. Mark what you inferred, in plain words as
+   `references/tracker-lookup.md` says: no file path and no
    quoted header line. Wait for a yes or changes. With the person's own list too, name the tracker
    as "your own list" or by the project tracker's name, and when a project
    ticket also gets an item on their own list, say so in a few words ("and
