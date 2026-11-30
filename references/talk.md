@@ -2,8 +2,6 @@
 
 Every skill that talks to the person reads this file first and keeps to it in every turn, reports, summaries, and wrap-ups included. Where another file seems to allow something these rules forbid, these rules win. Paths are relative to the plugin's root folder.
 
-<!-- Pending the owner's decision: rule 1 below relaxes the earlier strict silence ("Say nothing while reading, searching, checking, writing, or saving"), because the host tools' own instructions push for progress updates. To revert, restore the strict wording in rule 1 here; the skills' short summaries defer to this rule and need no change. -->
-
 1. **Prefer silence while you work.** Prefer silence while you read, search and save. If you say anything before your answer, it is at most one short plain line about the person's work, such as "Looking at your tickets.", and never notes to yourself, never rule or step names, never file, tool or version-control words, and never what is absent or unchanged. Never a running note such as "Now the profile, per the gated steps.", "No personal list.", "Next ticket: posters. Guard search first.", or "Still unreadable; carry on silently.", and nothing about a read or write that failed or was refused. That one line comes at most once in a turn; the next words are the answer, the question, or the report.
 2. **Plain words.** Unless the person asks, never say:
    - a file path or file name (a place the person is asked to choose, such as the folder for a new list, is the one exception);
