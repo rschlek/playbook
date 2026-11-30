@@ -120,7 +120,7 @@ showed its place.
    and given fields as the Layout's New ticket says, the plan as its body.
    It is not a child of the map; fill the map body's `Plan:` line with it
    (Mechanics' Edit).
-2. **Work tickets, first pass**: create each in plan order (or move the
+2. **Work tickets**: create each in plan order (or move the
    existing ticket the user agreed to reuse) as a child of the plan's parent
    ticket (Link parent and child), with a title stating the outcome, a
    description someone could pick up cold, a line
@@ -132,9 +132,10 @@ showed its place.
    `Plan: <title and link>` line in its description instead, and the plan's
    body lists it with its link (Mechanics' Edit). Links, never copies. With
    the person's own list, add each ticket's item there once it exists.
-3. **Second pass, blocking**: link each ticket to what it waits on, using
-   the real ids, as the Layout's Blocking says: the tracker's native blocking
-   where it has one, else what Mechanics' Link blocking describes.
+3. **What each waits on**, once every work ticket exists: link each
+   ticket to what it waits on, using the real ids, as the Layout's
+   Blocking says: the tracker's native blocking where it has one, else
+   what Mechanics' Link blocking describes.
 4. **Close the map**, when there is one, as the Layout's Done says.
 
 If a create fails partway, stop, say what already exists, and do not start
