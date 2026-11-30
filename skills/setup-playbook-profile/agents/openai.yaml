@@ -1,4 +1,4 @@
 interface:
   display_name: "Setup Playbook Profile"
-  short_description: "Set up playbook for the user: the profile and the tracker doc"
+  short_description: "Set up playbook for the user: where their to-dos are kept, and how to read and write that tracker"
   default_prompt: "Set up playbook."

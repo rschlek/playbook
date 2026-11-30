@@ -1,12 +1,12 @@
 ---
 name: setup-playbook-profile
 description: >-
-  Set up playbook for the user, once per user on each machine: create, show,
-  or change the user's profile (the default tracker, and the projects root
-  and scopes when a project needs them), starting from how the user keeps
-  track of their work, with a list of their own only when they want one;
-  and connect the tracker by writing its tracker doc, checked against the
-  live tracker. Use when the user says
+  Set up playbook for the user, once per user on each machine: ask how they
+  keep track of their work and set up where their to-dos are kept, with a
+  list of their own only when they want one; connect that tracker by
+  writing its tracker doc, checked against the live tracker; and create,
+  show, or change the saved settings (the default tracker, and the projects
+  root and scopes when a project needs them). Use when the user says
   "set up playbook", "connect my tracker", "set up my tracker", "change my
   tracker", "I want a list of my own", "show my profile", "change my
   projects root", on first use of
