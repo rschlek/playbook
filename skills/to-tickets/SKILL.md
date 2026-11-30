@@ -73,8 +73,9 @@ that the person keeps none, nor that nothing will be added anywhere else.
   anything bigger; fold a piece too small for its own ticket into a
   neighbour. Example: "Gather three years of receipts into one folder".
   Look for an existing ticket for each piece, as the `capture` skill's
-  duplicate check does; mark matches in the list and offer to move them
-  under the plan instead of creating new ones.
+  duplicate check does. When any match, ask in a turn of its own, before
+  the review, whether to move them under the plan instead of creating new
+  ones; the review shows the answer, and no offer rides beside its yes.
 - What "done" means for the whole.
 - The decisions it rests on, each a link to its file in `docs/decisions/`,
   never restated; one with no file yet is first written as `PLAN.md` says.
