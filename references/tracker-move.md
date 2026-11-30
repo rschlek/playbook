@@ -21,7 +21,7 @@ The old place is where the project's tickets are now: the person's own list, or 
 - The words switch, carry, and old place are this file's, not the person's. Say "point <project> at <new tracker>, so new tickets go there" and "bring the open tickets across".
 - Everything said to the person, reports included, is in everyday words. Never said: "commit" in any form, a commit id, a branch name, `main` or "the main version", "pushed", "merge" or "approve and merge", "pull request", "repo", "git", "no remote", "checkout", "history", `project.yaml`, "switch commit", "tracker doc says", a file path, a quoted header line such as `Parent: 1`, or a line's name such as "`Moved to:` set", and never this procedure's own name. Say "saved" for committed, "the project's folder" for the repository, "the project's settings" for `project.yaml`, "the change that pointed this project at its new tracker" for the switch, and, where the change goes through review, "once your team accepts the change"; describe what a file's header lines say instead of quoting them.
 - One question per turn, ending the turn, and the only ask in it, as rule 3 in `references/talk.md` says.
-- Nothing is written before the yes this file asks for, and everything that yes will write is shown first.
+- Nothing is written before the yes this file asks for, and everything that yes will write is shown first, with no line about what it leaves as it is.
 
 ## The switch
 
@@ -31,7 +31,7 @@ The old place is where the project's tickets are now: the person's own list, or 
    - The project's `tracking` names the new tracker: its `kind`, the project's location in it as `ref`, and `doc` or `name` when setup points at a doc. It goes in `project.yaml`; in a repository someone else owns, or one with no `project.yaml`, on the project's entry in the profile's `tracker.projects`. With a split project tracker, only the part that moves changes.
    - When the old place is the person's own list and the project's place on it was given only by the old `tracking`, that place becomes `ref` on the project's entry in the profile, so the project's items stay where they are and can still be found.
    - The new tracker's doc, when setup writes one. An old `docs/tracker.md` in this repository is replaced by the new one, or, when the new doc is not written there, leaves the working files in the same commit, because lookup reads it first; the repository's history keeps it. In a repository someone else owns, an old local `docs/tracker.md` moves beside the profile as `trackers/<name>.md`, with a name proposed and confirmed as tracker setup names a tracker entry.
-4. Say back in plain sentences what will change, ending in its one question and nothing after it. For example: "Here is the change: new tickets for <project> will go on <new tracker>, in <place>. <One sentence saying you'll save how to read and write <new tracker>, in the words "Words to use" in `references/talk.md` sets.> <old place> stays as it is and nothing on it is deleted; after this I'll show you its open tickets so you can choose which to bring across. Shall I make the change?" Show any file whole when the person asks.
+4. Say back in plain sentences what will change, ending in its one question and nothing after it. For example: "Here is the change: new tickets for <project> will go on <new tracker>, in <place>. <One sentence saying you'll save how to read and write <new tracker>, in the words "Words to use" in `references/talk.md` sets.> After this I'll show you the open tickets on <old place> so you can choose which to bring across. Shall I make the change?" Show any file whole when the person asks.
 5. On the yes, write it all. In the user's own repository, commit `project.yaml` and any change to `docs/tracker.md` together, by path, in one commit whose subject names the new tracker, such as `Tracker: move <project> to <new tracker>`, and names the old one only when it is a project's tracker (`Tracker: move <project> from <old tracker> to <new tracker>`). It never names the person's own list, its project, or an item on it. In a shared repository the user leads, that commit goes through the repository's normal review, and the switch holds for everyone once it merges. In a repository someone else owns, nothing in the repository changes: only the profile and the docs beside it.
 
 ### Where the old tracker is recorded
@@ -55,7 +55,7 @@ The old tracker stays known, for the refresh that repoints teammates' items, for
 - Who the person is, and so which tickets are theirs, comes from each tracker's doc, as `references/linked-pairs.md` says. When unsure, ask once, in a turn of its own, before the review; never guess, and never take one person for another.
 - On the person's own list: the open items in the project's place there. An item that links a ticket is not one of the project's tickets on the list and is not listed. When the project has no place of its own on the list, ask once which items are the project's, offering the open items whose titles name it.
 - Already carried, so skipped and not listed: an old ticket with a `Moved to:` line, or an item with a `Link:` line, pointing into the new tracker. An old ticket that has its `Moved to:` line but is still open, left so by a stopped run, is closed in this run, and so is an item whose new ticket is held by someone else; one line of the review gives their count.
-- Finished, so never carried: a ticket closed in the old place with no `Moved to:` line. The review counts these in one line, and they stay.
+- Finished, so never carried: a ticket closed in the old place with no `Moved to:` line. The review counts these in one line, and they are not carried.
 
 ### The review
 
@@ -63,7 +63,7 @@ When the old place is a project's tracker and other people hold some of its tick
 
 One list of every open ticket found, by title, all ticked by default, grouped so it can be read: each plan with its open tickets under it, each map with its open questions under it, then single tickets. Beside a title, only what the person needs to decide: started, who holds it, what it waits on, why it is unticked. Then:
 
-- the count of tickets that will come across, and one line with the count of finished tickets that stay where they are;
+- the count of tickets that will come across, and one line with the count of tickets already finished, said as what they are ("1 ticket is already finished"), never as what stays;
 - a ticket the person marked private (by a label, a place, or words in it saying so, or one they call private now) is unticked by default, with the reason beside it;
 - on a project's tracker, a ticket held by someone else is in the review and ticked by default like the rest, shown with who holds it; who holds it and its state come across, and on the one yes its old ticket is closed with its `Moved to:` line whoever holds it, as "Writing to a project ticket" in `references/linked-pairs.md` allows for a move the person asked for;
 - from the person's own list, each ticket stays theirs unless they say it is for someone else and name who;
@@ -88,8 +88,7 @@ Single tickets
     [x] Renew the domain
     [ ] Notes for my talk with the manager   (you marked it private)
 
-8 of 9 open tickets will come across. 1 finished ticket stays where it is.
-Nothing is deleted.
+8 of 9 open tickets will come across. 1 ticket is already finished.
 
 Shall I bring the ticked ones across to <new tracker>, or change which
 are ticked first?
@@ -104,7 +103,7 @@ One ticket per step, because a failed write must leave nothing after it: one cre
 3. Right after each ticket is created, before the next, confirm it exists: the create returned it and a Fetch finds it. Only then does its old ticket get its `Link:` or `Moved to:` line, as "What happens to each old ticket" says. Nothing is closed yet.
 4. Second pass, relations: what waits on what, written with the new doc's Blocking, only between two tickets that have both come across, in this run or an earlier one. Read each relation before writing it, so none is written twice. References in a ticket's text to other tickets are settled here too: a reference to a ticket that also came across becomes the new ticket's address. A relation or reference to a ticket left behind or finished is written in words in the ticket that came across, saying it stayed behind or is done: by its title only when the old place is the person's own list, never that list's address; by its title and full old address when the old place is a project's tracker. A parent left behind is named the same way.
 5. Then the closes on the old side, as below, children before parents, since in some trackers closing a parent closes what is under it.
-6. Report: how many came across, each by its title, with its new web address only where the new tracker gives its tickets one (a ticket kept as a file is named by its title alone, never its path); what was left behind; what stayed finished; anything left unassigned or not done, and why.
+6. Report: how many came across, each by its title, with its new web address only where the new tracker gives its tickets one (a ticket kept as a file is named by its title alone, never its path); anything left unassigned or not done, and why. Nothing about the tickets that were unticked or already finished.
 
 ### What happens to each old ticket
 
@@ -119,7 +118,7 @@ An item on the person's own list never gets a `Moved to:` line, in a first run, 
 
 ## Stopping part way, and running it again
 
-- When any write fails, stop at once: nothing more is created or changed in that run, not the next ticket, not a line, not a relation, not a close. Do not retry the whole batch or start over. Then report, in plain words, what came across, what did not, and which old tickets still wait for their line or their close. Nothing is undone or deleted.
+- When any write fails, stop at once: nothing more is created or changed in that run, not the next ticket, not a line, not a relation, not a close. Do not retry the whole batch or start over. Then report, in plain words, what came across, what did not, and which old tickets still wait for their line or their close. Undo or delete nothing.
 - Running the move again, in the same words, finishes it: the switch is found done, every ticket or item that carries a line into the new tracker is skipped, what still waits to be closed is closed, the relations missing are written, and the rest is shown in a new review. Nothing is created twice.
 - A carry done in pieces is the same: each run shows what is still open in the old place, ticked by default, the ones left behind before included.
 

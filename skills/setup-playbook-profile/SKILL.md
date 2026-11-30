@@ -81,7 +81,8 @@ its plain name, in a few words before the question: no link or rule text.
       until its Who the current user is read has run in this session; with
       no clear name from it, ask.
    3. The say-back, naming everything the save writes and leaving out what
-      is not set, never "none yet", ending in "Shall I save it?".
+      is not set, never "none yet", and nothing about what stays as it is,
+      ending in "Shall I save it?".
    4. On that yes, and not before, save it all: the file in the example's
       shape and order, with only the user's answers (and any `metadata`
       mapping the user gives, never read by the plugin); the one-line
@@ -96,8 +97,8 @@ its plain name, in a few words before the question: no link or rule text.
 5. Change one value. Show the current value and the new one, write only that
    key, and leave every other line, comment, and the file's line endings as
    they are. A changed `projects_root` or `worktrees_dir` moves nothing on
-   disk: say so, and that existing projects and worktrees stay where they
-   are until the user moves them. A changed `tracker.kind` goes on to
+   disk: say that the person moves existing projects and worktrees to the
+   new place themselves when they want them there. A changed `tracker.kind` goes on to
    step 6 when no doc exists for the new kind.
 6. Set up the tracker. Follow `references/tracker-setup.md` for the
    default tracker's kind, writing `trackers/<kind>.md` in the folder that

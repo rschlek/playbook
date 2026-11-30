@@ -69,7 +69,7 @@ project's tracker out of reach, follow "When a tracker cannot be reached". With 
       closed: say so and start nothing ("Writing to a project ticket"). The item on their own list, its `Link:`
       line, and a read from an earlier turn are not the ticket.
    2. Show everything the yes will write, on both trackers: the ticket's new state and holder, and the item
-      started or added on their own list.
+      started or added on their own list. Nothing about what stays as it is.
    3. Ask "Shall I start it?" as the turn's last line. Nothing is written on either tracker before that yes:
       the person naming or picking the ticket is not that yes.
 
