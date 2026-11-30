@@ -70,20 +70,22 @@ never amend, rebase, filter, or reset saved changes, and never offer to.
    unless the environment variable names one, which is then the only
    place used, or the person asks for another place (the tracker docs go
    in a `trackers` folder beside it).
-   Go on to the tracker (step 6) before writing anything: one closing yes,
-   "Shall I save it?", covers everything, as that reference says. The link
-   test to-do is the one exception, on its own yes: with a to-do tool the
-   person already has, it runs before the say-back, so what is saved is
-   what worked; only for a private list does it run right after the save.
-   For a tracker other people use, nothing says who the person is until
-   its Who the current user is read has run in this session, as tracker
-   setup's step 3 says; with no clear name from it, ask.
-   The say-back leaves out what is not set, never "none yet". At that
-   yes, write the file in the example's shape and order, with only the
-   user's answers (and any `metadata` mapping the user gives, never read by
-   the plugin), then the one-line `.playbook` pointer holding its path,
-   unless the environment variable already names it; make a private list's
-   project; and write the tracker doc.
+   Go on to the tracker (step 6) before writing anything. Then close in
+   this order, each step a gate for the next, never reordered:
+   1. The link test, for a to-do tool the person already has beside a
+      tracker other people use: on its own yes, as tracker setup's step 3
+      says, so what is saved is what worked.
+   2. Who the person is, for a tracker other people use: nothing says it
+      until its Who the current user is read has run in this session; with
+      no clear name from it, ask.
+   3. The say-back, naming everything the save writes and leaving out what
+      is not set, never "none yet", ending in "Shall I save it?".
+   4. On that yes, and not before, save it all: the file in the example's
+      shape and order, with only the user's answers (and any `metadata`
+      mapping the user gives, never read by the plugin); the one-line
+      `.playbook` pointer holding its path, unless the environment variable
+      already names it; a private list's project; and the tracker doc.
+   5. For a private list only, the link test, right after the save.
 4. Show. Say in plain words, as "How setup talks" in
    `references/tracker-setup.md` says, what is set up: which tool, where
    projects live, and which trackers are described. Leave out what is not
