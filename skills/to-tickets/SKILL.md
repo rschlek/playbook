@@ -32,7 +32,8 @@ read this turn; never guess who the person is; name only what differs.
 ## The tracker doc
 
 "The decision map" in `references/conventions.md` defines the map. Find and
-read the tracker doc as `references/tracker-lookup.md` says, before the first tracker call: it
+read the tracker doc as `references/tracker-lookup.md` says, before the first tracker call, any
+profile by its gated steps (`PLAYBOOK_PROFILE` alone first; when it is set, look nowhere else): it
 covers where the doc is, empty roles, House rules (they can narrow this
 skill, never remove a confirmation), a split project tracker, and what to
 do when no doc is found. The plan's parent ticket goes in the primary tracker; each

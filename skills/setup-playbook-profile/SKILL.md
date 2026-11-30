@@ -35,16 +35,16 @@ read this turn; never guess who the person is; name only what differs.
 
 1. Read "The profile" and "Trackers" in `references/conventions.md`, and
    `references/profile.example.yaml` for the shape.
-2. Locate the profile as "The profile is found" in
-   `references/tracker-lookup.md` says: when `PLAYBOOK_PROFILE` is set, its
-   path is the profile and the only place looked, even when no file is
-   there yet (then the profile is created at that path); else the path
-   written in the one-line file `.playbook` in the user's home folder; else,
-   from the earlier project-guide standard, the path in
-   `PROJECT_GUIDE_PROFILE` or in `.project-guide`. When it was found only through an older pointer, offer
-   to write `.playbook` holding the same path; write it on a yes and leave
-   the old pointer in place. Then do what the user asked: create the profile
-   when it is missing, show it, change one value, or set up the tracker.
+2. Find the profile by the gated steps in "Find the profile" in
+   `references/tracker-lookup.md`. First read `PLAYBOOK_PROFILE` alone, in
+   one plain command. When it is set, its path is the profile, even with no
+   file there yet (then the profile is created at that path), and nothing
+   else is looked at, in any command. Only when it is unset, go on to that
+   section's step 3. When the profile was found only through an older
+   pointer, offer to write `.playbook` holding the same path; write it on a
+   yes and leave the old pointer in place. Then do what the user asked:
+   create the profile when it is missing, show it, change one value, or set
+   up the tracker.
 3. Create. Start from how the person keeps track of their work: follow
    "Starting from how the person works" in `references/tracker-setup.md`,
    one question per turn in plain words. It settles `tracker`, and whether

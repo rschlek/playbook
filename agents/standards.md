@@ -22,9 +22,9 @@ log dump.
 - Paths below such as `references/conventions.md` are relative to the
   plugin's root folder, one level above this file's folder.
 - Read first, in this order: `references/conventions.md` (the rules), the
-  profile (`PLAYBOOK_PROFILE`, which when set is the only place looked;
-  else the path in `~/.playbook`, else the older `PROJECT_GUIDE_PROFILE` or
-  `~/.project-guide`), then each target repo's
+  profile, found by the gated steps in "Find the profile" in
+  `references/tracker-lookup.md` (read `PLAYBOOK_PROFILE` alone first; when
+  it is set, look nowhere else), then each target repo's
   `project.yaml`, `README.md`, `AGENTS.md`, and its tracker doc:
   `docs/tracker.md` when present, else the doc its `tracking` entry points
   at with `doc` or `name`, in the order `references/tracker-lookup.md`

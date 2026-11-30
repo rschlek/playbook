@@ -32,12 +32,12 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
 ## Procedure
 
 1. Read `references/conventions.md` for the rules.
-2. Locate the profile as "The profile is found" in
-   `references/tracker-lookup.md` says: when `PLAYBOOK_PROFILE` is set, its
-   path is the only place looked, even when no file is there; else the
-   `.playbook` pointer, else the older `PROJECT_GUIDE_PROFILE` or
-   `.project-guide`. If none exists, invoke the
-   `setup-playbook-profile` skill to create one, then continue with it.
+2. Find the profile by the gated steps in "Find the profile" in
+   `references/tracker-lookup.md`: first read `PLAYBOOK_PROFILE` alone, in
+   one plain command; when it is set, its path is the profile and nothing
+   else is looked at, in any command. Only when it is unset, go on to that
+   section's step 3. With no profile, invoke the `setup-playbook-profile`
+   skill to create one, then continue with it.
 3. Ask what follows one question per turn, each with a suggested answer and
    nothing riding beside it, never several in one turn, and skip what the
    user already said. Ask for the scope (from the profile's list), the subject, a human-readable

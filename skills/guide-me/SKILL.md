@@ -37,7 +37,9 @@ Look in silence: write nothing to the user between calls, no running note
 such as "No docs/tracker.md or project.yaml. Check the profile." The first
 words they see are the Point.
 
-1. **Tracker doc.** Resolve it as `references/tracker-lookup.md` says: a
+1. **Tracker doc.** Resolve it as `references/tracker-lookup.md` says, any
+   profile by its gated steps (`PLAYBOOK_PROFILE` alone first; when it is
+   set, look nowhere else): a
    repository's own `docs/tracker.md` needs no profile and no
    `project.yaml`. None found: that is the first row in Point, and Look
    stops here. Nothing else is a gap: standalone tickets need no project.

@@ -30,7 +30,8 @@ read this turn; never guess who the person is; name only what differs.
 ## The tracker doc
 
 Find and read the tracker doc as `references/tracker-lookup.md` says before
-the first tracker call: where the doc is, empty
+the first tracker call, any profile by its gated steps (`PLAYBOOK_PROFILE` alone
+first; when it is set, look nowhere else): where the doc is, empty
 roles, House rules (they can narrow this skill, never remove a
 confirmation), a split project tracker, no doc found. The doc is all this skill needs:
 no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.
