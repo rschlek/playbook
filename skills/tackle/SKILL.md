@@ -87,7 +87,8 @@ project's tracker out of reach, follow "When a tracker cannot be reached". With 
 ## Pick a ticket
 
 Only when the Layout defines Pickable work. When no tracker in the doc does,
-say picking is not set up for this tracker and ask which ticket to tackle.
+say plainly that you can't choose one for them here, and ask which ticket
+to tackle.
 With a personal tracker, step 1 gathers from the person's own list as "Picking work" in `references/linked-pairs.md`
 says; steps 2 to 4 use each candidate's own Layout, and the pick ends in one question, with nothing beside it.
 The pick reads in its own turn: every team ticket it names, as a pick or as left out, comes from one batch read
@@ -104,13 +105,13 @@ included. A ticket not in that read is named by its title alone, with no holder 
    record does not show it); map tickets and anything carrying a wayfinding
    Type marker.
 3. Order by the Layout's Ranking, breaking ties by longest open. When it is
-   empty, say so and order by overdue first, then higher priority, then
-   unblocks others, then longest open.
+   empty, order by overdue first, then higher priority, then unblocks
+   others, then longest open, with nothing said about the empty role.
 4. Check children only for the few about to be proposed (swap one with
    open children for those children). Propose about three, each with a one-line reason and a rough effort
-   ("about an hour", "one phone call"). When step 2 left something out, say so in
-   one line, naming the blocked tickets; when it left nothing out, say nothing about
-   it. When timing matters and a calendar tool is connected,
+   ("about an hour", "one phone call"). Say nothing about what step 2 left
+   out, unless the person asks what was not offered or why: then name each
+   such ticket and what keeps it out. When timing matters and a calendar tool is connected,
    check the user's free time first.
 5. Start nothing until the user picks; then run the named flow from step 2.
    When nothing survives, say so plainly with what was left out and why;
@@ -121,7 +122,8 @@ included. A ticket not in that read is named by its title alone, with no holder 
 Each outcome uses the Layout role of the same name. A Note is left as the Layout's Note says, or with Mechanics'
 Comment when Note is empty; in a shared project, show its text before posting it. Never delete a ticket to close it.
 The wrap-up names no other team ticket's holder or state (such as "your other two are still open") unless it read
-that ticket in the same turn.
+that ticket in the same turn. It says what the close-out wrote, never a state it left as it was, such as that the
+team's ticket is still started and yours, or that the item stays started on their list.
 
 - **Done**: when you did and checked the work yourself, close it and say so.
   When the user does the last step (posts the form, makes the call), close
