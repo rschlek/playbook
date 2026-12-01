@@ -49,10 +49,14 @@ the first tracker call, any profile by its gated steps (`PLAYBOOK_PROFILE`
 alone first; when it is set, look nowhere else):
 it covers where the doc is, empty roles, House rules (they can narrow this
 skill, never remove a confirmation), a split project tracker, and what to
-do when no doc is found. The doc is all this skill needs: no `project.yaml`, and for a
-repository's own `docs/tracker.md`, no profile. A profile, when there is
-one, may add the person's own list, as that file's "The personal tracker"
-says. With one tracker, say nothing about lists, not even that the person
+do when no doc is found. A repository's own `docs/tracker.md` needs no
+profile. When the repository has none, read its `project.yaml` next, when
+it has one: its `tracking` names the project's tracker, such as a `doc`
+naming the project that holds the team's doc, and it comes before anything
+in the profile. A profile's entry for the project that holds only a `ref`
+is where its items sit on the person's own list, never the project's
+tracker. A profile, when there is one, may add the person's own list, as
+that file's "The personal tracker" says. With one tracker, say nothing about lists, not even that the person
 keeps none.
 
 ## Procedure

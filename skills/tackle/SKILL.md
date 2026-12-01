@@ -47,8 +47,11 @@ Find and read the tracker doc as `references/tracker-lookup.md` says before
 the first tracker call, any profile by its gated steps (`PLAYBOOK_PROFILE` alone
 first; when it is set, look nowhere else): where the doc is, empty
 roles, House rules (they can narrow this skill, never remove a
-confirmation), a split project tracker, no doc found. The doc is all this skill needs:
-no `project.yaml`, and no profile for a repository's own `docs/tracker.md`.
+confirmation), a split project tracker, no doc found. A repository's own `docs/tracker.md` needs
+no profile. When the repository has none, read its `project.yaml` next, when it has one: its `tracking`
+names the project's tracker, such as a `doc` naming the project that holds the team's doc, and it comes
+before anything in the profile. A profile's entry for the project that holds only a `ref` is where its
+items sit on the person's own list, never the project's tracker.
 With a personal tracker, follow `references/linked-pairs.md` where a step names it. At the first tracker use in a
 session, bring the person's own list up to date as its "The refresh" says: when anything differs, its one summary and
 one yes are the whole turn; when nothing differs, say nothing at all, not even that the list matches; when
