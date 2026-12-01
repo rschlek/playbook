@@ -131,7 +131,7 @@ to bottom and take the first row that fits:
 6. Work tickets ready to do, or pickable work: `tackle`. A plan whose work
    tickets are all closed: `tackle` that plan ticket, which offers to
    close it as the doc's Close the parent says.
-7. Nothing open at all: `capture` the next thing, or start a new idea.
+7. Nothing open at all: `capture`, to write down the next thing.
 
 Name one skill, not a menu. When two rows are true at once, such as a map
 with open questions and work ready to do, lead with the higher row; the
@@ -149,7 +149,7 @@ second skill offered or suggested.
    none does, stop. Skip is always allowed.
 4. **When the started skill ends in this session**, look again and offer
    the following skill the same way. After `wayfinder` resolves a
-   question, say where the map stands and suggest a fresh session for the
-   next one: that skill resolves one question per session.
-5. **When nothing fits**, say so plainly, say what Look found, and ask what
-   the user is trying to get done. Never invent a stage.
+   question, say only where the map stands, with no question and no
+   suggestion: that skill takes one question per session.
+5. **When nothing fits**, ask only what the user is trying to get done.
+   Never invent a stage.
