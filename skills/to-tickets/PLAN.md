@@ -5,10 +5,12 @@ Paths here are relative to the plugin's root folder, as in `SKILL.md`.
 ## A decision with no file yet
 
 A decision from the conversation with no file yet is first written as one,
-per "Documents" in `references/conventions.md`: always in a shared project,
-on the user's yes in their own (if no, the plan states it in one line, as it
-does with no repository unless the user asks for a project to keep the
-records, which is the `new` skill).
+per "Documents" in `references/conventions.md`: always in a shared project;
+in the user's own, as they answer one question that names both ways and
+ends the turn, such as "Shall I write it as a short decision record the
+plan links to, or state it in the plan in one line?". With no repository
+the plan states it in one line, unless the user asks for a project to keep
+the records, which is the `new` skill.
 
 ## Run mode
 

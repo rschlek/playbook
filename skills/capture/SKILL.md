@@ -79,12 +79,12 @@ keeps none.
    then go on to the draft as that section says.
 3. **Check for an existing ticket** that already covers it, with Mechanics'
    Find by name and its quirks. With the person's own list too, search only
-   the tracker the ticket goes to. When a search matches whole phrases, search
-   one distinctive word; when it comes back empty, list the likely place
-   (titles only, within the tool's limit) and compare titles by meaning. A recurring ticket or the same outcome in other
-   words counts. On a match, show it and ask: add a Note to it, skip, or
-   create anyway. With no match, say nothing about the search, in this turn
-   or a later one.
+   the tracker the ticket goes to. When a search matches whole phrases,
+   search one distinctive word; when it comes back empty, list the likely
+   place (titles only, within the tool's limit) and compare titles by
+   meaning. A recurring ticket or the same outcome in other words counts.
+   On a match, show it and ask: add a Note to it, skip, or create anyway.
+   With no match, say nothing about the search, in this turn or a later one.
 4. **Draft the ticket.**
    - Title: the outcome as a short action ("Renew the car registration",
      not "registration").
@@ -112,28 +112,28 @@ keeps none.
    holds project facts only: no personal details, nothing about people
    beyond their role in the work, no record of who said what, and no
    personal reasoning.
-6. **Show the draft**: tracker, place, title, description, done line,
-   the fields and links it has, and a near-duplicate only when step 3
-   found one. When it found none, say nothing about the search or about
-   similar tickets, and say nothing about a field or link the ticket does
-   not have. Mark what you inferred, in plain words as
-   `references/tracker-lookup.md` says: no file path and no
-   quoted header line. Wait for a yes or changes. With the person's own list too, name the tracker
-   as "your own list" or by the project tracker's name, and when a project
-   ticket also gets an item on their own list, say so in a few words ("and
-   a short item on your own list"): one yes covers both, they may change
-   the tracker or drop the item first, and after any change the whole
-   draft is shown again before the yes. Skip this only when the user
-   dictated the ticket word for word and nothing goes on their own list
-   beside it, and never in a shared project.
-7. **Create it** with Mechanics' Create, then add the links with Link parent
-   and child (or the parent's listing line) and Link blocking, using the new
-   ticket's real id. When the draft named an item on their own list, add it
-   there, with the new ticket's address in its `Link:` line.
-8. **Confirm** what was created, by what it has: its title, its id or link,
-   its place and the plan it sits under when it has one, and the item on
-   their own list when one was added. Nothing about a field, plan, or link
-   it does not have, such as "not under any plan" or "no due date".
+6. **Show the draft**: the tracker, the title, description, and done line as
+   they will be written, and, in plain words, only what the ticket gets beyond
+   every new ticket's defaults (a date, a person, a plan it sits under), with
+   a near-duplicate only when step 3 found one; never a default state, or a
+   field or link it does not have. Mark what you inferred, in plain words,
+   with no file path or header line. Wait for a yes or changes. With the
+   person's own list too, name the tracker as "your own list" or by the
+   project tracker's name, and when a project ticket also gets an item on
+   their own list, say so in a few words ("and a short item on your own
+   list"): one yes covers both, and when they change the tracker or drop the
+   item, the whole draft is shown again before the yes. Skip this only when
+   the user dictated the ticket word for word and nothing goes on their own
+   list beside it, and never in a shared project.
+7. **Create it**, its text exactly as the draft showed (the tracker's own
+   header lines aside), with Mechanics' Create, then the links with Link
+   parent and child (or the parent's listing line) and Link blocking, by
+   the new ticket's real id; an item on their own list the draft named
+   goes there, with the new ticket's address in its `Link:` line.
+8. **Confirm** what was written: that it was created, by its title with
+   its id or link, where in plain words (the tracker by its plain name,
+   the place or plan it sits under), and any item added on their own list;
+   never its state, a folder's name, or a field or link it does not have.
 
 ## Notes
 

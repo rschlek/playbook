@@ -72,18 +72,20 @@ that the person keeps none, nor that nothing will be added anywhere else.
   only closing the map is left (then close it as in step 3 on a yes); never
   create a second plan silently.
 - **Otherwise the plan agreed in this conversation.** Name any open question
-  (an option not chosen, an "it depends", a fact still to find) and ask
-  whether to map it first with the `wayfinder` skill or go ahead. Take one
-  open question per turn, never announcing several ("two things to settle
-  first"); the plan is shown only once none is left.
+  (an option not chosen, an "it depends", a fact still to find) and why the
+  plan needs it, then ask last whether to map it first with the `wayfinder`
+  skill or go ahead. One per turn, never announcing several ("two things to
+  settle first"); the plan is shown only once none is left.
 - **A plan on the person's own list** that they ask to share with the
   project: follow "Sharing later" in `references/linked-pairs.md`.
 
 ## 2. Write the plan
 
 - What is being done and why: the destination in a sentence or two.
-- The pieces of work in order, one line each, with what each waits on. Size
-  each for one sitting: one person finishes it in one working session. Split
+- The pieces of work in order, one line each, with what each waits on as
+  the agreed plan says: a wait it does not state is asked as an open
+  question in step 1 or left out, never added on your own. Size each for
+  one sitting: one person finishes it in one working session. Split
   anything bigger; fold a piece too small for its own ticket into a
   neighbour. Example: "Gather three years of receipts into one folder".
   Look for an existing ticket for each piece, as the `capture` skill's
@@ -100,19 +102,18 @@ The plan carries no progress and no statuses. Write it and any decision file
 by the record rule in "Documents" of `references/conventions.md`. Mark any
 run mode as `PLAN.md` says.
 
-Show the user the exact plan text, word for word as it will be written,
-any decision file text, and the ticket list (title, what done means, how a
-machine checks it, any run mode, tracker, what it waits on), in plain words
-as `references/tracker-lookup.md` says, with no file path or quoted header
-line such as `Check:`; where the plan will list a ticket with its link, show
-the place, as "(its link, once it exists)",
-and say that the map, if there is one, closes once the plan is linked. With
-the person's own list too, add one line saying how many of these tickets
-will also show on their own list, never which will not, and take the
-changes "Where a new ticket goes" allows. The review shows what will be
-written, and nothing about what it leaves out, such as a detail kept off
-a tracker other people see. Wait for a yes; that one yes covers every step below. On
-changes, show it again.
+Show the user the exact plan text, word for word as it will be written, any
+decision file text, and the ticket list (title, what done means, how a machine
+checks it, any run mode, tracker, what it waits on), in plain words as
+`references/tracker-lookup.md` says, with no file path or quoted header line
+such as `Check:`; where the plan will list a ticket with its link, show the
+place, as "(its link, once it exists)", and say that the map, if there is one,
+closes once the plan is linked. With the person's own list too, add one line
+saying how many of these tickets will also show on their own list, never which
+will not, and take the changes "Where a new ticket goes" allows. The review
+shows what will be written, and nothing about what it leaves out, such as a
+detail kept off a tracker other people see. Ask for a yes as the review's last
+sentence; that one yes covers every step below. On changes, show it again.
 
 ## 3. Create, after the yes
 
@@ -150,6 +151,5 @@ over: a rerun would duplicate tickets.
 ## 4. Report
 
 List the tickets created, in order, by name with id or link, each with what
-it waits on. Say which are ready to start now (nothing open blocks them) and
-that the `tackle` skill picks them up. With the person's own list, say how
-many items were added there.
+it waits on. Say which are ready to start now (nothing open blocks them).
+With the person's own list, say how many items were added there.
