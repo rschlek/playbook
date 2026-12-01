@@ -59,8 +59,8 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    title, a one-sentence summary saying what it is and who it is for, and
    whether it is private, internal, or public (private unless the user
    decides otherwise). Unless the user chose internal or public, which
-   already counts as shared, ask once whether other people work on the
-   project. For a project that will run as a service, ask for its owner.
+   already counts as shared, ask once "Is this project just yours, or will
+   other people work on it too?" For a service, ask for its owner.
    Ask which tracker holds its work (the profile's default unless the user
    names another) and the project's location in it. Build the name per the
    naming rule. Stop if a folder of that name already exists under the
@@ -120,7 +120,7 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
 
 - Creating the remote and pushing are outward-facing; each needs the user's
   go, for a public project too, after the cleaning pass. If the user
-  declines the remote, leave the project local and say, in everyday words,
-  that it is only on this computer for now, and that the standard asks for a
-  copy kept elsewhere.
+  declines the remote, or the profile gives no host for its scope, leave
+  the project local and say, in everyday words, that it is only on this
+  computer.
 - Never write credentials or data extracts into the new project.

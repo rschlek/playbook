@@ -88,14 +88,14 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
    after it, and nothing riding beside it, never several in one turn; what
    the repo already settles is not asked. Ask who can see it as "I'd
    suggest only you. Who can see this project: only you, everyone in your
-   organization, or anyone?", the suggestion fitted to the repo.
-   `project` from the repo
-   name (of `origin`, else the folder name); `title` from the README's first
-   heading, left out when there is none or it only repeats the slug; `scope`
-   from a scope the profile marks as a prefix when the folder name starts
-   with it, else the one scope whose host and namespace match `origin` (when
-   several or none match, or there is no `origin`, leave it empty and ask,
-   offering any matches); `summary` drafted from the README and confirmed
+   organization, or anyone?", the suggestion fitted to the repo. `project`
+   from the repo name (of `origin`, else the folder name); `title` from the
+   README's first heading, left out when there is none or it only repeats
+   the slug; `scope` from a scope the profile marks as a prefix when the
+   folder name starts with it, else the one scope whose host and namespace
+   match `origin` (when several or none match, or there is no `origin`,
+   ask, the suggestion inside the question being the matches, or `none`
+   when no scope matches); `summary` drafted from the README and confirmed
    (unconfirmed drafts are written and listed as such). Ask if the repo is
    private, internal, or public, and record `visibility: internal` or
    `public` as confirmed. Unless `visibility` already counts as shared or
@@ -127,21 +127,21 @@ and ask as "How setup talks" in `references/tracker-setup.md` says.
 10. Check that no `<...>` placeholder remains in an added or changed
     `README.md`, `project.yaml`, `AGENTS.md`, `docs/tracker.md`, or the
     copy's header line.
-11. Report the gaps against the standard: no remote, a name off the naming
-    rule, a repo not directly under the projects root or nested in another,
-    committed credentials, or, in a public repo, no license or an unwanted
-    commit identity. A shared project whose tracker entry names `doc`
-    carries no `docs/tracker.md`, and that is not a gap. Report `docs/plan/`
-    files or a single `docs/decisions.md` as history that stays; never
-    rename, move, or convert documents. Say what was added or updated and
-    what happens to it next, in the everyday words above: not saved yet, in
-    the user's own repo; not saved yet and waiting for the team's review,
-    with only what is true for everyone, in a shared repo the user leads;
-    kept on this computer only, never shared, in a repo someone else owns;
-    and what was written beside the settings file. Each gap is said the same
-    way, such as "the project is only on this computer" for no remote,
-    and said once: after the save, the reply says what was saved and does
-    not repeat a gap as still so.
+11. Report what was added or updated and what happens to it next, in the
+    everyday words above: not saved yet, in the user's own repo; not saved
+    yet and waiting for the team's review, with only what is true for
+    everyone, in a shared repo the user leads; kept on this computer only,
+    never shared, in a repo someone else owns; and what was written beside
+    the settings file. Then the gaps against the standard, each once, in
+    plain words, as what can be done next, never as a list of what is
+    missing and never in version-control or file words: keeping a copy
+    somewhere besides this computer, for no remote; a name that follows the
+    naming rule; its folder directly under the projects folder; taking out
+    saved credentials; and, in a public repo, choosing a license or the
+    name its saved changes carry. A shared project whose tracker entry names
+    `doc` carries no `docs/tracker.md`, and that is not a gap. Never rename,
+    move, or convert documents. After the save, the reply says what was
+    saved and does not repeat a gap.
 
 ## Notes
 

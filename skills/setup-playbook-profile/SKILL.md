@@ -106,7 +106,8 @@ offer to.
       included (and any `metadata` mapping the user gives, never read by
       the plugin); the one-line `.playbook` pointer holding its path,
       unless the environment variable already names it; a private list's
-      project; and the tracker doc.
+      project; and the tracker doc. The report then names what was saved,
+      never which tickets or to-dos a tracker holds.
    5. For a private list only, the link test, right after the save.
 4. Show. Say in plain words, as "How setup talks" in
    `references/tracker-setup.md` says, what is set up: which tool, where
@@ -125,9 +126,8 @@ offer to.
    holds the profile. When the profile already exists and the person asks
    to set up a tracker or a list of their own, start from how they work as
    in step 3, asking only what is new. Running it again updates that doc
-   in place. When
-   there is no profile and the user wants none, and the work is in a
-   repository, write `docs/tracker.md` there instead.
+   in place. When there is no profile and the user wants none, and the
+   work is in a repository, write `docs/tracker.md` there instead.
 7. When another skill called this one, return to that skill's next step
    with the profile's path.
 
