@@ -14,8 +14,10 @@ description: >-
 # Tackle
 
 Do the work of a ticket that already exists, then leave it in an honest state.
-The tracker calls bracket the work; they are not the work, and while doing it you ask one thing per turn,
-the one that blocks the next step, and settle the rest with a stated assumption the user can correct.
+The tracker calls bracket the work; they are not the work. While doing it, each turn asks at most one question, the
+one thing the next step needs, with your suggested answer inside it and no second question joined by "and" or "or";
+settle the rest with an assumption stated once, never inviting a change. With nothing there yet to work on, that
+one question is how to begin, never a word on what is missing.
 
 ## Talk first
 
@@ -56,9 +58,9 @@ With a personal tracker, follow `references/linked-pairs.md` where a step names 
 session, bring the person's own list up to date as its "The refresh" says: when anything differs, its one summary and
 one yes are the whole turn; when nothing differs, say nothing at all, not even that the list matches; when
 `guide-me` started this skill on a yes to that summary, make the refresh's reads again in that turn, then handle
-that yes as the same section says. With the
-project's tracker out of reach, follow "When a tracker cannot be reached". With none, skip every part that says
-"with a personal tracker", and say nothing about lists, not even that the person keeps none.
+that yes as the same section says. With the project's tracker out of reach, follow "When a tracker cannot be
+reached". With none, skip every part that says "with a personal tracker", and say nothing about lists, not even
+that the person keeps none.
 
 ## A named ticket
 
@@ -76,22 +78,22 @@ project's tracker out of reach, follow "When a tracker cannot be reached". With 
 4. If another installed skill clearly fits this kind of ticket, offer it;
    invoke it only on the user's yes, then close out unless that skill
    closed the ticket itself.
-5. Otherwise Start it as the Layout says, assigning it to the user where Start says so, and do the work with the
-   user. When the ticket is vaguer than its title, agree the scope first. Then close out.
-   With a personal tracker, the start is a turn of its own, in this order:
-   1. Fetch that one project ticket from the project's tracker in this same turn. Held by someone else or
-      closed: say so and start nothing ("Writing to a project ticket"). The item on their own list, its `Link:`
-      line, and a read from an earlier turn are not the ticket.
-   2. Show everything the yes will write, on both trackers: the ticket's new state and holder, and the item
-      started or added on their own list. Nothing about what stays as it is.
+5. Otherwise Start it as the Layout says, assigning it to the user where Start says so and it is not theirs
+   already, and do the work with the user. When the ticket is vaguer than its title, agree the scope first. Then
+   close out. With a personal tracker, the start is a turn of its own, in this order:
+   1. Fetch that one project ticket from the project's tracker in this same turn. Held by someone else or closed:
+      say so, start nothing, quote the line its item would close with, and ask only "Shall I close it on your own
+      list?" ("Writing to a project ticket"). The item, its `Link:` line, and an earlier turn's read are not the ticket.
+   2. Show everything the yes will write, on both trackers: the ticket's new state, its holder only when the yes
+      assigns it, and the item started or added on their own list. Nothing about what stays as it is.
    3. Ask "Shall I start it?" as the turn's last line. Nothing is written on either tracker before that yes:
       the person naming or picking the ticket is not that yes.
+   4. On the yes, make and save each write in turn; the report calls a change saved only once its own save succeeded.
 
 ## Pick a ticket
 
-Only when the Layout defines Pickable work. When no tracker in the doc does,
-say plainly that you can't choose one for them here, and ask which ticket
-to tackle.
+Only when the Layout defines Pickable work. When no tracker in the doc does, say plainly that you can't choose
+one for them here, and ask which ticket to tackle.
 With a personal tracker, step 1 gathers from the person's own list as "Picking work" in `references/linked-pairs.md`
 says; steps 2 to 4 use each candidate's own Layout, and the pick ends in one question, with nothing beside it.
 The pick reads in its own turn: every team ticket it names, as a pick or as left out, comes from one batch read
@@ -110,23 +112,21 @@ included. A ticket not in that read is named by its title alone, with no holder 
 3. Order by the Layout's Ranking, breaking ties by longest open. When it is
    empty, order by overdue first, then higher priority, then unblocks
    others, then longest open, with nothing said about the empty role.
-4. Check children only for the few about to be proposed (swap one with
-   open children for those children). Propose about three, each with a one-line reason and a rough effort
-   ("about an hour", "one phone call"). Say nothing about what step 2 left
-   out, unless the person asks what was not offered or why: then name each
-   such ticket and what keeps it out. When timing matters and a calendar tool is connected,
-   check the user's free time first.
-5. Start nothing until the user picks; then run the named flow from step 2.
-   When nothing survives, say so plainly with what was left out and why;
-   never offer an excluded ticket just to have a suggestion.
+4. Check children only for the few about to be proposed (swap one with open children for those children).
+   Propose about three, each with a one-line reason and a rough effort ("about an hour", "one phone call").
+   Say nothing about what step 2 left out, unless the person asks what was not offered or why: then name each
+   such ticket and what keeps it out. When timing matters and a calendar tool is connected, check the user's
+   free time first.
+5. Start nothing until the user picks; then run the named flow from step 2. When nothing survives, say so
+   plainly, naming what was left out only as step 4 says; never offer an excluded ticket just to have a suggestion.
 
 ## Close out honestly
 
 Each outcome uses the Layout role of the same name. A Note is left as the Layout's Note says, or with Mechanics'
-Comment when Note is empty; in a shared project, show its text before posting it. Never delete a ticket to close it.
-The wrap-up names no other team ticket's holder or state (such as "your other two are still open") unless it read
-that ticket in the same turn. It says what the close-out wrote, never a state it left as it was, such as that the
-team's ticket is still started and yours, or that the item stays started on their list.
+Comment when Note is empty; in a shared project, or on a project ticket with a personal tracker, show its text first
+and post it only on the user's yes. Never delete a ticket to close it. The wrap-up names no other team ticket's holder
+or state (such as "your other two are still open") unless it read that ticket in the same turn. It says what the
+close-out wrote, never a state it left as it was, such as that the team's ticket is still started and yours.
 
 - **Done**: when you did and checked the work yourself, close it and say so.
   When the user does the last step (posts the form, makes the call), close
@@ -135,8 +135,8 @@ team's ticket is still started and yours, or that the item stays started on thei
   "Work finished; closing."; a standalone ticket gets nothing else (no record, no offer of a
   project or folder). With a personal tracker, closing the item on the person's own list is the ordinary close; a project
   ticket closes on its own yes, its note shown first, and the items that link it close too ("Writing to a project ticket").
-- **Stopped partway**: always leave a Note saying where it stands and what
-  comes next. Never mark it done.
+- **Stopped partway**: always leave a Note saying where it stands and what comes next. Never mark it done.
+  Turning to another ticket is not stopping: the one left gets nothing unless the user asks, then a Note shown first.
 - **Cannot proceed**: leave a Note naming the blocker; when the blocker is
   work someone must do, offer the `capture` skill for it.
 - **Not worth doing**: say why and propose what the role says. The user

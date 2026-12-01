@@ -8,7 +8,7 @@ Helps the user do one existing ticket and close it out honestly, or picks a few 
 ## Maintainer notes
 
 - The skill names no tracker product. Anything tracker-specific belongs in a template under `references/trackers/`, not here.
-- Picking never offers excluded, house-ruled, blocked, map, or question tickets, and says what it left out. A user may still name any ticket; the skill says which rule it breaks and asks.
+- Picking never offers excluded, house-ruled, blocked, map, or question tickets, and says what it left out only when the user asks. A user may still name any ticket; the skill says which rule it breaks and asks.
 - Closing out never deletes a ticket. Follow-ups go through the `capture` skill.
 - When the closed ticket was the last open child of its parent, the skill offers to close the parent and waits for a yes.
 - With a personal tracker, bringing the person's own list up to date once per session (one summary, one yes), picking, starting, finishing, and working while the project's tracker cannot be reached follow `references/linked-pairs.md`. The skill only points there, in parts marked "with a personal tracker", so a person with none sees the skill exactly as before. Change those rules in the reference, not here.
