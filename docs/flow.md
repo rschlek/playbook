@@ -23,13 +23,13 @@ at any time:  capture  a stray item becomes one ticket
 Skip what you do not need:
 
 - Work you already understand skips `wayfinder`: go straight to `to-tickets`.
-- A single small job skips the plan too: `capture` it, then `tackle` it. It needs no project or repository, and it closes with an ordinary closing note.
+- A single small job skips the plan too: `capture` it, then `tackle` it. It needs no project, and it closes with an ordinary closing note.
 - An idea that is already sharp skips `grill-me`.
 
 ## Where things live
 
-- **The repository** holds the work and the project's own context: one problem definition per problem in `docs/problems/`, one file per decision in `docs/decisions/`, dated research documents under `docs/`.
-- **The tracker** holds the work: maps, question tickets, the plan (in its parent ticket's body), and work tickets, each with its status. Most people use one tracker. A person who also keeps a list of their own beside a tracker the team shares reads "A list of your own beside the team's tracker" below; nobody else needs it.
+- **The project's folder** holds the work and the project's own context: one problem definition per problem in `docs/problems/`, one file per decision in `docs/decisions/`, dated research documents under `docs/`.
+- **The tracker** holds the work: maps, question tickets, the plan (in its parent ticket's body), and work tickets, each with its status. A short file, the recipe, tells the agent how to read and write that tracker. Most people use one tracker. A person who also keeps a list of their own beside a tracker the team shares reads "A list of your own beside the team's tracker" below; nobody else needs it.
 - **Agent memory** is outside this plugin: nothing here reads or writes it.
 
 ## Worked example: approval for a new data pipeline
@@ -79,7 +79,7 @@ Later sessions finish the assessment and the deletion job. When "Submit the appr
 
 ## A small example: one person, no map
 
-Someone wants their household paperwork in one filing system before tax season. They already know what that means, so there is nothing to map. They need no project or repository for this: they `capture` three tickets in their own tracker: "Scan last year's receipts", "Sort the scans into folders by year", "Shred the paper originals", the third blocked by the first.
+Someone wants their household paperwork in one filing system before tax season. They already know what that means, so there is nothing to map. They need no project for this: they `capture` three tickets in their own tracker: "Scan last year's receipts", "Sort the scans into folders by year", "Shred the paper originals", the third blocked by the first.
 
 Over a few evenings they `tackle` one at a time. The receipts ticket stops partway one night, with the note *January to June scanned; the July to December box is in the hall cupboard*, and finishes the next. No decision files and no research: nothing was decided that a future reader would wonder about. If the work had grown into a real choice (which filing system to buy, say), `grill-me` would sharpen it and the choice would get a decision file.
 
@@ -92,12 +92,12 @@ When playbook is set up, it asks how you keep track of your work. A list of your
 - **The team's tracker** holds the project: everything needed to finish it, and who is doing what. It stands on its own, and your list changes nothing about how the team uses it.
 - **Your own list** is your view of your part: what you have to do and what is coming to you, across all your projects. You can read it anywhere, even where the team's tracker cannot be reached.
 
-A ticket on the team's tracker that is yours, or coming to you, shows on your list as a short item: the ticket's title and one line, `Link:` and the ticket's web address. Nothing else is copied, and nothing about your list is written on the team's ticket. What is only yours (a reminder, a step you keep to yourself) goes on your list alone, with no link.
+A ticket on the team's tracker that is yours, or coming to you, shows on your list as a short item: the ticket's title and a link to the team's ticket. Nothing else is copied, and nothing about your list is written on the team's ticket. What is only yours (a reminder, a step you keep to yourself) goes on your list alone, with no link.
 
 ```
 your own list (yours, readable anywhere)     the team's tracker (everyone)
 
-Write the welcome page  ---- Link: ---->     Write the welcome page
+Write the welcome page  ---- link ----->     Write the welcome page
                                                (assigned to you)
 Reread the style notes                       (nothing: yours alone)
 ```
@@ -121,13 +121,13 @@ One yes does both.
 > - "Write the welcome page": the first thing a new member reads, and the tour video waits on it. About two hours.
 > - "Write the first-week checklist": short, and the feedback ticket waits on it. About an hour.
 >
-> "Record the tour video" and "Ask two new members for feedback" wait on these two. Which one?
+> Which one?
 
-They type *Both, together.* The agent shows that both team tickets will be assigned to them and marked started, and both items started on their list; one yes does it.
+They type *The welcome page.* The agent reads that team ticket again, shows that it will be assigned to them and marked started, and the item started on their list, and asks "Shall I start it?". One yes starts both. That afternoon they start the checklist the same way.
 
 **Tuesday: a step of their own.** They type *Remind me to reread the style notes before I write. That one is just for me.* The agent (through `capture`, the skill that adds one ticket):
 
-> On your own list only, with no link: "Reread the style notes". Add it?
+> For your own list: "Reread the style notes", so the welcome page follows the team's style. It is done when you have read them through. Add it?
 
 It stays on their list. The team never sees it.
 
@@ -154,10 +154,10 @@ With no list of their own, none of this comes up: every ticket goes on the team'
 | Skill | Use it when | Do not use it when | What it leaves behind |
 |---|---|---|---|
 | **Set up a project** | | | |
-| `setup-playbook-profile` | First time on a machine, or changing the default tracker | Changing one project's settings (`adopt`) | The profile file and the user's tracker doc beside it |
-| `new` | Starting a project from nothing | The repository already exists (`adopt`) | A project folder with its standard files, a repository, and its tracker doc when it needs one |
-| `adopt` | Bringing an existing repository to the standard | Creating a project (`new`) | The missing standard files, `project.yaml` filled in, a list of gaps |
-| `sync` | The standard has a new version, or repos came from project-guide | One repository that was never adopted (`adopt`) | Updated base blocks and conventions copies, review branches for shared repos |
+| `setup-playbook-profile` | First time on a machine, or changing the default tracker | Changing one project's settings (`adopt`) | Your settings on this computer, and the recipe for your tracker beside them |
+| `new` | Starting a project from nothing | The project's folder already exists (`adopt`) | A project folder with its standard files, and a recipe of its own when it needs one |
+| `adopt` | Bringing an existing project folder to the standard | Creating a project (`new`) | The missing standard files, the project's settings filled in, its tracker set up, a list of gaps |
+| `sync` | The standard has a new version, or projects came from project-guide | A project that was never adopted (`adopt`) | Updated base blocks and conventions copies, sent for the team's review in projects other people share |
 | **The work loop** | | | |
 | `wayfinder` | The way to the goal is unclear and too big for one session | The way is already clear (`to-tickets`) | A map ticket, question tickets, decision files, research documents |
 | `to-tickets` | A plan is settled and needs to become work | Questions are still open on the map (`wayfinder`) | A parent ticket holding the plan, work tickets under it with blocking |
@@ -173,7 +173,8 @@ With no list of their own, none of this comes up: every ticket goes on the team'
 
 ## Setting up
 
-- **Once per machine:** run `setup-playbook-profile`. For everyday tickets it needs only your tracker. It asks for your projects folder during setup when you choose a private list of your own, which lives in that folder; otherwise it asks for the folder, and for scopes, when you first start a project.
-- **Once per tracker kind:** the tracker setup inside the `setup-playbook-profile` skill (or `new` or `adopt` for a project with its own) writes a tracker doc from a shipped template. With no tracker yet, pick `markdown`: tickets become files in the project's repository. It proposes the steps, runs the query for pickable work so you can see what would be offered, and creates nothing in the tracker without your yes.
-- **Once per team tracker:** a team keeps its tracker doc once, as `docs/tracker.md` in one project it shares. When `new` or `adopt` sets up another of the team's projects, it asks whether a description of that tracker already exists in another project; on a yes it writes `doc`, that project's slug, on the tracker entry in `project.yaml` instead of a copy. For a repository someone else owns, the pointer goes on the project's entry in the profile's `tracker.projects` mapping, or, when the team keeps no doc of its own, a doc named for that entry (its `name`) is written beside the profile.
-- **Once per project:** only for an initiative with records to keep, `new` for fresh work or `adopt` for a repository that already exists. A project can be moved to another tracker later, in pieces. After that, `guide-me` tells you where you are and offers the next step.
+- **Once per machine:** run `setup-playbook-profile`. For everyday tickets it needs only your tracker. It asks for your projects folder during setup when you choose a private list of your own, which lives in that folder, or when the list you already keep is plain files of your own; otherwise it asks for the folder, and for scopes, when you first start a project.
+- **Once per tracker kind:** the tracker setup inside the `setup-playbook-profile` skill (or `new` or `adopt` for a project with its own) writes the recipe, starting from one that comes with playbook. With no tracker at all, it keeps each project's tickets as plain files in the project's folder, with nothing to install. It proposes the steps, shows you what it would offer as ready to work on, and creates nothing in the tracker without your yes.
+- **Once per team tracker:** a team keeps its recipe once, in one project it shares, where it is the file `docs/tracker.md`. When `new` or `adopt` sets up another of the team's projects, it asks whether another project already holds the recipe for that tracker; on a yes, the new project's settings point at that one instead of keeping a copy. For a project folder someone else owns, nothing is written in it: the pointer, or a recipe of its own when the team keeps none, goes with your settings on this computer.
+- **Once per project:** only for an initiative with records to keep, `new` for fresh work or `adopt` for a project folder that already exists. A project can be moved to another tracker later, through `adopt`, its open tickets brought across in pieces.
+- **Any time:** `guide-me` tells you where you are and offers the next step.

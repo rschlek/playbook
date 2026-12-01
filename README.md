@@ -4,7 +4,7 @@ How a project is set up and how work moves through it, packaged as a plugin for 
 
 ## Install
 
-Playbook needs git and Python 3.9 or later on the machine (the setup skills run `scripts/sync.py`), and the `gh` command line where a project uses GitHub Issues or a GitHub remote.
+Playbook needs git and Python 3.9 or later on the machine (the setup skills run `scripts/sync.py`), and the `gh` command line where a project uses GitHub Issues or is kept on GitHub.
 
 ```bash
 # Claude Code
@@ -20,9 +20,9 @@ A local checkout works the same way: pass its folder to `marketplace add`. Start
 
 ## First run
 
-1. Invoke the `setup-playbook-profile` skill. It starts by asking how you keep track of your work, and sets up a list of your own only if you want one. That is all everyday work needs. No tracker yet? Choose `markdown`: tickets are files in a repository, and nothing else is needed.
-2. Everyday tickets (an errand, a chore, a one-off task) need no repository and no project: `capture` and `tackle` work with the tracker doc alone.
-3. When you start an initiative that produces something and has decisions worth recording, invoke `new` for it, or `adopt` in a repository you already have. Its records (problem definitions, decisions, glossary, research) live in that repository.
+1. Invoke the `setup-playbook-profile` skill. It starts by asking how you keep track of your work, and sets up a list of your own only if you want one. Then it writes the recipe for your tracker: the short file that tells the agent how to read and write it. That is all everyday work needs. With no tracker at all, it keeps each project's tasks as plain files inside that project, with nothing to install. When your own list is plain files, one it makes for you or one you already keep, it also asks which folder holds your projects.
+2. Everyday tickets (an errand, a chore, a one-off task) need no project: `capture` and `tackle` work with the recipe alone.
+3. When you start an initiative that produces something and has decisions worth recording, invoke `new` for it, or `adopt` for a project folder you already have. Its records (problem definitions, decisions, glossary, research) live in the project's folder.
 4. Invoke `guide-me` whenever you are unsure what to do, or just say "guide me": it says where things stand, names the skill that comes next, and starts it when you say yes.
 
 ## The flow in short
@@ -38,17 +38,17 @@ Work you already understand skips the map; a single small job is just `capture` 
 
 A project keeps three things apart (a standalone ticket lives only in the tracker):
 
-- **The repository** holds the work itself and the project's own context: its documents, its problem definitions, its decisions (one file each), and its research.
-- **The tracker** holds the items of work, including the plan for a piece of work, which lives in the parent ticket. A **tracker doc** tells an agent how to read and write tickets in that tracker and what each step of the loop means there. A team keeps one tracker doc, `docs/tracker.md` in one project it shares; each of its other projects names that project with `doc` on its tracker entry in `project.yaml` and carries no copy.
+- **The project's folder** (a git repository) holds the work itself and the project's own context: its documents, its problem definitions, its decisions (one file each), and its research.
+- **The tracker** holds the items of work, including the plan for a piece of work, which lives in the parent ticket. Its **recipe** tells an agent how to read and write tickets in that tracker and what each step of the loop means there. A team keeps one recipe, as the file `docs/tracker.md` in one project it shares; each of its other projects names that project with `doc` on its tracker entry in `project.yaml` and carries no copy.
 - **Agent memory** is outside this plugin's scope.
 
 ## What is here
 
 - `references/conventions.md`: the standard. Every adopted project carries a copy.
-- `references/trackers/`: tracker doc templates for Todoist, OpenProject, GitHub Issues, tickets kept as Markdown files in the repository, and a blank one for any other tracker.
-- `references/tracker-setup.md`: how a tracker doc is set up, shared by the setup skills.
-- `references/tracker-lookup.md`: how every tracker-using skill finds and reads the tracker doc.
-- `references/profile.example.yaml`: the shape of the profile, one per user on each machine, that holds the projects root, the worktrees folder, scopes and their hosts, and the default tracker, with an optional `projects` mapping for a project whose own files cannot say where its tracker doc is.
+- `references/trackers/`: starting recipes for Todoist, OpenProject, GitHub Issues, tickets kept as Markdown files in the repository, and a blank one for any other tracker.
+- `references/tracker-setup.md`: how a recipe is set up, shared by the setup skills.
+- `references/tracker-lookup.md`: how every tracker-using skill finds and reads the recipe.
+- `references/profile.example.yaml`: the shape of the profile, one per user on each machine, that holds the projects root, the worktrees folder, scopes and their hosts, and the default tracker, with an optional `projects` mapping for a project whose own files cannot say where its recipe is.
 - `references/changelog.md`: changes to the standard.
 - `template/`: the files a new project starts from.
 - `scripts/sync.py`: places, compares, and updates the base block and the conventions copy; the setup skills run it. It also migrates a repository adopted under the earlier project-guide standard.
@@ -59,8 +59,8 @@ A project keeps three things apart (a standalone ticket lives only in the tracke
 
 Set up a project:
 
-- `setup-playbook-profile`: set up playbook for the user, once per machine: ask how they keep track of their work, create, show, or change the profile, and connect the tracker through a tracker doc checked against the live tracker. A list of their own is never required.
-- `new`: create a new project to the standard, its tracker doc included.
+- `setup-playbook-profile`: set up playbook for the user, once per machine: ask how they keep track of their work, create, show, or change the profile, and connect the tracker by writing its recipe, checked against the live tracker. A list of their own is never required.
+- `new`: create a new project to the standard and set up its tracker, with a recipe of its own when it needs one.
 - `adopt`: bring an existing repository up to the standard in place, and set up its tracker. A project can be moved to another tracker later, in pieces.
 - `sync`: bring every adopted project's base block and conventions copy up to date in one run, migrating project-guide repositories.
 
@@ -83,7 +83,7 @@ Thinking:
 
 ## Profile
 
-The skills find the user's profile on this machine through the environment variable `PLAYBOOK_PROFILE`, which when set is the only place they look, or else a one-line file `.playbook` in the home folder containing the profile's path. When neither exists they fall back to the older `PROJECT_GUIDE_PROFILE` and `.project-guide`, so a profile written for project-guide keeps working; the `setup-playbook-profile` skill offers to write the new pointer. The `setup-playbook-profile` skill creates the profile from a few questions; or start from `references/profile.example.yaml`. The user's tracker docs sit beside the profile file, in `trackers/<kind>.md`. A repository someone else owns cannot carry a pointer to its tracker doc, so its entry under the profile's `tracker.projects` carries the `tracking` block instead: with `doc` naming the project that holds the doc, or with an optional `name`, whose doc is then `trackers/<name>.md` beside the profile.
+The skills find the user's profile on this machine through the environment variable `PLAYBOOK_PROFILE`, which when set is the only place they look, or else a one-line file `.playbook` in the home folder containing the profile's path. When neither exists they fall back to the older `PROJECT_GUIDE_PROFILE` and `.project-guide`, so a profile written for project-guide keeps working; the `setup-playbook-profile` skill offers to write the new pointer. The `setup-playbook-profile` skill creates the profile from a few questions; or start from `references/profile.example.yaml`. The user's recipes sit beside the profile file, in `trackers/<kind>.md`. A repository someone else owns cannot carry a pointer to its recipe, so its entry under the profile's `tracker.projects` carries the `tracking` block instead: with `doc` naming the project that holds the recipe, or with an optional `name`, whose recipe is then `trackers/<name>.md` beside the profile.
 
 ## Upgrading from project-guide
 
