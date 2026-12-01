@@ -46,14 +46,14 @@ and never offer to.
 3. **Give a recommended answer with each question**, inside it or in the
    sentence just before it, never after it.
 4. **Exactly one question per turn, every turn.** One question, about one
-   thing, and it ends the turn: never a second, whether joined by "and" or
+   thing, as the turn's last sentence, nothing after it: never a second,
+   whether joined by "and" or
    "or" or in a sentence of its own (not "How wide a neighbourhood? ... Who
    borrows first?", but first how wide, then who). Before sending, count
    the questions in the turn: there is one.
 5. **If a question can be answered by looking at the project itself (its
    files, documents, records, or code), look instead of asking.** Say only
-   what the look found; when it finds nothing, ask, with nothing said about
-   the look or what the project lacks.
+   what the look found; when it finds nothing, just ask the question.
 6. **When a word in the plan turns out to be used two ways, or conflicts with
    the project's glossary, pause and pin it down with the `glossary` skill**
    (it records the word, with its own confirmation in a shared project), then
