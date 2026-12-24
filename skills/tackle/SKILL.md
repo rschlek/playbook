@@ -1,14 +1,12 @@
 ---
 name: tackle
 description: >-
-  Do one existing ticket with the user and close it out honestly, or pick one
-  worth doing now from the tracker. Use when the user says "tackle", "tackle
-  <ticket>", "what should I work on", "let's knock out <ticket>", "pick
-  something for me", "give me something to do", or picks up a to-do to
-  actually do it. Works with any tracker that has a tracker doc. Do NOT use to
-  add a new ticket (that is capture), to turn a plan into tickets (that is
-  to-tickets), or to work a decision map or its question tickets (that is
-  wayfinder).
+  Does one existing ticket with the user and closes it out honestly, or picks
+  one worth doing now. Use when the user says "tackle", "tackle <ticket>",
+  "let's knock out <ticket>", "what should I work on", "pick something for me"
+  or "give me something to do", or picks up a to-do to do it. Not for adding a
+  ticket (capture), turning a plan into tickets (to-tickets) or working a
+  decision map (wayfinder).
 ---
 
 # Tackle

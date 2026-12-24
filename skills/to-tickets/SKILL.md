@@ -1,16 +1,12 @@
 ---
 name: to-tickets
 description: >-
-  Turn a finished plan into tickets: write the plan into its own parent
-  ticket, then create the work tickets under it in order, linked by what
-  blocks what, from a settled decision map or a plan agreed in the
-  conversation. Use when the user says "to-tickets", "turn this plan into
-  tickets", "break the plan into tickets", "file the plan", or "make tickets
-  for this", or when the last question on a decision map has been answered
-  and the user agrees to create the tickets. Nothing is created before the
-  user's yes. Do NOT use for one ticket (that is capture), for charting or
-  answering open questions (that is wayfinder; this skill stops while a map
-  has any), or for doing a ticket (that is tackle).
+  Turns a finished plan into a parent ticket and ordered work tickets, linked by
+  what blocks what. Use when the user says "to-tickets", "turn this plan into
+  tickets", "break the plan into tickets", "file the plan" or "make tickets for
+  this", or when the last question on a decision map is answered and the user
+  agrees. Creates nothing before the user's yes. Not for one ticket (capture),
+  open questions (wayfinder) or doing a ticket (tackle).
 ---
 
 # To tickets

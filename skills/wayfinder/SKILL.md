@@ -1,17 +1,13 @@
 ---
 name: wayfinder
 description: >-
-  Chart a piece of work whose way is not yet clear, too big for one agent
-  session, as a decision map in the tracker (one map ticket naming the
-  destination, one child ticket per open question), then work its questions one
-  at a time until the way to the destination is clear. Works for any kind of
-  project: software, a compliance process, research, a personal project. Use
-  when the user asks for it ("wayfinder", "chart a map for X", "make a
-  decision map", "map out this idea", "work the map", "take the next question
-  on the map"), or agrees when the guide-me skill offers it. Do NOT use to
-  stress-test a plan in one sitting (that is grill-me), to turn a finished map
-  into work tickets (that is to-tickets), to do a ticket (that is tackle), or
-  to add one ticket (that is capture).
+  Charts work that is unclear and too big for one session as a decision map in
+  the tracker, then settles its open questions one at a time. Use when the user
+  says "wayfinder", "chart a map for X", "make a decision map", "map out this
+  idea", "work the map" or "take the next question on the map", or agrees when
+  guide-me offers it. Not for stress-testing a plan (grill-me), turning a
+  finished map into tickets (to-tickets), doing a ticket (tackle) or adding one
+  (capture).
 ---
 
 # Wayfinder

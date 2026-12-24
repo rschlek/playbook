@@ -1,16 +1,12 @@
 ---
 name: adopt
 description: >-
-  Bring an existing repository up to the playbook standard in place: add the
-  missing standard files, fill project.yaml from what the repo already shows,
-  set up the project's tracker, and report every gap against the standard
-  without moving or renaming anything. Use when the user says "adopt this
-  repo", "bring this project up to the standard", "add a project.yaml",
-  "make this repo conform", "set up the tracker for this project", or "check
-  this repo against the standard". Do NOT use for creating a new project
-  (that is new), for updating the base block across many repos (that is
-  sync), for setting up playbook itself or the user's default tracker (that
-  is setup-playbook-profile), or for moving or renaming a repository.
+  Brings one existing repository up to the playbook standard in place: adds the
+  missing standard files, fills project.yaml, sets up its tracker and reports
+  the gaps. Use when the user says "adopt this repo", "bring this project up to
+  the standard", "add a project.yaml", "set up the tracker for this project" or
+  "check this repo against the standard". Not for a new project (new), many
+  repos at once (sync) or the user's own profile (setup-playbook-profile).
 ---
 
 # Adopt a repository

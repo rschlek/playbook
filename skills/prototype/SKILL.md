@@ -1,17 +1,13 @@
 ---
 name: prototype
 description: >-
-  Make a cheap, rough, throwaway thing to react to, so one design question
-  gets answered by seeing it rather than by arguing about it: an outline, a
-  draft page, a mock-up, a mock schedule, a clickable walkthrough of a process
-  or state model, a stub, or a few radically different screen variants. Works
-  for any kind of project. Use when the user asks "how should it read", "how
-  should the process go", "how should it look", "how should it behave", "does
-  this logic feel right", "show me a few options", "sketch it out", or "mock
-  it up", and for prototype tickets on a decision map. Do NOT use to build the
-  real thing (that is tackle on a work ticket), to gather facts from sources
-  (that is research), or to settle a choice by talking it through (that is
-  grill-me).
+  Makes a cheap, throwaway thing to react to, so one design question is answered
+  by seeing it: an outline, a mock-up, a mock schedule, a walkthrough, or a few
+  different screens. Use when the user asks "how should it look", "how should it
+  read", "how should it behave", "how should the process go", "show me a few
+  options", "sketch it out" or "mock it up", and for prototype tickets on a
+  decision map. Not for the real thing (tackle), gathering facts (research) or
+  talking a choice through (grill-me).
 ---
 
 # Prototype

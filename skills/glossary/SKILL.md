@@ -1,19 +1,12 @@
 ---
 name: glossary
 description: >-
-  Keep the project's glossary: pin down the words the project uses in
-  docs/glossary.md, one precise meaning each, as they are settled. Challenge
-  a word used two ways or against the glossary, sharpen fuzzy terms, and
-  test the boundaries between concepts with concrete scenarios; offer to
-  record a hard-to-reverse decision (docs/decisions/) only when one comes up.
-  Works for any kind of project: a software system, a compliance process, a
-  research field, a household. Use when the user is naming or defining
-  things, says "what do we call this", "define our terms", "update the
-  glossary", "these two words mean the same thing", or when grill-me or
-  wayfinder finds a word used two ways. Do NOT use for merely reading the
-  glossary to use its words, for stress-testing a whole plan (that is
-  grill-me), or for charting work too big for one session (that is
-  wayfinder).
+  Keeps the project's glossary (docs/glossary.md): one precise meaning for each
+  word the project uses. Use when the user is naming or defining things, says
+  "what do we call this", "define our terms", "update the glossary" or "these
+  two words mean the same thing", or when grill-me or wayfinder finds a word
+  used two ways. Not for just reading the glossary, stress-testing a plan
+  (grill-me) or work too big for one session (wayfinder).
 ---
 
 # Glossary

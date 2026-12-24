@@ -1,17 +1,12 @@
 ---
 name: define
 description: >-
-  Get to the root of a problem by interviewing the user, one plain question
-  at a time, and write it down as a problem definition in the project: what
-  the problem is, who has it, what it costs, what solved looks like, and what
-  is still unknown, with no solution in it. For anyone starting new work:
-  someone with a loose want, and someone who already has a way of solving it
-  in mind. Works for any kind of work. Use when the user says "define the
-  problem", "let's define the problem we are trying to solve", or "write
-  down the problem". Do NOT use to test a plan the user already has (that is
-  grill-me), to gather facts from sources (that is research), to chart work
-  too big for one session (that is wayfinder), or to lay out or choose ways
-  of solving a problem.
+  Gets to the root of a problem by interviewing the user, one plain question at
+  a time, and writes a problem definition with no solution in it. For new work
+  that starts from a loose want or from a solution already in mind. Use when the
+  user says "define the problem", "let's define the problem we are trying to
+  solve" or "write down the problem". Not for testing a plan (grill-me),
+  gathering facts (research) or work too big for one session (wayfinder).
 ---
 
 # Define

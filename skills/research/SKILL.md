@@ -1,17 +1,13 @@
 ---
 name: research
 description: >-
-  Investigate one question against high-trust primary sources and write the
-  findings, every claim cited, as a dated document under the project's docs/
-  folder, handing the reading to a background agent where the harness has
-  one. Works for any kind of project: an API's limits, what a regulation
-  requires, what a standard says, the state of a field, the options for a
-  purchase. Use when the user says "research X", "look into X", "find out
-  what the docs say about X", "what does the rule actually say", "gather the
-  facts on X", or wants reading legwork done in the background, and for the
-  research tickets on a decision map. Do NOT use to explain something already
-  understood (that is untangle), to decide between options with the user (that
-  is grill-me), or to chart a large effort (that is wayfinder).
+  Investigates one question in primary sources and writes a dated document with
+  every claim cited under the project's docs/ folder. Use when the user says
+  "research X", "look into X", "find out what the docs say about X", "what does
+  the rule actually say" or "gather the facts on X", wants reading done in the
+  background, and for research tickets on a decision map. Not for explaining
+  something already understood (untangle), choosing between options (grill-me)
+  or charting a large effort (wayfinder).
 ---
 
 # Research

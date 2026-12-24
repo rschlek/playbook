@@ -1,18 +1,12 @@
 ---
 name: sync
 description: >-
-  Bring the playbook base block and conventions copy up to date in every
-  repository under the projects root whose project.yaml is committed, adding
-  them where missing, migrating repos adopted under the earlier project-guide
-  standard, and keeping a local copy current where project.yaml is local
-  only; archived projects are skipped. Plan, show the user, then write,
-  commit by path, and push on the user's go; a repo other people use always
-  gets a review branch and a pull request. Use when the user says "sync my
-  projects", "roll out the standard", "update the repos to the new version
-  of the standard", "migrate my repos from project-guide", or "which repos
-  are behind the standard". Do NOT use for a repository without a committed
-  project.yaml (bringing it to the standard is adopt), to create a project
-  (that is new), to change project.yaml, or to set up a tracker doc.
+  Brings the playbook standard files up to date in every repository with a
+  committed project.yaml: plan, show, then write and push on the user's go. Use
+  when the user says "sync my projects", "roll out the standard", "update the
+  repos to the new version of the standard", "migrate my repos from
+  project-guide" or "which repos are behind the standard". Not for a repo
+  without project.yaml (adopt) or a new project (new).
 ---
 
 # Sync the standard

@@ -1,20 +1,12 @@
 ---
 name: untangle
 description: >-
-  For when the user is lost: says it plainly, then turns the agent's own
-  pile (findings, options, jargon, a multi-part recommendation, a status
-  dump) into a short sequence of small plain-language decisions, walked one
-  at a time, each with a recommendation, with what is already decided
-  separated from what is still open. A point that needs understanding first
-  is explained plainly on the way. Use when the user says "I'm lost", "I'm
-  overwhelmed", "I don't understand", "plain English", "explain this
-  simply", "break this down", "simplify this", "one decision at a time",
-  "walk me through them", "too much to review at once", or "I don't
-  remember my open decisions". Also use unprompted when a reply would hand
-  the user more than three open decisions at once. Do NOT use for
-  stress-testing a plan the user already has (that is grill-me), for asking
-  where the project stands or which skill comes next (that is guide-me), or for
-  editing the work itself to make it simpler.
+  Turns a pile of findings, options or open decisions into small plain-language
+  decisions, one at a time, each with a recommendation. Use when the user says
+  "I'm lost", "I'm overwhelmed", "plain English", "explain this simply", "one
+  decision at a time", "too much to review at once" or "I don't remember my open
+  decisions", or before a reply that would leave more than three decisions open.
+  Not for stress-testing a plan (grill-me) or what comes next (guide-me).
 ---
 
 # Untangle

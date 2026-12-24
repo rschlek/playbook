@@ -1,18 +1,13 @@
 ---
 name: guide-me
 description: >-
-  Say where the current work stands in the playbook flow, name the one skill
-  that fits next and why, and on the user's yes start it. It looks without
-  changing anything: the tracker doc, project.yaml when there is one, any
-  decision map and its open question tickets, any plan's parent ticket and
-  its open work tickets, and what is started or blocked. Use when the user
-  says "guide me", "where are we", "what's next", "what should I do next",
-  "where does this project stand", "which skill do I use", "I'm not sure what
-  to do", "where do I start", "I have an idea and don't know where to
-  begin", or "I want to start something new". Do NOT use to pick a specific
-  ticket to do (that is tackle), to walk the user through decisions in plain
-  language (that is untangle), or to set anything up itself (that is
-  setup-playbook-profile, new, or adopt).
+  Says where the work stands in the playbook flow, names the one skill that fits
+  next, and starts it on the user's yes. Use when the user says "guide me",
+  "where are we", "where does this project stand", "what's next", "what should I
+  do next", "which skill do I use", "where do I start" or "I want to start
+  something new". Not for picking a ticket to do (tackle), walking through
+  decisions in plain language (untangle) or setting anything up
+  (setup-playbook-profile, new, adopt).
 ---
 
 # Guide me

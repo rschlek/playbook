@@ -1,18 +1,12 @@
 ---
 name: grill-me
 description: >-
-  Interview the user relentlessly about a plan or design until reaching shared
-  understanding, resolving each branch of the decision tree one question at a
-  time, each with a recommended answer. Works for any plan: a software design, a
-  compliance process, a research approach, a move or a trip. Use when the user
-  wants to stress-test a plan, get grilled on their design, poke holes in an
-  idea, or says "grill me", "challenge this plan", or "what am I missing". Do
-  NOT use for explaining something plainly or handing the agent's own pile
-  back to the user as small decisions (that is untangle), for keeping the
-  project's glossary (that is glossary, which this skill calls when a word
-  is used two ways), for writing down the problem before there is a plan
-  (that is define), or for charting work too big for one session (that is
-  wayfinder).
+  Interviews the user about a plan or design, one question at a time with a
+  recommended answer, until nothing is left open. Works for any plan, not only
+  software. Use when the user wants a plan stress-tested or says "grill me",
+  "challenge this plan", "poke holes in this" or "what am I missing". Not for
+  sorting the agent's own pile of decisions (untangle), defining the problem
+  before there is a plan (define) or work too big for one session (wayfinder).
 ---
 
 # Grill Me

@@ -1,16 +1,12 @@
 ---
 name: setup-playbook-profile
 description: >-
-  Set up playbook for the user, once per user on each machine: create, show,
-  or change the user's profile (the default tracker, and the projects root
-  and scopes when a project needs them), and connect the tracker by writing
-  its tracker doc, checked against the live tracker. Use when the user says
-  "set up playbook", "connect my tracker", "set up my tracker", "change my
-  tracker", "show my profile", "change my projects root", on first use of
-  the plugin with no tracker doc, and when another skill finds no profile or
-  no tracker doc. Do NOT use to create a project (that is new), to bring an
-  existing repository to the standard or change its project.yaml or own
-  tracker doc (that is adopt), or to store credentials.
+  Sets up playbook for the user on this machine: creates, shows or changes their
+  profile, and connects a tracker by writing and checking its tracker doc. Use
+  when the user says "set up playbook", "connect my tracker", "change my
+  tracker", "show my profile" or "change my projects root", and when another
+  skill finds no profile or tracker doc. Not for creating a project (new), a
+  repository's own project.yaml or tracker doc (adopt), or storing credentials.
 ---
 
 # Setup playbook profile

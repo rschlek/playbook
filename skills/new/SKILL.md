@@ -1,18 +1,13 @@
 ---
 name: new
 description: >-
-  Create a new project to the playbook standard, for any kind of work: a
-  named folder under the projects root from the template, the standard files
-  including a local copy of the conventions, project.yaml filled, the
-  project's tracker set up, git initialized, worktrees ignored, a remote
-  created (private unless the user decides it is internal or public), and a
-  first commit pushed. Use when the user says "new project", "start a
-  project", "create a repo for X", "set up a project for X", "scaffold a
-  project to the standard", or when work that needs records has no
-  repository yet. Do NOT use for an existing repository (that is adopt), for
-  adding a worktree to a project, for adding a ticket (that is capture), or
-  for setting up playbook itself or a tracker (that is
-  setup-playbook-profile).
+  Creates a new project to the playbook standard, for any kind of work: folder,
+  standard files, project.yaml, tracker, git and a remote. Use when the user
+  says "new project", "start a project", "create a repo for X", "set up a
+  project for X" or "scaffold a project to the standard", or when work that
+  needs records has no repository yet. Not for an existing repository (adopt), a
+  worktree, a ticket (capture) or setting up playbook itself
+  (setup-playbook-profile).
 ---
 
 # New project

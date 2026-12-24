@@ -1,15 +1,12 @@
 ---
 name: capture
 description: >-
-  Add one new, well-formed ticket to the user's tracker, in the right tracker
-  and place, with a title that states the outcome and a line saying what done
-  means. Use when the user says "add a ticket", "capture this", "put this on
-  my list", "add this to my to-dos", "remind me to ...", "file a follow-up",
-  "make a ticket for that", or when something in the conversation clearly
-  needs to become a ticket. Works with any tracker that has a tracker doc. Do
-  NOT use to sort or clear an inbox, to turn a whole plan into tickets (that
-  is to-tickets), to do an existing ticket (that is tackle), or to add a
-  question to a decision map (that is wayfinder).
+  Adds one new, well-formed ticket to the user's tracker. Use when the user says
+  "add a ticket", "capture this", "put this on my list", "add this to my
+  to-dos", "remind me to ...", "file a follow-up" or "make a ticket for that",
+  or when something in the conversation clearly needs a ticket. Not for clearing
+  an inbox, turning a plan into tickets (to-tickets), doing a ticket (tackle) or
+  adding a question to a decision map (wayfinder).
 ---
 
 # Capture

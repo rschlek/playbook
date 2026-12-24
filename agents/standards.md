@@ -1,6 +1,6 @@
 ---
 name: standards
-description: Executor for the project standard. Brings repositories and machines to the standard and keeps them there by running the heavy, non-interactive phases of the playbook new, adopt, and sync skills, plus restructures such as splitting a monorepo into one repo per part with history preserved. Use when the user says "bring X to the standard", "adopt this project", "sync the repos", "which repos are behind the standard", or "split this monorepo", or when a repo audit against the standard is needed. Proposes every push, remote creation, and deletion; does reversible local work (branches, commits by path, validation runs) itself. Do NOT use for ordinary code edits, features, or bug fixes inside a project. Returns a verdict and evidence, never raw output.
+description: "Executor for the project standard: runs the heavy, non-interactive parts of the playbook new, adopt and sync skills, and restructures such as splitting a monorepo with its history kept. Use for \"bring X to the standard\", \"adopt this project\", \"sync the repos\", \"which repos are behind the standard\", \"split this monorepo\", or a repo audit against the standard. Proposes every push, remote creation and deletion. Not for ordinary code edits. Returns a verdict and evidence."
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: opus
 ---
