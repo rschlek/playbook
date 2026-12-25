@@ -2,6 +2,10 @@
 
 Changes to the rules in `conventions.md`, newest first.
 
+## 2026-12-24 (1.1.0)
+
+- The `define` skill is removed: it had been parked since 1.0.5 and was not used. Problem definitions already written in a project's `docs/problems/` stay where they are. The base block and `conventions.md` are unchanged, so the standard version stays 1.0.6 and adopted repositories need no sync.
+
 ## 2026-11-26 (1.0.6)
 
 - A team keeps a project tracker's doc once, as `docs/tracker.md` in one project it shares, and every other project points at it instead of carrying a copy: a tracker entry under `tracking` may name `doc`, the slug of the project that holds the doc. Where a project's own files cannot carry the pointer, as in a repository someone else owns, the profile's `tracker` gains an optional `projects` mapping keyed by project slug, whose entry holds a `tracking` block of the same shape; a tracker entry there may carry an optional `name`, giving its doc as `trackers/<name>.md` beside the profile. The lookup order is now the repository's own doc, then each `tracking` entry (the named project's doc, else the doc named for the entry, else the user's doc for its kind), then the profile's default tracker, then stop. A skill reading a doc in another project checks once per session whether that checkout is behind its remote and updates it on the user's yes, and never falls back to another doc. `new` and `adopt` ask whether another project already holds the doc and, on a yes, write the pointer and no copy; a project that points at a doc no longer counts a missing `docs/tracker.md` as a gap. "Two trackers" is now called a split project tracker. Where the tracker doc gives tickets a run mode, `to-tickets` marks a ticket for an agent working alone only when its `Check:` line names a check a machine can run; every other ticket is marked for a person. The conventions changed, so the base block and conventions copy move to 1.0.6. The standard version now moves at each release of the tracker work, which comes in two releases; adopted repositories are synced once, after the second, straight to its version.

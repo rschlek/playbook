@@ -5,8 +5,8 @@ description: >-
   recommended answer, until nothing is left open. Works for any plan, not only
   software. Use when the user wants a plan stress-tested or says "grill me",
   "challenge this plan", "poke holes in this" or "what am I missing". Not for
-  sorting the agent's own pile of decisions (untangle), defining the problem
-  before there is a plan (define) or work too big for one session (wayfinder).
+  sorting the agent's own pile of decisions (untangle) or work too big for one
+  session (wayfinder).
 ---
 
 # Grill Me
